@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T11:58:57.006Z",
-  "total": 275,
+  "generatedAt": "2026-12-05T20:30:42.405Z",
+  "total": 267,
   "feeds": 13,
   "jobs": [
     {
@@ -18,7 +18,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-04T12:40:26.118Z",
       "skills": [
         "Excel",
@@ -47,7 +47,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-04T12:34:47.071Z",
       "skills": [
         "Insurance",
@@ -74,7 +74,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-04T12:31:48.712Z",
       "skills": [
         "Insurance",
@@ -101,7 +101,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-04T12:29:14.079Z",
       "skills": [
         "Insurance",
@@ -128,7 +128,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-04T12:09:11.724Z",
       "skills": [
         "SQL",
@@ -158,7 +158,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-04T12:05:55.573Z",
       "skills": [
         "SQL",
@@ -188,7 +188,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-04T12:05:39.691Z",
       "skills": [
         "Excel",
@@ -215,7 +215,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-04T12:04:40.741Z",
       "skills": [
         "SQL",
@@ -509,7 +509,7 @@
       "minExp": 2,
       "maxExp": 3,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-04T10:57:49-05:00",
       "skills": [
         "Excel",
@@ -1025,7 +1025,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-03T15:07:25.773Z",
       "skills": [
         "Education",
@@ -1051,7 +1051,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-03T14:23:40.978Z",
       "skills": [
         "Sales",
@@ -1078,7 +1078,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-03T14:21:48.665Z",
       "skills": [
         "Sales",
@@ -1105,7 +1105,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-03T14:17:37.314Z",
       "skills": [
         "Sales",
@@ -2013,7 +2013,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "general",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-02T12:41:07.909Z",
       "skills": [
         "Excel",
@@ -2041,7 +2041,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "general",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-02T12:39:16.582Z",
       "skills": [
         "Excel",
@@ -2069,7 +2069,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "general",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-02T12:38:55.187Z",
       "skills": [
         "Excel",
@@ -2097,7 +2097,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "hr",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-02T12:12:43.051Z",
       "skills": [
         "Excel",
@@ -2125,7 +2125,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "sales",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-02T12:09:14.901Z",
       "skills": [
         "Insurance",
@@ -2153,7 +2153,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "sales",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-02T12:07:48.634Z",
       "skills": [
         "Insurance",
@@ -2181,7 +2181,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "sales",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-02T12:07:30.237Z",
       "skills": [
         "Insurance",
@@ -2209,7 +2209,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-02T12:02:20.840Z",
       "skills": [
         "Excel",
@@ -2240,7 +2240,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-02T12:00:40.081Z",
       "skills": [
         "Excel",
@@ -2271,7 +2271,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-02T12:00:21.938Z",
       "skills": [
         "Excel",
@@ -2867,7 +2867,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-01T15:26:35.724Z",
       "skills": [
         "Excel",
@@ -2893,7 +2893,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-01T15:26:20.558Z",
       "skills": [
         "Sales"
@@ -2918,7 +2918,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-01T12:42:32.588Z",
       "skills": [
         "Audit",
@@ -2946,7 +2946,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-01T12:42:06.594Z",
       "skills": [
         "Audit",
@@ -2974,7 +2974,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "healthcare",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-01T12:25:30.859Z",
       "skills": [
         "Excel",
@@ -3004,7 +3004,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-01T12:17:36.225Z",
       "skills": [
         "Research",
@@ -4069,7 +4069,7 @@
       "minExp": 2,
       "maxExp": 3,
       "category": "administration",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-11-30T15:27:44.784Z",
       "skills": [
         "PMP",
@@ -4097,7 +4097,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-11-30T15:14:19.076Z",
       "skills": [
         "Python",
@@ -4107,33 +4107,6 @@
       "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Head of Search based in United Arab Emirates. This is an opportunity to lead the search strategy for a fast-growing, remote-first technology company operating in the consumer data and financial services ecosystem. You will own search experiences across consumer-facing products, client platforms, and internal tools, helping users find the right employers quickly and accurately. Your work will directly influence the quality of employment and income verification workflows, improving user experience and business performance. You will identify search challenges, establish meaningful performance metrics, and develop a roadmap driven by data and measurable outcomes. Using modern AI techniques, including large language models and embeddings, you will explore new approaches to query understanding, retrieval, entity resolution, and ranking. Working closely with engineering, product, data, and executive stakeholders, you will turn complex problems into practical, scalable solutions. This role offers significant ownership, visibility, and the opportunity to shape a critical product capability within an ambitious, globally distributed team. Accountabilities:: You will take end-to-end ownership of search performance and strategy across multiple product surfaces, identifying opportunities, defining solutions, and driving measurable improvements. Your responsibilities will include: Own the search experience across consumer connection flows, client-facing products, and internal tools, adapting functionality to different use cases and industry verticals. Diagnose search challenges and identify why users fail to find the correct employer, including issues involving name variations, subsidiaries, franchises, and staffing agencies. Prioritize opportunities based on business impact and define clear metrics, dashboards, and evaluation datasets for each search surface. Experiment with AI-powered approaches, including LLMs and embeddings, to improve query rewriting, semantic and hybrid retrieval, entity resolution, and ranking. Design detailed, engineering-ready specifications covering ranking logic, data requirements, edge cases, acceptance criteria, and rollout plans. Collaborate with data and coverage teams to improve employer information, including naming conventions, aliases, organizational hierarchies, and payroll platform mappings. Align executives and cross-functional stakeholders around search priorities, recommendations, and data-driven decisions. Communicate progress and results through regular performance reviews, highlighting experiments, measurable outcomes, and future priorities. Establish a clear search improvement roadmap, delivering early experiments and progressively strengthening search performance and downstream conversion. Requirements : The ideal candidate combines deep search expertise with strong analytical capabilities, practical AI knowledge, and the ability to lead cross-functional initiatives. You should be comfortable moving between strategic planning, technical discussions, experimentation, and detailed solution design. At least 5 years of experience in search, discovery, or relevance across product management, engineering, data science, or analytics, with measurable results demonstrating improved search performance. Strong understanding of search fundamentals, including query understanding, fuzzy matching, entity resolution, ranking, and relevance evaluation. Knowledge of lexical, semantic, and hybrid search approaches, including their respective strengths and trade-offs. Advanced SQL skills and the ability to work independently with data, experiment design, and statistical analysis. Practical experience using LLMs and embeddings to prototype solutions, generate labels, and evaluate search improvements, with an understanding of their limitations. Technical fluency to discuss indexing, latency",
       "source": "Lever · Jobgether Partners",
       "externalUrl": "https://jobs.lever.co/jobgether/26bd97a7-a7e8-4459-b349-7b2e0861083c",
-      "isLive": true
-    },
-    {
-      "id": 2050448201,
-      "externalId": "43f30392-40ba-4800-a284-4677107a5e76",
-      "title": "Head of Search",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 5,
-      "maxExp": 13,
-      "category": "general",
-      "age": "منذ 4 أيام",
-      "publishedAt": "2026-11-30T15:13:36.188Z",
-      "skills": [
-        "Python",
-        "SQL",
-        "Insurance"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Head of Search based in Romania. This is an opportunity to lead the search strategy for a fast-growing, remote-first technology company operating in the consumer data and financial services ecosystem. You will own search experiences across consumer-facing products, client platforms, and internal tools, helping users find the right employers quickly and accurately. Your work will directly influence the quality of employment and income verification workflows, improving user experience and business performance. You will identify search challenges, establish meaningful performance metrics, and develop a roadmap driven by data and measurable outcomes. Using modern AI techniques, including large language models and embeddings, you will explore new approaches to query understanding, retrieval, entity resolution, and ranking. Working closely with engineering, product, data, and executive stakeholders, you will turn complex problems into practical, scalable solutions. This role offers significant ownership, visibility, and the opportunity to shape a critical product capability within an ambitious, globally distributed team. Accountabilities:: You will take end-to-end ownership of search performance and strategy across multiple product surfaces, identifying opportunities, defining solutions, and driving measurable improvements. Your responsibilities will include: Own the search experience across consumer connection flows, client-facing products, and internal tools, adapting functionality to different use cases and industry verticals. Diagnose search challenges and identify why users fail to find the correct employer, including issues involving name variations, subsidiaries, franchises, and staffing agencies. Prioritize opportunities based on business impact and define clear metrics, dashboards, and evaluation datasets for each search surface. Experiment with AI-powered approaches, including LLMs and embeddings, to improve query rewriting, semantic and hybrid retrieval, entity resolution, and ranking. Design detailed, engineering-ready specifications covering ranking logic, data requirements, edge cases, acceptance criteria, and rollout plans. Collaborate with data and coverage teams to improve employer information, including naming conventions, aliases, organizational hierarchies, and payroll platform mappings. Align executives and cross-functional stakeholders around search priorities, recommendations, and data-driven decisions. Communicate progress and results through regular performance reviews, highlighting experiments, measurable outcomes, and future priorities. Establish a clear search improvement roadmap, delivering early experiments and progressively strengthening search performance and downstream conversion. Requirements : The ideal candidate combines deep search expertise with strong analytical capabilities, practical AI knowledge, and the ability to lead cross-functional initiatives. You should be comfortable moving between strategic planning, technical discussions, experimentation, and detailed solution design. At least 5 years of experience in search, discovery, or relevance across product management, engineering, data science, or analytics, with measurable results demonstrating improved search performance. Strong understanding of search fundamentals, including query understanding, fuzzy matching, entity resolution, ranking, and relevance evaluation. Knowledge of lexical, semantic, and hybrid search approaches, including their respective strengths and trade-offs. Advanced SQL skills and the ability to work independently with data, experiment design, and statistical analysis. Practical experience using LLMs and embeddings to prototype solutions, generate labels, and evaluate search improvements, with an understanding of their limitations. Technical fluency to discuss indexing, latency, and system ",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/43f30392-40ba-4800-a284-4677107a5e76",
       "isLive": true
     },
     {
@@ -4151,7 +4124,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-11-30T15:06:51.502Z",
       "skills": [
         "Marketing",
@@ -4177,7 +4150,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-11-30T15:06:31.925Z",
       "skills": [
         "Marketing",
@@ -4186,32 +4159,6 @@
       "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Head of Growth / Customer Acquisition (Prop Trading) based in United Arab Emirates. This is a senior growth leadership opportunity for an experienced professional with a strong background in proprietary trading customer acquisition. You will own the full acquisition strategy, overseeing paid media, creator partnerships, affiliates, trading communities, and comparison platforms. The role combines strategic decision-making with hands-on performance analysis, ensuring that every channel contributes to sustainable and profitable growth. You will manage acquisition budgets, optimize customer lifetime value, and develop offers that drive conversions while protecting margins. Working closely with the founder, you will have significant autonomy to test new approaches, expand into new markets, and shape the firm's growth direction. You will also lead a small, specialized team responsible for media buying, creative production, and partnerships. This is a fully remote position within a fast-moving environment where results, commercial judgment, and ownership are highly valued. Accountabilities:: You will take end-to-end responsibility for customer acquisition, building a scalable strategy across channels and markets while maximizing long-term profitability. Your main responsibilities will include: Lead acquisition across paid social, creators, affiliates, trading communities, comparison platforms, and deal websites. Allocate and optimize marketing budgets based on customer acquisition cost (CAC), payback periods, and lifetime value (LTV). Build and maintain performance models covering channel-level CAC, cohort and offer-level LTV, repeat purchases, and account resets. Develop promotional strategies, including discount cycles, promotional codes, and product launches, to increase acquisition volume while protecting margins. Build and expand creator and affiliate partnerships, working with both major trading influencers and niche communities. Identify and launch new acquisition channels and geographic markets. Lead and coordinate a small team across media buying, creative, and partnerships. Monitor performance and deliver regular weekly reports on acquisition results and growth priorities. Requirements : The ideal candidate brings substantial experience in growth, customer acquisition, or partnerships within the proprietary trading industry, along with a strong understanding of its commercial dynamics. You should be comfortable making data-driven decisions, managing significant advertising budgets, and building partnerships that generate measurable results. Several years of experience in growth, marketing, customer acquisition, or partnerships at a prop trading firm. This is a mandatory requirement. Strong understanding of prop firm business models, including challenge pass rates, payout ratios, account resets, repeat purchases, and customer lifetime value. Proven experience managing significant advertising budgets across Meta, Google, and TikTok, with an understanding of financial advertising policies and restrictions. In-depth knowledge of the prop trading ecosystem, including comparison platforms, high-performing creators, affiliate compensation models, and competitor strategies. Strong analytical and attribution skills, with the ability to build performance models and interpret cohort data independently. Fluent English; knowledge of an additional European language is an advantage. Additional experience that would be beneficial includes: Background in both forex/CFD and futures proprietary trading. An established network of trading creators and affiliate partners. Experience launching or expanding a prop trading business in new countries. Benefits: Monthly compensation of $11,000–$26,000. Base salary plus a share of the profits generated through your work. Fully remote working arrangement, open worldwide. Perm",
       "source": "Lever · Jobgether Partners",
       "externalUrl": "https://jobs.lever.co/jobgether/58786052-67ec-42ab-8fb1-95e602e0aa18",
-      "isLive": true
-    },
-    {
-      "id": 4369537176,
-      "externalId": "84d062c9-980b-4139-b502-7f67029863ff",
-      "title": "Head of Growth / Customer Acquisition (Prop Trading)",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "marketing",
-      "age": "منذ 4 أيام",
-      "publishedAt": "2026-11-30T15:05:56.228Z",
-      "skills": [
-        "Marketing",
-        "Leadership"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Head of Growth / Customer Acquisition (Prop Trading) based in Romania. This is a senior growth leadership opportunity for an experienced professional with a strong background in proprietary trading customer acquisition. You will own the full acquisition strategy, overseeing paid media, creator partnerships, affiliates, trading communities, and comparison platforms. The role combines strategic decision-making with hands-on performance analysis, ensuring that every channel contributes to sustainable and profitable growth. You will manage acquisition budgets, optimize customer lifetime value, and develop offers that drive conversions while protecting margins. Working closely with the founder, you will have significant autonomy to test new approaches, expand into new markets, and shape the firm's growth direction. You will also lead a small, specialized team responsible for media buying, creative production, and partnerships. This is a fully remote position within a fast-moving environment where results, commercial judgment, and ownership are highly valued. Accountabilities:: You will take end-to-end responsibility for customer acquisition, building a scalable strategy across channels and markets while maximizing long-term profitability. Your main responsibilities will include: Lead acquisition across paid social, creators, affiliates, trading communities, comparison platforms, and deal websites. Allocate and optimize marketing budgets based on customer acquisition cost (CAC), payback periods, and lifetime value (LTV). Build and maintain performance models covering channel-level CAC, cohort and offer-level LTV, repeat purchases, and account resets. Develop promotional strategies, including discount cycles, promotional codes, and product launches, to increase acquisition volume while protecting margins. Build and expand creator and affiliate partnerships, working with both major trading influencers and niche communities. Identify and launch new acquisition channels and geographic markets. Lead and coordinate a small team across media buying, creative, and partnerships. Monitor performance and deliver regular weekly reports on acquisition results and growth priorities. Requirements : The ideal candidate brings substantial experience in growth, customer acquisition, or partnerships within the proprietary trading industry, along with a strong understanding of its commercial dynamics. You should be comfortable making data-driven decisions, managing significant advertising budgets, and building partnerships that generate measurable results. Several years of experience in growth, marketing, customer acquisition, or partnerships at a prop trading firm. This is a mandatory requirement. Strong understanding of prop firm business models, including challenge pass rates, payout ratios, account resets, repeat purchases, and customer lifetime value. Proven experience managing significant advertising budgets across Meta, Google, and TikTok, with an understanding of financial advertising policies and restrictions. In-depth knowledge of the prop trading ecosystem, including comparison platforms, high-performing creators, affiliate compensation models, and competitor strategies. Strong analytical and attribution skills, with the ability to build performance models and interpret cohort data independently. Fluent English; knowledge of an additional European language is an advantage. Additional experience that would be beneficial includes: Background in both forex/CFD and futures proprietary trading. An established network of trading creators and affiliate partners. Experience launching or expanding a prop trading business in new countries. Benefits: Monthly compensation of $11,000–$26,000. Base salary plus a share of the profits generated through your work. Fully remote working arrangement, open worldwide. Permanent, full-t",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/84d062c9-980b-4139-b502-7f67029863ff",
       "isLive": true
     },
     {
@@ -4229,7 +4176,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-11-30T14:57:22.211Z",
       "skills": [
         "Python",
@@ -4259,7 +4206,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-11-30T14:57:04.571Z",
       "skills": [
         "Python",
@@ -4289,7 +4236,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-11-30T14:56:22.266Z",
       "skills": [
         "Python",
@@ -4319,7 +4266,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-11-30T13:22:45.647Z",
       "skills": [
         "JavaScript",
@@ -4385,33 +4332,6 @@
       "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for an Instructor de Matemática, Física y Química - Modalidad Virtual based in Saudi Arabia. This is an excellent opportunity for an experienced educator passionate about teaching and making scientific knowledge accessible to students through virtual learning. You will be responsible for delivering theoretical and practical lessons in Mathematics, Physics, and Chemistry, helping students develop strong academic and technical foundations. The role involves designing innovative educational materials and interactive learning activities that encourage active participation and collaborative learning. You will work in a fully remote educational environment, using digital tools and online platforms to create engaging learning experiences. This position is ideal for a motivated teaching professional who enjoys sharing knowledge, managing virtual classrooms, and supporting students' academic development. The role offers part-time working hours, professional development opportunities, and the chance to contribute to high-quality technical education. Accountabilities:: Deliver theoretical and practical classes in Mathematics, Physics, and Chemistry through virtual learning platforms. Prepare, develop, and update educational materials, teaching resources, and innovative learning activities adapted to students' needs. Design engaging lessons that promote understanding of scientific concepts and encourage active student participation. Facilitate collaborative learning activities, encouraging teamwork, critical thinking, and problem-solving skills. Manage virtual classrooms effectively, maintaining a positive, structured, and inclusive learning environment. Provide academic guidance and support to students, helping them understand complex topics and strengthen their technical knowledge. Use digital educational tools and platforms to deliver interactive lessons and improve the overall learning experience. Adapt teaching methodologies and instructional materials to different learning styles and academic levels. Encourage student engagement, participation, and continuous improvement throughout the learning process. Contribute to the delivery of high-quality educational programs through effective lesson planning and teaching practices. Requirements: Technical qualification or Bachelor's degree in Industrial Engineering, Mathematics, Physics, Chemistry, or a related discipline. Minimum of 3 years of teaching experience in higher education or professional training institutions. Previous experience managing student groups and delivering courses, workshops, or academic training sessions. Strong knowledge of Mathematics, Physics, and Chemistry, with the ability to explain theoretical concepts and practical applications clearly. Experience preparing educational materials and structuring lessons to support effective learning outcomes. Intermediate proficiency in Microsoft Office applications. Good command of digital tools, virtual learning environments, and educational platforms. Strong communication and presentation skills, with the ability to engage and motivate students in an online classroom. Excellent classroom management and group facilitation abilities. A proactive, organized, and student-oriented approach, with a genuine passion for teaching and knowledge sharing. Ability to work independently, adapt to digital teaching environments, and maintain effective student engagement remotely. Working arrangements: Work modality: 100% remote. Employment type: Part-time position. Schedule: Evening shifts, Monday to Saturday, approximately between 6:00 PM and 10:30 PM. Availability: Flexibility to teach during the specified evening schedule. Benefits: Employment benefits: Formal employment registration and access to employment benefits from the first day. Additional institutional benefits: Access to benefits provided by the educati",
       "source": "Lever · Jobgether Partners",
       "externalUrl": "https://jobs.lever.co/jobgether/7af148af-a028-4ea7-8077-c37c444b434a",
-      "isLive": true
-    },
-    {
-      "id": 837542286,
-      "externalId": "b9ffce4f-0a59-415c-95b2-a34821942152",
-      "title": "Instructor de Matemática, Física y Química - Modalidad Virtual",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "education",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-11-30T10:07:49.749Z",
-      "skills": [
-        "Excel",
-        "Teaching",
-        "Education"
-      ],
-      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for an Instructor de Matemática, Física y Química - Modalidad Virtual based in Romania. This is an excellent opportunity for an experienced educator passionate about teaching and making scientific knowledge accessible to students through virtual learning. You will be responsible for delivering theoretical and practical lessons in Mathematics, Physics, and Chemistry, helping students develop strong academic and technical foundations. The role involves designing innovative educational materials and interactive learning activities that encourage active participation and collaborative learning. You will work in a fully remote educational environment, using digital tools and online platforms to create engaging learning experiences. This position is ideal for a motivated teaching professional who enjoys sharing knowledge, managing virtual classrooms, and supporting students' academic development. The role offers part-time working hours, professional development opportunities, and the chance to contribute to high-quality technical education. Accountabilities:: Deliver theoretical and practical classes in Mathematics, Physics, and Chemistry through virtual learning platforms. Prepare, develop, and update educational materials, teaching resources, and innovative learning activities adapted to students' needs. Design engaging lessons that promote understanding of scientific concepts and encourage active student participation. Facilitate collaborative learning activities, encouraging teamwork, critical thinking, and problem-solving skills. Manage virtual classrooms effectively, maintaining a positive, structured, and inclusive learning environment. Provide academic guidance and support to students, helping them understand complex topics and strengthen their technical knowledge. Use digital educational tools and platforms to deliver interactive lessons and improve the overall learning experience. Adapt teaching methodologies and instructional materials to different learning styles and academic levels. Encourage student engagement, participation, and continuous improvement throughout the learning process. Contribute to the delivery of high-quality educational programs through effective lesson planning and teaching practices. Requirements: Technical qualification or Bachelor's degree in Industrial Engineering, Mathematics, Physics, Chemistry, or a related discipline. Minimum of 3 years of teaching experience in higher education or professional training institutions. Previous experience managing student groups and delivering courses, workshops, or academic training sessions. Strong knowledge of Mathematics, Physics, and Chemistry, with the ability to explain theoretical concepts and practical applications clearly. Experience preparing educational materials and structuring lessons to support effective learning outcomes. Intermediate proficiency in Microsoft Office applications. Good command of digital tools, virtual learning environments, and educational platforms. Strong communication and presentation skills, with the ability to engage and motivate students in an online classroom. Excellent classroom management and group facilitation abilities. A proactive, organized, and student-oriented approach, with a genuine passion for teaching and knowledge sharing. Ability to work independently, adapt to digital teaching environments, and maintain effective student engagement remotely. Working arrangements: Work modality: 100% remote. Employment type: Part-time position. Schedule: Evening shifts, Monday to Saturday, approximately between 6:00 PM and 10:30 PM. Availability: Flexibility to teach during the specified evening schedule. Benefits: Employment benefits: Formal employment registration and access to employment benefits from the first day. Additional institutional benefits: Access to benefits provided by the educational ",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/b9ffce4f-0a59-415c-95b2-a34821942152",
       "isLive": true
     },
     {
@@ -4530,32 +4450,6 @@
       "isLive": true
     },
     {
-      "id": 3040317688,
-      "externalId": "f1d3836c-059e-4820-bb0c-2741face8da3",
-      "title": "Senior Media Buyer (Dating)",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 3,
-      "maxExp": 5,
-      "category": "media",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-11-30T07:50:15.175Z",
-      "skills": [
-        "Excel",
-        "Marketing"
-      ],
-      "description": "Thispositionislistedonbehalfofapartnercompany,whomanagesallapplicationsandnextsteps.OurpartnerislookingforaSeniorMediaBuyer(Dating)basedin Romania. Wearelookingforanexperienced,data-drivenMediaBuyertotakeownershipofanestablishedandprofitabledatingadvertisingportfolioanddriveitscontinuedgrowth.Inthishands-onseniorrole,youwillmanagesubstantialadvertisingbudgetsacrossmultipletrafficsourcesandinternationalmarkets.Youwillhavefullresponsibilityforcampaignperformance,budgetallocation,optimizationstrategies,andprofitability.Workingcloselywithoptimizationandcreativeteams,youwillidentifynewopportunities,testinnovativeapproaches,andmaximizecampaignreturns.Youwillalsocontributetothedevelopmentofjuniorandmid-levelteammembersbysharingexpertiseandbestpractices.Thisisanopportunitytomakeadirectcommercialimpactwithinafast-growing,internationalperformancemarketingenvironment. Accountabilities:: Take ownership of an existing portfolio of dating traffic sources and geographical markets (GEOs), ensuring a smooth transition while maintaining profitability and performance. Launch, manage, and optimize advertising campaigns across multiple traffic sources and international markets. Oversee budget allocation, pacing, scaling decisions, and campaign pauses to maximize return on investment. Maintain a portfolio ROI of at least 25% while continuously increasing monthly net profit. Monitor key performance indicators daily, including CPC, CPM, CTR, CVR, EPC, and ROI, identifying trends and performance anomalies to take timely corrective action. Design and execute structured tests across traffic sources, sub-sources, placements, creatives, pre-landers, and landing pages. Collaborate closely with the Optimization team to manage offers, traffic paths, and caps, ensuring campaigns are directed toward profitable and available offers. Provide data-driven briefs and recommendations to the Creative team to improve advertising performance. Build and maintain relationships with traffic source account managers, negotiating competitive rates, premium placements, and favorable commercial terms. Identify, evaluate, and test new traffic sources and advertising formats within the dating vertical. Provide realistic spending and profitability forecasts to the VP of Media Buying and contribute to monthly business planning. Support Junior and Medior Media Buyers through campaign reviews, practical guidance, constructive feedback, and knowledge sharing. Document successful strategies, processes, and campaign insights to help standardize best practices across the team. Requirements: 3–5+ years of hands-on media buying experience specifically within the dating vertical, ideally in performance marketing or affiliate marketing rather than brand advertising. Proven experience managing and optimizing campaigns through advertising networks such as TrafficJunky, ExoClick, TrafficStars, Adsterra, or similar platforms. Demonstrated ability to manage independent advertising budgets and deliver profitable results, supported by clear performance metrics covering spend, ROI, and net profit. Strong practical experience with campaign tracking platforms such as Voluum (preferred), RedTrack, Binom, Keitaro, or equivalent tools. Solid understanding of CPM, CPC, CPA, and RevShare pricing models, as well as the complete performance marketing funnel, from traffic source and pre-lander to final offer. Advanced analytical and optimization skills, with the ability to interpret campaign data and make commercially sound decisions. Strong proficiency in Microsoft Excel or Google Sheets for performance tracking, reporting, and analysis. Fluent English, both written and spoken, to collaborate effectively with international teams and external partners. Strong commercial awareness, ownership mentality, and the confidence to make independent budget and scaling decisions. Excellent communication and collaboration skills, with the ability to mentor colleagues and work effectively across multiple teams. Proactive",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/f1d3836c-059e-4820-bb0c-2741face8da3",
-      "isLive": true
-    },
-    {
       "id": 4243817714,
       "externalId": "69ccf6d9-e182-4521-9273-4e03987e857c",
       "title": "Salesforce Delivery Manager",
@@ -4667,36 +4561,6 @@
       "isLive": true
     },
     {
-      "id": 4014885538,
-      "externalId": "421df2c3-56af-4175-806a-bd0b1840bf63",
-      "title": "Freelance English into Mongolian - Technical Marketing",
-      "company": "Jobgether Partners",
-      "country": "الإمارات",
-      "region": "United Arab Emirates",
-      "location": "United Arab Emirates",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "marketing",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-11-30T06:37:00.699Z",
-      "skills": [
-        "Excel",
-        "Education",
-        "Marketing",
-        "Content",
-        "Compliance",
-        "Translation"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Freelance English into Mongolian – Technical Marketing Translator based in United Arab Emirates. This freelance opportunity is ideal for a language professional with strong English-to-Mongolian translation skills and specialized knowledge of technical marketing and consumer products. You will contribute to high-quality multilingual content for international clients across diverse industries. Working remotely, you will handle translation, machine translation post-editing (MTPE), and proofreading assignments. You will collaborate with project managers to ensure accuracy, consistency, and compliance with client expectations. This role offers the flexibility of freelance work and the opportunity to contribute to a variety of international projects. Accountabilities:: As a freelance linguist, you will be responsible for delivering accurate, polished, and culturally appropriate translations while maintaining high quality standards and meeting project deadlines. Translate documents and content from English into Mongolian, with a focus on technical marketing and consumer products. Perform machine translation post-editing (MTPE) to improve accuracy, fluency, and readability. Proofread and review translated materials to ensure correct spelling, grammar, terminology, and consistency. Collaborate with project managers throughout assignments to clarify requirements and deliver work aligned with client expectations. Maintain high-quality standards across all translation and proofreading projects. Manage assignments professionally and deliver accurate work within agreed deadlines. Requirements : Candidates should demonstrate excellent language proficiency, relevant translation expertise, and the ability to work independently in a remote freelance environment. Excellent written and verbal communication skills in both English and Mongolian. Specialization or professional experience in technical marketing and/or consumer products. Strong attention to detail, particularly regarding spelling, grammar, terminology, and linguistic accuracy. Ability to maintain professionalism and consistently deliver high-quality work, including under tight deadlines. Ability to meet at least one of the following qualification criteria: A degree in Translation, Linguistics, or Language Studies, or an equivalent degree with substantial translation training, from a recognized higher education institution. At least 2 years of translation experience and a college degree. At least 5 years of translation experience without a college degree. A certificate of competence in translation issued by an appropriate government body. A CV highlighting relevant translation, MTPE, proofreading, and quality management (QM) experience. Applicants must include their proposed per-word rates in USD for translation, MTPE, and proofreading services. Benefits: Fully remote freelance opportunity, with the flexibility to work from anywhere in the world. Exposure to international clients and projects across technical marketing and consumer product sectors. Opportunities to apply and develop specialized translation and localization expertise. Collaboration with project managers and international language professionals. Flexible freelance working arrangements based on project requirements. Important Application Information: Shortlisted applicants will be required to sign a confidentiality agreement. Candidates must complete a brief unpaid test to assess their translation skills. Applications should include an up-to-date CV detailing relevant professional experience and proposed rates per word in USD for translation, MTPE, and proofreading.",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/421df2c3-56af-4175-806a-bd0b1840bf63",
-      "isLive": true
-    },
-    {
       "id": 397992397,
       "externalId": "799f9a2a-afef-4356-821c-77cd00a92bd1",
       "title": "Senior Customer Excellence Manager (Logistics SaaS)",
@@ -4723,66 +4587,6 @@
       "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Senior Customer Excellence Manager (Logistics SaaS) based in Romania. As a Senior Customer Excellence Manager, you will lead the entire post-sales customer journey for a growing global logistics SaaS platform. You will oversee onboarding, implementation, customer support, and ongoing account development, ensuring exceptional service delivery and measurable customer value. Leading an international team of Customer Excellence Consultants, you will establish scalable processes, strengthen team performance, and drive a customer-focused culture. You will also play a strategic role in protecting recurring revenue, improving customer retention, and identifying opportunities for commercial expansion. Working closely with Sales, Product, and Engineering teams, you will transform customer insights into actionable improvements and long-term business growth. This is an exciting opportunity to influence customer strategy within an innovative, fast-growing B2B technology environment. Accountabilities:: Remote working: Work fully remotely from anywhere in Romania. Annual leave: Enjoy 21 days of annual paid leave in addition to all national public holidays. Additional service leave: Benefit from extra annual leave based on your length of service. Wellness allowance: Access a flexible wellness benefit that can be used for gym memberships and other wellbeing-related expenses. International exposure: Collaborate with global enterprise customers and an international team within the logistics technology sector. Career development: Access strong professional growth opportunities within a fast-growing technology business. Leadership opportunities: Take ownership of a global customer-facing team and directly influence the development of the customer experience function. Strategic impact: Play a key role in shaping customer success strategies, improving operational processes, and driving commercial growth. Innovative environment: Work with a modern SaaS platform supporting complex logistics operations, enterprise integrations, and data-driven decision-making.",
       "source": "Lever · Jobgether Partners",
       "externalUrl": "https://jobs.lever.co/jobgether/799f9a2a-afef-4356-821c-77cd00a92bd1",
-      "isLive": true
-    },
-    {
-      "id": 2230541679,
-      "externalId": "d0a73fd9-e9b4-45e1-ba08-6af43d1231d3",
-      "title": "Freelance English into Mongolian - Technical Marketing",
-      "company": "Jobgether Partners",
-      "country": "السعودية",
-      "region": "Saudi Arabia",
-      "location": "Saudi Arabia",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "marketing",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-11-30T06:34:45.218Z",
-      "skills": [
-        "Excel",
-        "Education",
-        "Marketing",
-        "Content",
-        "Compliance",
-        "Translation"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Freelance English into Mongolian – Technical Marketing Translator based in Saudi Arabia. This freelance opportunity is ideal for a language professional with strong English-to-Mongolian translation skills and specialized knowledge of technical marketing and consumer products. You will contribute to high-quality multilingual content for international clients across diverse industries. Working remotely, you will handle translation, machine translation post-editing (MTPE), and proofreading assignments. You will collaborate with project managers to ensure accuracy, consistency, and compliance with client expectations. This role offers the flexibility of freelance work and the opportunity to contribute to a variety of international projects. Accountabilities:: As a freelance linguist, you will be responsible for delivering accurate, polished, and culturally appropriate translations while maintaining high quality standards and meeting project deadlines. Translate documents and content from English into Mongolian, with a focus on technical marketing and consumer products. Perform machine translation post-editing (MTPE) to improve accuracy, fluency, and readability. Proofread and review translated materials to ensure correct spelling, grammar, terminology, and consistency. Collaborate with project managers throughout assignments to clarify requirements and deliver work aligned with client expectations. Maintain high-quality standards across all translation and proofreading projects. Manage assignments professionally and deliver accurate work within agreed deadlines. Requirements : Candidates should demonstrate excellent language proficiency, relevant translation expertise, and the ability to work independently in a remote freelance environment. Excellent written and verbal communication skills in both English and Mongolian. Specialization or professional experience in technical marketing and/or consumer products. Strong attention to detail, particularly regarding spelling, grammar, terminology, and linguistic accuracy. Ability to maintain professionalism and consistently deliver high-quality work, including under tight deadlines. Ability to meet at least one of the following qualification criteria: A degree in Translation, Linguistics, or Language Studies, or an equivalent degree with substantial translation training, from a recognized higher education institution. At least 2 years of translation experience and a college degree. At least 5 years of translation experience without a college degree. A certificate of competence in translation issued by an appropriate government body. A CV highlighting relevant translation, MTPE, proofreading, and quality management (QM) experience. Applicants must include their proposed per-word rates in USD for translation, MTPE, and proofreading services. Benefits: Fully remote freelance opportunity, with the flexibility to work from anywhere in the world. Exposure to international clients and projects across technical marketing and consumer product sectors. Opportunities to apply and develop specialized translation and localization expertise. Collaboration with project managers and international language professionals. Flexible freelance working arrangements based on project requirements. Important Application Information: Shortlisted applicants will be required to sign a confidentiality agreement. Candidates must complete a brief unpaid test to assess their translation skills. Applications should include an up-to-date CV detailing relevant professional experience and proposed rates per word in USD for translation, MTPE, and proofreading.",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/d0a73fd9-e9b4-45e1-ba08-6af43d1231d3",
-      "isLive": true
-    },
-    {
-      "id": 1458419107,
-      "externalId": "4e3cca84-082f-4f1e-bc58-a110c45df86d",
-      "title": "Freelance English into Mongolian - Technical Marketing",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "marketing",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-11-30T06:34:26.073Z",
-      "skills": [
-        "Excel",
-        "Education",
-        "Marketing",
-        "Content",
-        "Compliance",
-        "Translation"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Freelance English into Mongolian – Technical Marketing Translator based in Romania. This freelance opportunity is ideal for a language professional with strong English-to-Mongolian translation skills and specialized knowledge of technical marketing and consumer products. You will contribute to high-quality multilingual content for international clients across diverse industries. Working remotely, you will handle translation, machine translation post-editing (MTPE), and proofreading assignments. You will collaborate with project managers to ensure accuracy, consistency, and compliance with client expectations. This role offers the flexibility of freelance work and the opportunity to contribute to a variety of international projects. Accountabilities:: As a freelance linguist, you will be responsible for delivering accurate, polished, and culturally appropriate translations while maintaining high quality standards and meeting project deadlines. Translate documents and content from English into Mongolian, with a focus on technical marketing and consumer products. Perform machine translation post-editing (MTPE) to improve accuracy, fluency, and readability. Proofread and review translated materials to ensure correct spelling, grammar, terminology, and consistency. Collaborate with project managers throughout assignments to clarify requirements and deliver work aligned with client expectations. Maintain high-quality standards across all translation and proofreading projects. Manage assignments professionally and deliver accurate work within agreed deadlines. Requirements : Candidates should demonstrate excellent language proficiency, relevant translation expertise, and the ability to work independently in a remote freelance environment. Excellent written and verbal communication skills in both English and Mongolian. Specialization or professional experience in technical marketing and/or consumer products. Strong attention to detail, particularly regarding spelling, grammar, terminology, and linguistic accuracy. Ability to maintain professionalism and consistently deliver high-quality work, including under tight deadlines. Ability to meet at least one of the following qualification criteria: A degree in Translation, Linguistics, or Language Studies, or an equivalent degree with substantial translation training, from a recognized higher education institution. At least 2 years of translation experience and a college degree. At least 5 years of translation experience without a college degree. A certificate of competence in translation issued by an appropriate government body. A CV highlighting relevant translation, MTPE, proofreading, and quality management (QM) experience. Applicants must include their proposed per-word rates in USD for translation, MTPE, and proofreading services. Benefits: Fully remote freelance opportunity, with the flexibility to work from anywhere in the world. Exposure to international clients and projects across technical marketing and consumer product sectors. Opportunities to apply and develop specialized translation and localization expertise. Collaboration with project managers and international language professionals. Flexible freelance working arrangements based on project requirements. Important Application Information: Shortlisted applicants will be required to sign a confidentiality agreement. Candidates must complete a brief unpaid test to assess their translation skills. Applications should include an up-to-date CV detailing relevant professional experience and proposed rates per word in USD for translation, MTPE, and proofreading.",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/4e3cca84-082f-4f1e-bc58-a110c45df86d",
       "isLive": true
     },
     {
@@ -4875,36 +4679,6 @@
       "isLive": true
     },
     {
-      "id": 2647630652,
-      "externalId": "3b3db054-7a85-4197-8793-ac4fff4b44ad",
-      "title": "AI Research Lab Co-Founder / CTO",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "research",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-11-30T05:51:29.745Z",
-      "skills": [
-        "Excel",
-        "Research",
-        "Sales",
-        "Marketing",
-        "Operations",
-        "Leadership"
-      ],
-      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for an AI Research Lab Co-Founder / CTO based in Romania. As an AI Research Lab Co-Founder / CTO, you will have the opportunity to create, lead, and scale your own ambitious AI-driven venture from the ground up. You will take full ownership of the startup's strategic direction, technology vision, and business development. Supported by experienced entrepreneurs and successful unicorn founders, you will benefit from tailored mentorship, strategic guidance, and access to a global network of investors and industry experts. You will receive dedicated support in product development, team building, and fundraising to accelerate your journey toward product-market fit. This is an opportunity to turn an ambitious vision into a high-growth business, with the resources and entrepreneurial environment needed to build a company with the potential to reach €1B+ in value. Accountabilities:: Found, own, and lead an AI Research Lab startup, taking responsibility for its strategic, technical, and operational development. Define the company's technology vision, identify promising AI research opportunities, and translate innovative concepts into commercially viable products. Build and execute a long-term business strategy, with the ambition of scaling the venture toward €100M+ in annual revenue. Participate in a tailored entrepreneurial development programme designed to strengthen leadership, strategic thinking, and goal, time, and energy management. Build a high-performing team, leveraging an extensive professional network of more than 50,000 potential candidates and industry connections. Develop and refine the product through continuous iteration, working toward product-market fit. Establish effective go-to-market strategies, including building a sales organisation and developing scalable marketing operations. Prepare the startup for investment by developing its fundraising strategy, refining its business model, and engaging with potential investors. Benefit from intensive coaching and strategic guidance to position the company for a multi-million-euro funding round, with the ambition of securing investment within the first 12 months. Requirements: Based in Europe or the Americas, or willing to relocate to Austria or another suitable location. Demonstrated entrepreneurial ambition and a strong willingness to take full ownership of building and scaling a startup. A clear vision for developing an innovative venture in AI research or related technology fields. Strong technical understanding and the ability to identify opportunities to translate AI research and technological innovation into scalable business solutions. Ambition to build a high-growth company capable of reaching €100M+ in revenue, with the potential to achieve unicorn status. Excellent communication and interpersonal skills, with full professional proficiency in English. Strong leadership, strategic thinking, problem-solving, and decision-making capabilities. A proactive, resilient, and growth-oriented mindset, with the ability to navigate uncertainty and take calculated risks. A willingness to learn, adapt, and work closely with experienced entrepreneurs, mentors, investors, and industry experts. Benefits: Financial support: Choose between receiving a salary while building your startup as a directly employed entrepreneur or opting for up to €500,000 in startup funding. Founder mentorship: Receive weekly one-to-one mentoring and strategic sparring sessions with experienced unicorn founders and successful serial entrepreneurs. Exclusive community: Gain access to a network of top-performing founders, peers, and investors, representing the top 0.1% of the entrepreneurial ecosystem. Talent acquisition support: Access a network of more than 50,000 professionals to help identify and recruit exceptional talent for your startup. Fundraising assistance: Receive dedicat",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/3b3db054-7a85-4197-8793-ac4fff4b44ad",
-      "isLive": true
-    },
-    {
       "id": 2639844323,
       "externalId": "a3ea2e74-298b-4810-b5c2-a60fb122fe37",
       "title": "Marketing Manager",
@@ -4919,7 +4693,7 @@
       "minExp": 4,
       "maxExp": 6,
       "category": "marketing",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-11-29T15:26:15.556Z",
       "skills": [
         "Excel",
@@ -4948,7 +4722,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 14 أيام",
+      "age": "منذ 15 أيام",
       "publishedAt": "2026-11-20T08:43:26-05:00",
       "skills": [
         "Excel"
@@ -4973,7 +4747,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 14 أيام",
+      "age": "منذ 15 أيام",
       "publishedAt": "2026-11-20T08:42:41-05:00",
       "skills": [
         "Excel"
@@ -4998,7 +4772,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 15 أيام",
+      "age": "منذ 16 أيام",
       "publishedAt": "2026-11-19T17:22:11.306Z",
       "skills": [
         "Excel",
@@ -5026,7 +4800,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 16 أيام",
+      "age": "منذ 17 أيام",
       "publishedAt": "2026-11-18T16:10:01.940Z",
       "skills": [
         "SAP",
@@ -5057,7 +4831,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "technology",
-      "age": "منذ 18 أيام",
+      "age": "منذ 19 أيام",
       "publishedAt": "2026-11-16T14:55:16.967Z",
       "skills": [
         "Excel"
@@ -5139,7 +4913,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 24 أيام",
+      "age": "منذ 25 أيام",
       "publishedAt": "2026-11-10T09:37:49-05:00",
       "skills": [
         "Excel",
@@ -5165,7 +4939,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 24 أيام",
+      "age": "منذ 25 أيام",
       "publishedAt": "2026-11-10T09:37:49-05:00",
       "skills": [
         "Excel",
@@ -5242,7 +5016,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "legal",
-      "age": "منذ 36 أيام",
+      "age": "منذ 37 أيام",
       "publishedAt": "2026-10-29T18:19:21.691Z",
       "skills": [
         "Excel",
@@ -5271,7 +5045,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 36 أيام",
+      "age": "منذ 37 أيام",
       "publishedAt": "2026-10-29T15:45:59.006Z",
       "skills": [
         "SAP",
@@ -5415,7 +5189,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "sales",
-      "age": "منذ 44 أيام",
+      "age": "منذ 45 أيام",
       "publishedAt": "2026-10-21T12:14:36.095Z",
       "skills": [
         "Excel",
@@ -5549,7 +5323,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 53 أيام",
+      "age": "منذ 54 أيام",
       "publishedAt": "2026-10-12T12:22:58.148Z",
       "skills": [
         "Excel",
@@ -5578,7 +5352,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 57 أيام",
+      "age": "منذ 58 أيام",
       "publishedAt": "2026-10-08T13:58:08.204Z",
       "skills": [
         "SAP",
@@ -5609,7 +5383,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 57 أيام",
+      "age": "منذ 58 أيام",
       "publishedAt": "2026-10-08T13:52:32.927Z",
       "skills": [
         "SAP",
@@ -5640,7 +5414,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 57 أيام",
+      "age": "منذ 58 أيام",
       "publishedAt": "2026-10-08T13:36:09.377Z",
       "skills": [
         "Audit",
@@ -5833,7 +5607,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 72 أيام",
+      "age": "منذ 73 أيام",
       "publishedAt": "2026-09-23T17:48:28.416Z",
       "skills": [
         "Content"
@@ -5909,7 +5683,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 74 أيام",
+      "age": "منذ 75 أيام",
       "publishedAt": "2026-09-21T12:10:38.082Z",
       "skills": [
         "Excel",
@@ -6015,7 +5789,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 79 أيام",
+      "age": "منذ 80 أيام",
       "publishedAt": "2026-09-16T12:38:30.005Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -6040,7 +5814,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "general",
-      "age": "منذ 79 أيام",
+      "age": "منذ 80 أيام",
       "publishedAt": "2026-09-16T12:18:06.725Z",
       "skills": [
         "Finance",
@@ -6095,7 +5869,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 81 أيام",
+      "age": "منذ 82 أيام",
       "publishedAt": "2026-09-14T20:16:03.084Z",
       "skills": [
         "Excel",
@@ -6122,7 +5896,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "projects",
-      "age": "منذ 86 أيام",
+      "age": "منذ 87 أيام",
       "publishedAt": "2026-09-09T12:47:08.145Z",
       "skills": [
         "SAP"
@@ -6147,7 +5921,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "projects",
-      "age": "منذ 86 أيام",
+      "age": "منذ 87 أيام",
       "publishedAt": "2026-09-09T12:45:38.447Z",
       "skills": [
         "SAP"
@@ -6330,7 +6104,7 @@
       "minExp": 5,
       "maxExp": 8,
       "category": "marketing",
-      "age": "منذ 88 أيام",
+      "age": "منذ 89 أيام",
       "publishedAt": "2026-09-07T18:12:54.180Z",
       "skills": [
         "Excel",
@@ -6360,7 +6134,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 93 أيام",
+      "age": "منذ 94 أيام",
       "publishedAt": "2026-09-02T12:36:44.958Z",
       "skills": [
         "Excel",
@@ -6580,7 +6354,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 113 أيام",
+      "age": "منذ 114 أيام",
       "publishedAt": "2026-08-13T12:01:07.661Z",
       "skills": [
         "Operations"
@@ -6741,7 +6515,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 138 أيام",
+      "age": "منذ 139 أيام",
       "publishedAt": "2026-07-19T14:35:06.019Z",
       "skills": [
         "Finance",
@@ -6796,7 +6570,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 143 أيام",
+      "age": "منذ 144 أيام",
       "publishedAt": "2026-07-14T17:21:56.371Z",
       "skills": [
         "Research",
@@ -6822,7 +6596,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "translation",
-      "age": "منذ 149 أيام",
+      "age": "منذ 150 أيام",
       "publishedAt": "2026-07-08T12:41:35.292Z",
       "skills": [
         "Excel",
@@ -6876,7 +6650,7 @@
       "minExp": 0,
       "maxExp": 2,
       "category": "sales",
-      "age": "منذ 179 أيام",
+      "age": "منذ 180 أيام",
       "publishedAt": "2026-06-08T18:45:32.064Z",
       "skills": [
         "Customer Service",
@@ -6933,7 +6707,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 206 أيام",
+      "age": "منذ 207 أيام",
       "publishedAt": "2026-05-12T12:47:57.404Z",
       "skills": [
         "Excel",
@@ -7333,7 +7107,7 @@
       "minExp": 3,
       "maxExp": 4,
       "category": "security",
-      "age": "منذ 502 أيام",
+      "age": "منذ 503 أيام",
       "publishedAt": "2025-07-20T16:56:05.026Z",
       "skills": [
         "Audit",
@@ -7360,7 +7134,7 @@
       "minExp": 12,
       "maxExp": 20,
       "category": "general",
-      "age": "منذ 506 أيام",
+      "age": "منذ 507 أيام",
       "publishedAt": "2025-07-16T12:45:37.544Z",
       "skills": [
         "Excel",
@@ -7387,7 +7161,7 @@
       "minExp": 12,
       "maxExp": 20,
       "category": "general",
-      "age": "منذ 506 أيام",
+      "age": "منذ 507 أيام",
       "publishedAt": "2025-07-16T12:38:56.781Z",
       "skills": [
         "Excel",
@@ -7414,7 +7188,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "education",
-      "age": "منذ 553 أيام",
+      "age": "منذ 554 أيام",
       "publishedAt": "2025-05-30T14:36:01.234Z",
       "skills": [
         "Content"
@@ -7602,7 +7376,7 @@
       "minExp": 6,
       "maxExp": 14,
       "category": "customer",
-      "age": "منذ 764 أيام",
+      "age": "منذ 765 أيام",
       "publishedAt": "2024-10-31T12:09:49.201Z",
       "skills": [
         "Excel",
@@ -7659,7 +7433,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 890 أيام",
+      "age": "منذ 891 أيام",
       "publishedAt": "2024-06-27T12:18:56.852Z",
       "skills": [
         "Finance",
@@ -7689,7 +7463,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 926 أيام",
+      "age": "منذ 927 أيام",
       "publishedAt": "2024-05-22T12:17:49.028Z",
       "skills": [
         "Excel",
@@ -7720,7 +7494,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "translation",
-      "age": "منذ 2467 أيام",
+      "age": "منذ 2468 أيام",
       "publishedAt": "2020-03-03T19:47:29.279Z",
       "skills": [
         "Excel",
