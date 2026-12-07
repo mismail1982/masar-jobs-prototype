@@ -1,8 +1,385 @@
 {
-  "generatedAt": "2026-12-07T01:13:48.766Z",
-  "total": 256,
+  "generatedAt": "2026-12-07T09:53:17.225Z",
+  "total": 265,
   "feeds": 13,
   "jobs": [
+    {
+      "id": 183856163,
+      "externalId": "47af9c8f-cb9c-4a15-8f52-83133f9e6908",
+      "title": "TypeScript Engineer, JS Agent",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 3,
+      "maxExp": 5,
+      "category": "general",
+      "age": "اليوم",
+      "publishedAt": "2026-12-07T09:49:53.939Z",
+      "skills": [
+        "JavaScript",
+        "Excel",
+        "Research"
+      ],
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a TypeScript Engineer, JS Agent based in Romania. The TypeScript Engineer will take ownership of browser-side JavaScript agents, CDN integrations, and performance-critical SDKs powering advanced device intelligence and fraud detection solutions. This role goes beyond traditional frontend development, focusing on low-level browser engineering, security, resilience, and high-performance code. You will build and maintain lightweight, tamper-resistant JavaScript solutions designed to operate reliably across browsers and devices at massive scale. Working in an AI-first engineering environment, you will leverage coding agents to accelerate implementation while focusing on architecture, specifications, code quality, and technical decision-making. You will also collaborate with research, backend, security, and data science teams to develop innovative detection capabilities. This is an exciting opportunity to contribute to widely used open-source technologies and solve challenging engineering problems in a highly technical, globally distributed team. Accountabilities: Build, maintain, and continuously improve browser-side TypeScript and JavaScript agents used for device identification, bot detection, and risk assessment. Engineer lightweight, high-performance, and tamper-resistant code that minimizes its footprint, resists detection, and remains compatible across different browsers and environments. Design technical specifications, implementation guidelines, and acceptance criteria for AI coding agents such as Claude Code and GitHub Copilot, ensuring high-quality implementation outcomes. Review, debug, and validate AI-generated code, taking responsibility for its correctness, security, readability, performance, and maintainability. Monitor browser updates, plugin behaviors, emerging fingerprinting techniques, and changes in web technologies to maintain the reliability and effectiveness of the agent. Collaborate with research, backend, security, and data science teams to align browser signal collection with detection models and broader product capabilities. Develop comprehensive automated tests and contribute to continuous integration pipelines, ensuring reliable functionality across multiple browsers, platforms, and devices. Contribute to the development and maintenance of open-source JavaScript libraries, including community issue triage, release management, and ongoing project improvements. Take end-to-end ownership of assigned features, from technical design and implementation oversight to testing, deployment, and rollout. Build and maintain the AI agent development framework across repositories, including instruction files, reusable skills, and code-review personas, continuously improving workflows based on implementation feedback. Work primarily with native browser JavaScript APIs, maintaining a zero-third-party-library runtime approach while pushing TypeScript and associated development tools to their limits. Requirements: 3–5 years of professional experience with JavaScript and TypeScript, particularly in browser-based development environments. Demonstrated experience building and maintaining libraries, SDKs, or developer-facing tools, ideally in production environments. Hands-on experience using AI coding agents for real-world production development, with the ability to critically assess, debug, explain, and validate generated code. Deep understanding of browser JavaScript APIs, browser behavior, and the underlying mechanisms of web applications. Strong knowledge of asynchronous programming, parallel execution, and performance optimization. General understanding of HTTP protocols, web architecture, and web security principles. Proficiency with modern build tools such as Vite, Webpack, Rollup, and esbuild, including code minification and obfuscation techniques. Experience with modern testing framework",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/47af9c8f-cb9c-4a15-8f52-83133f9e6908",
+      "isLive": true
+    },
+    {
+      "id": 4295048480,
+      "externalId": "6511fff8-6827-40f0-9887-3f9e64d52825",
+      "title": "TypeScript Engineer, JS Agent",
+      "company": "Jobgether Partners",
+      "country": "الإمارات",
+      "region": "United Arab Emirates",
+      "location": "United Arab Emirates",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 3,
+      "maxExp": 5,
+      "category": "general",
+      "age": "اليوم",
+      "publishedAt": "2026-12-07T09:47:57.632Z",
+      "skills": [
+        "JavaScript",
+        "Excel",
+        "Research"
+      ],
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a TypeScript Engineer, JS Agent based in United Arab Emirates. The TypeScript Engineer will take ownership of browser-side JavaScript agents, CDN integrations, and performance-critical SDKs powering advanced device intelligence and fraud detection solutions. This role goes beyond traditional frontend development, focusing on low-level browser engineering, security, resilience, and high-performance code. You will build and maintain lightweight, tamper-resistant JavaScript solutions designed to operate reliably across browsers and devices at massive scale. Working in an AI-first engineering environment, you will leverage coding agents to accelerate implementation while focusing on architecture, specifications, code quality, and technical decision-making. You will also collaborate with research, backend, security, and data science teams to develop innovative detection capabilities. This is an exciting opportunity to contribute to widely used open-source technologies and solve challenging engineering problems in a highly technical, globally distributed team. Accountabilities: Build, maintain, and continuously improve browser-side TypeScript and JavaScript agents used for device identification, bot detection, and risk assessment. Engineer lightweight, high-performance, and tamper-resistant code that minimizes its footprint, resists detection, and remains compatible across different browsers and environments. Design technical specifications, implementation guidelines, and acceptance criteria for AI coding agents such as Claude Code and GitHub Copilot, ensuring high-quality implementation outcomes. Review, debug, and validate AI-generated code, taking responsibility for its correctness, security, readability, performance, and maintainability. Monitor browser updates, plugin behaviors, emerging fingerprinting techniques, and changes in web technologies to maintain the reliability and effectiveness of the agent. Collaborate with research, backend, security, and data science teams to align browser signal collection with detection models and broader product capabilities. Develop comprehensive automated tests and contribute to continuous integration pipelines, ensuring reliable functionality across multiple browsers, platforms, and devices. Contribute to the development and maintenance of open-source JavaScript libraries, including community issue triage, release management, and ongoing project improvements. Take end-to-end ownership of assigned features, from technical design and implementation oversight to testing, deployment, and rollout. Build and maintain the AI agent development framework across repositories, including instruction files, reusable skills, and code-review personas, continuously improving workflows based on implementation feedback. Work primarily with native browser JavaScript APIs, maintaining a zero-third-party-library runtime approach while pushing TypeScript and associated development tools to their limits. Requirements: 3–5 years of professional experience with JavaScript and TypeScript, particularly in browser-based development environments. Demonstrated experience building and maintaining libraries, SDKs, or developer-facing tools, ideally in production environments. Hands-on experience using AI coding agents for real-world production development, with the ability to critically assess, debug, explain, and validate generated code. Deep understanding of browser JavaScript APIs, browser behavior, and the underlying mechanisms of web applications. Strong knowledge of asynchronous programming, parallel execution, and performance optimization. General understanding of HTTP protocols, web architecture, and web security principles. Proficiency with modern build tools such as Vite, Webpack, Rollup, and esbuild, including code minification and obfuscation techniques. Experience with modern test",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/6511fff8-6827-40f0-9887-3f9e64d52825",
+      "isLive": true
+    },
+    {
+      "id": 3565704204,
+      "externalId": "93f632bb-9afe-4351-83ba-162c4bb4af6a",
+      "title": "TypeScript Engineer, JS Agent",
+      "company": "Jobgether Partners",
+      "country": "السعودية",
+      "region": "Saudi Arabia",
+      "location": "Saudi Arabia",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 3,
+      "maxExp": 5,
+      "category": "general",
+      "age": "اليوم",
+      "publishedAt": "2026-12-07T09:47:16.705Z",
+      "skills": [
+        "JavaScript",
+        "Excel",
+        "Research"
+      ],
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a TypeScript Engineer, JS Agent based in Saudi Arabia. The TypeScript Engineer will take ownership of browser-side JavaScript agents, CDN integrations, and performance-critical SDKs powering advanced device intelligence and fraud detection solutions. This role goes beyond traditional frontend development, focusing on low-level browser engineering, security, resilience, and high-performance code. You will build and maintain lightweight, tamper-resistant JavaScript solutions designed to operate reliably across browsers and devices at massive scale. Working in an AI-first engineering environment, you will leverage coding agents to accelerate implementation while focusing on architecture, specifications, code quality, and technical decision-making. You will also collaborate with research, backend, security, and data science teams to develop innovative detection capabilities. This is an exciting opportunity to contribute to widely used open-source technologies and solve challenging engineering problems in a highly technical, globally distributed team. Accountabilities: Build, maintain, and continuously improve browser-side TypeScript and JavaScript agents used for device identification, bot detection, and risk assessment. Engineer lightweight, high-performance, and tamper-resistant code that minimizes its footprint, resists detection, and remains compatible across different browsers and environments. Design technical specifications, implementation guidelines, and acceptance criteria for AI coding agents such as Claude Code and GitHub Copilot, ensuring high-quality implementation outcomes. Review, debug, and validate AI-generated code, taking responsibility for its correctness, security, readability, performance, and maintainability. Monitor browser updates, plugin behaviors, emerging fingerprinting techniques, and changes in web technologies to maintain the reliability and effectiveness of the agent. Collaborate with research, backend, security, and data science teams to align browser signal collection with detection models and broader product capabilities. Develop comprehensive automated tests and contribute to continuous integration pipelines, ensuring reliable functionality across multiple browsers, platforms, and devices. Contribute to the development and maintenance of open-source JavaScript libraries, including community issue triage, release management, and ongoing project improvements. Take end-to-end ownership of assigned features, from technical design and implementation oversight to testing, deployment, and rollout. Build and maintain the AI agent development framework across repositories, including instruction files, reusable skills, and code-review personas, continuously improving workflows based on implementation feedback. Work primarily with native browser JavaScript APIs, maintaining a zero-third-party-library runtime approach while pushing TypeScript and associated development tools to their limits. Requirements: 3–5 years of professional experience with JavaScript and TypeScript, particularly in browser-based development environments. Demonstrated experience building and maintaining libraries, SDKs, or developer-facing tools, ideally in production environments. Hands-on experience using AI coding agents for real-world production development, with the ability to critically assess, debug, explain, and validate generated code. Deep understanding of browser JavaScript APIs, browser behavior, and the underlying mechanisms of web applications. Strong knowledge of asynchronous programming, parallel execution, and performance optimization. General understanding of HTTP protocols, web architecture, and web security principles. Proficiency with modern build tools such as Vite, Webpack, Rollup, and esbuild, including code minification and obfuscation techniques. Experience with modern testing fram",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/93f632bb-9afe-4351-83ba-162c4bb4af6a",
+      "isLive": true
+    },
+    {
+      "id": 4221957964,
+      "externalId": "256e3c8d-7579-4650-8951-180b4df62de9",
+      "title": "Senior Director, Total Rewards",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 8,
+      "maxExp": 10,
+      "category": "general",
+      "age": "اليوم",
+      "publishedAt": "2026-12-07T09:36:58.631Z",
+      "skills": [
+        "PMP",
+        "Power BI",
+        "Excel",
+        "Accounting",
+        "Audit",
+        "Finance",
+        "Insurance"
+      ],
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Senior Director, Total Rewards based in Romania. The Senior Director, Total Rewards will lead the operational strategy and execution of comprehensive Total Rewards programs, ensuring scalable, efficient, and technology-driven processes. This leadership role oversees compensation, benefits, retirement, recognition, leave administration, and regulatory compliance. You will drive operational excellence, optimize HR systems, and leverage automation and AI to enhance service delivery and employee experience. Working closely with HR, Finance, Payroll, HRIS, Legal, and external partners, you will lead enterprise-wide initiatives and continuous improvement projects. You will also oversee vendor relationships, data analytics, governance, and risk management while developing a high-performing operations team. This is an opportunity to shape the future of Total Rewards operations in a dynamic, growth-oriented environment. Accountabilities: Develop and execute the Total Rewards operational strategy, annual roadmaps, governance frameworks, and service delivery standards across compensation, benefits, retirement, leave administration, and recognition. Lead operational excellence and continuous improvement initiatives, simplifying, standardizing, and automating processes while implementing Lean methodologies and scalable performance metrics. Provide executive oversight of enterprise-wide Total Rewards projects, including annual compensation planning, open enrollment, benefits and retirement implementations, HR technology transformations, mergers and acquisitions, and compliance initiatives. Oversee Total Rewards systems and technology platforms, including Workday in partnership with HRIS, benefits and retirement platforms, leave management solutions, recognition tools, and workflow automation systems. Develop data analytics strategies, executive dashboards, and operational KPIs to monitor benefit utilization, healthcare costs, compensation trends, retirement participation, leave utilization, and service performance. Ensure compliance with applicable regulations, including ACA, ERISA, HIPAA, COBRA, IRS and DOL requirements, Medicare reporting, Section 125, retirement plan regulations, state leave laws, and relevant wage-and-hour requirements. Manage regulatory monitoring, audits, reporting, documentation, risk assessments, and corrective action plans in collaboration with Legal and other internal stakeholders. Lead vendor strategy and operational relationships, overseeing performance reviews, service-level agreements, contractual obligations, implementations, escalations, renewals, and continuous improvement opportunities. Establish and maintain operational documentation, including standard operating procedures, playbooks, workflow diagrams, training materials, communication templates, and business continuity plans. Build strong cross-functional partnerships with Payroll, Finance, Accounting, HRIS, Core HR, Talent Acquisition, Internal Communications, consultants, and external vendors. Lead, coach, and develop the Total Rewards Operations team, establishing performance expectations, supporting professional development, building succession plans, and fostering a culture of accountability, innovation, and operational excellence. Requirements: Bachelor's degree in Human Resources, Business Administration, Finance, Analytics, Information Systems, or a related field. 8–10 years of progressive professional experience in Total Rewards, HR Operations, Benefits, Compensation, HRIS, or related disciplines. At least 3 years of experience leading cross-functional initiatives, operational teams, or enterprise-level projects. Demonstrated experience designing scalable operational processes, establishing governance frameworks, and managing HR technology implementations. Strong knowledge of benefits administration, retirement pl",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/256e3c8d-7579-4650-8951-180b4df62de9",
+      "isLive": true
+    },
+    {
+      "id": 2793474981,
+      "externalId": "e190fd8c-e522-4b85-89dc-08eb6a4f01f8",
+      "title": "Senior Director, Total Rewards",
+      "company": "Jobgether Partners",
+      "country": "الإمارات",
+      "region": "United Arab Emirates",
+      "location": "United Arab Emirates",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 8,
+      "maxExp": 10,
+      "category": "general",
+      "age": "اليوم",
+      "publishedAt": "2026-12-07T09:34:26.521Z",
+      "skills": [
+        "PMP",
+        "Power BI",
+        "Excel",
+        "Accounting",
+        "Audit",
+        "Finance",
+        "Insurance"
+      ],
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Senior Director, Total Rewards based in United Arab Emirates. The Senior Director, Total Rewards will lead the operational strategy and execution of comprehensive Total Rewards programs, ensuring scalable, efficient, and technology-driven processes. This leadership role oversees compensation, benefits, retirement, recognition, leave administration, and regulatory compliance. You will drive operational excellence, optimize HR systems, and leverage automation and AI to enhance service delivery and employee experience. Working closely with HR, Finance, Payroll, HRIS, Legal, and external partners, you will lead enterprise-wide initiatives and continuous improvement projects. You will also oversee vendor relationships, data analytics, governance, and risk management while developing a high-performing operations team. This is an opportunity to shape the future of Total Rewards operations in a dynamic, growth-oriented environment. Accountabilities: Develop and execute the Total Rewards operational strategy, annual roadmaps, governance frameworks, and service delivery standards across compensation, benefits, retirement, leave administration, and recognition. Lead operational excellence and continuous improvement initiatives, simplifying, standardizing, and automating processes while implementing Lean methodologies and scalable performance metrics. Provide executive oversight of enterprise-wide Total Rewards projects, including annual compensation planning, open enrollment, benefits and retirement implementations, HR technology transformations, mergers and acquisitions, and compliance initiatives. Oversee Total Rewards systems and technology platforms, including Workday in partnership with HRIS, benefits and retirement platforms, leave management solutions, recognition tools, and workflow automation systems. Develop data analytics strategies, executive dashboards, and operational KPIs to monitor benefit utilization, healthcare costs, compensation trends, retirement participation, leave utilization, and service performance. Ensure compliance with applicable regulations, including ACA, ERISA, HIPAA, COBRA, IRS and DOL requirements, Medicare reporting, Section 125, retirement plan regulations, state leave laws, and relevant wage-and-hour requirements. Manage regulatory monitoring, audits, reporting, documentation, risk assessments, and corrective action plans in collaboration with Legal and other internal stakeholders. Lead vendor strategy and operational relationships, overseeing performance reviews, service-level agreements, contractual obligations, implementations, escalations, renewals, and continuous improvement opportunities. Establish and maintain operational documentation, including standard operating procedures, playbooks, workflow diagrams, training materials, communication templates, and business continuity plans. Build strong cross-functional partnerships with Payroll, Finance, Accounting, HRIS, Core HR, Talent Acquisition, Internal Communications, consultants, and external vendors. Lead, coach, and develop the Total Rewards Operations team, establishing performance expectations, supporting professional development, building succession plans, and fostering a culture of accountability, innovation, and operational excellence. Requirements: Bachelor's degree in Human Resources, Business Administration, Finance, Analytics, Information Systems, or a related field. 8–10 years of progressive professional experience in Total Rewards, HR Operations, Benefits, Compensation, HRIS, or related disciplines. At least 3 years of experience leading cross-functional initiatives, operational teams, or enterprise-level projects. Demonstrated experience designing scalable operational processes, establishing governance frameworks, and managing HR technology implementations. Strong knowledge of benefits administration, ",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/e190fd8c-e522-4b85-89dc-08eb6a4f01f8",
+      "isLive": true
+    },
+    {
+      "id": 1905942330,
+      "externalId": "119c1492-7d2c-47a1-ae6f-251b476de680",
+      "title": "Senior Director, Total Rewards",
+      "company": "Jobgether Partners",
+      "country": "السعودية",
+      "region": "Saudi Arabia",
+      "location": "Saudi Arabia",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 8,
+      "maxExp": 10,
+      "category": "general",
+      "age": "اليوم",
+      "publishedAt": "2026-12-07T09:33:36.655Z",
+      "skills": [
+        "PMP",
+        "Power BI",
+        "Excel",
+        "Accounting",
+        "Audit",
+        "Finance",
+        "Insurance"
+      ],
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Senior Director, Total Rewards based in Saudi Arabia. The Senior Director, Total Rewards will lead the operational strategy and execution of comprehensive Total Rewards programs, ensuring scalable, efficient, and technology-driven processes. This leadership role oversees compensation, benefits, retirement, recognition, leave administration, and regulatory compliance. You will drive operational excellence, optimize HR systems, and leverage automation and AI to enhance service delivery and employee experience. Working closely with HR, Finance, Payroll, HRIS, Legal, and external partners, you will lead enterprise-wide initiatives and continuous improvement projects. You will also oversee vendor relationships, data analytics, governance, and risk management while developing a high-performing operations team. This is an opportunity to shape the future of Total Rewards operations in a dynamic, growth-oriented environment. Accountabilities: Develop and execute the Total Rewards operational strategy, annual roadmaps, governance frameworks, and service delivery standards across compensation, benefits, retirement, leave administration, and recognition. Lead operational excellence and continuous improvement initiatives, simplifying, standardizing, and automating processes while implementing Lean methodologies and scalable performance metrics. Provide executive oversight of enterprise-wide Total Rewards projects, including annual compensation planning, open enrollment, benefits and retirement implementations, HR technology transformations, mergers and acquisitions, and compliance initiatives. Oversee Total Rewards systems and technology platforms, including Workday in partnership with HRIS, benefits and retirement platforms, leave management solutions, recognition tools, and workflow automation systems. Develop data analytics strategies, executive dashboards, and operational KPIs to monitor benefit utilization, healthcare costs, compensation trends, retirement participation, leave utilization, and service performance. Ensure compliance with applicable regulations, including ACA, ERISA, HIPAA, COBRA, IRS and DOL requirements, Medicare reporting, Section 125, retirement plan regulations, state leave laws, and relevant wage-and-hour requirements. Manage regulatory monitoring, audits, reporting, documentation, risk assessments, and corrective action plans in collaboration with Legal and other internal stakeholders. Lead vendor strategy and operational relationships, overseeing performance reviews, service-level agreements, contractual obligations, implementations, escalations, renewals, and continuous improvement opportunities. Establish and maintain operational documentation, including standard operating procedures, playbooks, workflow diagrams, training materials, communication templates, and business continuity plans. Build strong cross-functional partnerships with Payroll, Finance, Accounting, HRIS, Core HR, Talent Acquisition, Internal Communications, consultants, and external vendors. Lead, coach, and develop the Total Rewards Operations team, establishing performance expectations, supporting professional development, building succession plans, and fostering a culture of accountability, innovation, and operational excellence. Requirements: Bachelor's degree in Human Resources, Business Administration, Finance, Analytics, Information Systems, or a related field. 8–10 years of progressive professional experience in Total Rewards, HR Operations, Benefits, Compensation, HRIS, or related disciplines. At least 3 years of experience leading cross-functional initiatives, operational teams, or enterprise-level projects. Demonstrated experience designing scalable operational processes, establishing governance frameworks, and managing HR technology implementations. Strong knowledge of benefits administration, retireme",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/119c1492-7d2c-47a1-ae6f-251b476de680",
+      "isLive": true
+    },
+    {
+      "id": 3499616338,
+      "externalId": "7a174fed-c308-4814-a13a-a4600040d330",
+      "title": "Senior Machine Learning Engineer: ML Recall / Search Quality",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 4,
+      "maxExp": 12,
+      "category": "education",
+      "age": "اليوم",
+      "publishedAt": "2026-12-07T07:50:02.019Z",
+      "skills": [
+        "Python",
+        "Excel",
+        "Research"
+      ],
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Senior Machine Learning Engineer: ML Recall / Search Quality based in Romania. We are looking for an experienced Machine Learning Engineer to build and optimise advanced AI-powered search and discovery systems used by leading global e-commerce businesses. Depending on the team you join, you will focus on improving search relevance and quality or developing high-performance retrieval systems that surface the most relevant products in milliseconds. You will work with modern deep learning architectures, transformer models, dense and sparse retrieval, and multimodal search technologies. The role combines hands-on machine learning engineering with applied research, experimentation and production deployment. You will tackle complex challenges across more than 40 languages and 20 industry domains, developing models that generalise at scale without relying on customer-specific rules. Your work will be validated through live experiments and A/B testing, with a direct impact on search performance, user experience and business outcomes. Accountabilities: Design, train, fine-tune and deploy production machine learning models for search retrieval, relevance evaluation and recommendation systems. Develop and improve search recall capabilities using modern retrieval architectures, including dense and sparse models and query-understanding techniques. Build and optimise LLM-based evaluation models that assess search relevance, interpret user intent, represent complex product catalogues and align model judgments with real user behaviour. Develop real-time search quality solutions involving reranking, filtering and signal computation, balancing relevance improvements with strict latency requirements. Build automated quality-monitoring pipelines to detect performance degradations, identify underperforming patterns and generate actionable insights. Develop agent-based systems that recommend improvements to product data and search configurations. Contribute to visual and multimodal search capabilities, including image search, visual recommendations and \"shop the look\" experiences. Build and maintain reusable deep learning models and platform capabilities that can be leveraged by other engineering teams. Design evaluation methodologies and establish reliable ground truth for measuring retrieval quality, including identifying relevant products that existing search results may fail to surface. Experiment with new model architectures and approaches, run A/B tests on live traffic and measure their impact on search quality and business performance. Own machine learning models throughout their lifecycle, from problem definition and experimentation to deployment, monitoring and continuous improvement. Requirements: At least 4 years of experience building and deploying production machine learning systems. Professional experience with search, information retrieval or recommendation systems. Hands-on experience training, fine-tuning and evaluating transformer-based models. Strong programming skills in Python and practical experience with PyTorch. Familiarity with data orchestration and processing tools such as Apache Spark and Airflow. Experience owning machine learning models end to end, from problem framing and model development through deployment and production rollout. Proven ability to design, execute and analyse A/B tests to validate model performance and business impact. Understanding of retrieval architectures, model evaluation and the trade-offs between search quality, computational efficiency and latency. Strong analytical and problem-solving skills, with the ability to investigate complex technical challenges and translate findings into practical solutions. Excellent English communication skills and the ability to collaborate effectively within a distributed, cross-functional team. Benefits: Fully remote working arrang",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/7a174fed-c308-4814-a13a-a4600040d330",
+      "isLive": true
+    },
+    {
+      "id": 853119998,
+      "externalId": "a6d4f021-c6c3-4ee7-bfbf-e337b9597e57",
+      "title": "Microsoft Fabric Capacity Manager, Fabric & Power BI Administration",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "administration",
+      "age": "اليوم",
+      "publishedAt": "2026-12-07T06:55:39.228Z",
+      "skills": [
+        "Power BI",
+        "Administration",
+        "Operations"
+      ],
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Microsoft Fabric Capacity Manager, Fabric & Power BI Administration based in Romania. We are looking for an experienced Microsoft Fabric Capacity Manager to oversee the day-to-day administration and optimisation of a dedicated Microsoft Fabric environment. In this remote role, you will ensure that capacity remains secure, stable, appropriately sized and efficiently utilised. You will take ownership of capacity monitoring, workspace governance, access management and performance troubleshooting across Power BI and Fabric workloads. Working with technical teams and business stakeholders, you will establish clear operational standards and proactive monitoring practices. Your expertise will help improve platform reliability, manage consumption and support the effective use of analytics and AI capabilities. This opportunity is open to candidates based in Europe who have the right to work in Europe and can travel at the beginning of the project and when required. Accountabilities: Administer Microsoft Fabric capacity settings, features, permissions and Microsoft Entra ID security groups. Monitor capacity utilisation, capacity unit (CU) consumption, throttling, rejected operations and major workload consumers using the Fabric Capacity Metrics app. Coordinate workspace creation, migration, capacity assignment and access governance, ensuring a structured onboarding process covering ownership, workload classification, expected consumption, security design, performance testing and recovery arrangements. Investigate and troubleshoot Power BI and Fabric performance issues involving visuals, DAX queries, semantic models, data refreshes, notebooks, pipelines and AI workloads. Define remediation actions, track progress and escalate unresolved issues. Review workspace security standards and ensure appropriate Dev/Test/Prod practices are followed. Monitor Copilot and AI Functions consumption, coordinating with solution owners while leaving business-specific model maintenance under their responsibility. Establish fair-use policies covering refresh frequency, model size, visual density, AI consumption and background processing. Define utilisation and throttling thresholds, proactive alerts and escalation procedures. Maintain operational documentation, including the capacity runbook, ownership register, issue backlog and management reports. Requirements: Bachelor's or Master's degree in a relevant field. At least 5 years of relevant IT experience. Strong hands-on experience administering Microsoft Fabric capacity. Advanced Power BI performance troubleshooting and optimisation skills. Solid understanding of Fabric Capacity Metrics, capacity units (CUs), throttling, smoothing, refresh behaviour and workload optimisation. Experience with workspace security, deployment pipelines and environment governance. Practical experience with DAX, Power Query, DAX Studio, Tabular Editor and data modelling. Familiarity with semantic models and Microsoft Entra ID. Strong analytical, problem-solving and communication skills, with the ability to coordinate remediation activities and communicate technical issues clearly. Based in Europe, with the legal right to work in Europe. Travel must be possible at the start of the project and when required. Key technologies: Microsoft Fabric, Fabric Capacity Administration, Power BI, Power BI Administration, Performance Tuning, DAX, Power Query, DAX Studio, Tabular Editor, Data Modelling, Semantic Models, Microsoft Entra ID, Deployment Pipelines and Fabric Capacity Metrics. Benefits: Remote working arrangement within Europe. Opportunity to take ownership of a dedicated Microsoft Fabric capacity environment. Exposure to a broad range of Microsoft Fabric, Power BI, analytics and AI workloads. Opportunity to contribute to platform optimisation, security and operational governance. International project",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/a6d4f021-c6c3-4ee7-bfbf-e337b9597e57",
+      "isLive": true
+    },
+    {
+      "id": 872033437,
+      "externalId": "e1007358-21aa-4a22-8c60-4546c3cbed6a",
+      "title": "Fintech Co-Founder / CMO",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "general",
+      "age": "اليوم",
+      "publishedAt": "2026-12-07T06:44:01.312Z",
+      "skills": [
+        "Excel",
+        "Sales",
+        "Marketing",
+        "Operations",
+        "Leadership"
+      ],
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Fintech Co-Founder / CMO based in Romania. This opportunity is designed for an ambitious entrepreneur ready to build and scale an independent fintech startup with the potential to become a high-growth business. As a founder, you will take full ownership of your venture, shaping its vision, strategy, product, and go-to-market approach. You will benefit from personalized guidance from experienced serial entrepreneurs and founders who have built and scaled successful companies. Through a tailored development program, you will strengthen your leadership, execution, and business-building capabilities. You will also gain access to an extensive network of professionals, peers, and investors to support team building, customer acquisition, and fundraising. The goal is to help you achieve product-market fit and build a scalable business with the potential to reach significant revenue milestones. Accountabilities: Found, own, and lead an independent startup in the fintech sector, taking responsibility for its strategy, operations, growth, and long-term success. Define the company's vision, business model, and market positioning, developing a clear roadmap toward building a high-growth venture. Lead product development and continuously refine the offering through experimentation, customer feedback, and market validation until achieving product-market fit. Develop and execute the go-to-market strategy, including building a scalable marketing engine and establishing an effective sales organization. Recruit, develop, and lead a high-performing team, leveraging an extensive professional network and guidance from experienced entrepreneurs. Participate in a personalized founder development program focused on improving goal setting, time management, energy management, leadership, and execution. Engage in regular one-to-one mentoring and strategic discussions with experienced founders to address business challenges and accelerate growth. Prepare the startup for fundraising by refining its business model, investment proposition, growth strategy, and pitch materials. Build relationships with investors and pursue funding opportunities, with support aimed at securing a multi-million-euro investment round. Take full accountability for scaling the business toward ambitious revenue targets, potentially exceeding €100 million. Requirements: Based in Europe or the Americas, or willing to relocate to an eligible location. Strong entrepreneurial ambition and a genuine commitment to founding, owning, and scaling a startup. Willingness to take full responsibility for building a company, making strategic decisions, and managing the challenges of entrepreneurship. Interest in developing a fintech venture with the ambition to create a high-growth business. Excellent spoken and written English communication skills. Strong leadership, strategic thinking, decision-making, and problem-solving abilities. Ability to operate independently, take initiative, and maintain focus in a demanding and fast-moving entrepreneurial environment. Motivation to learn from experienced founders, apply feedback, and continuously develop as a business leader. Benefits: Financial support: Option to receive a salary while building your startup through direct employment, or choose an alternative funding option of up to €500,000. Founder mentorship: Weekly one-to-one strategic sparring sessions with experienced unicorn founders and serial entrepreneurs. Exclusive community: Access to a network of high-performing founders, peers, and investors. Talent acquisition support: Access to a network of more than 50,000 professionals to help recruit and build a strong founding team. Go-to-market guidance: Practical support in achieving product-market fit, developing customer acquisition strategies, and building a sales or marketing engine. Personalized development: A cus",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/e1007358-21aa-4a22-8c60-4546c3cbed6a",
+      "isLive": true
+    },
+    {
+      "id": 3093663808,
+      "externalId": "375536cb-18e2-43c4-a305-4460aca2b041",
+      "title": "AI Customer Service Consultant",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "customer",
+      "age": "اليوم",
+      "publishedAt": "2026-12-07T05:30:53.727Z",
+      "skills": [
+        "Excel",
+        "Education",
+        "Customer Service",
+        "Sales",
+        "Compliance",
+        "Operations",
+        "Translation"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AI Customer Service Consultant based in Romania. In this role, you will lead the design and implementation of AI-powered customer service solutions for a leading European online automotive marketplace. You will work at the intersection of artificial intelligence, customer experience, and Salesforce technology, helping transform how customer enquiries are handled. Collaborating closely with customer service teams and technical specialists, you will identify high-impact use cases and translate operational needs into practical AI solutions. You will oversee the development of intelligent self-service journeys, agent assistance capabilities, and automated workflows while ensuring data protection and service quality. Beyond implementation, you will drive testing, performance measurement, training, and knowledge transfer to ensure long-term adoption. This consulting opportunity offers the chance to deliver measurable results through innovative AI technologies in a complex, high-volume service environment. Accountabilities:: Identify, assess, and prioritize AI use cases within customer service operations, recommending an initial implementation that can be launched quickly and deliver measurable value. Design AI-powered customer self-service journeys for both consumer and business customers, initially focusing on web chat interactions. Define escalation processes that transfer complex or sensitive enquiries to human service agents while preserving relevant conversation history and customer context. Design AI-assisted capabilities for customer service teams, including case classification, intelligent routing, enquiry summarization, translation, and suggested responses for human review. Leverage Salesforce Service Cloud and Agentforce technologies to develop solutions aligned with existing CRM platforms, knowledge repositories, and related business systems. Establish success metrics, quality monitoring frameworks, testing methodologies, and performance indicators to evaluate solution effectiveness. Monitor implementation progress, assess outcomes, and communicate project performance and recommendations to leadership and relevant stakeholders. Collaborate with client stakeholders to establish appropriate safeguards for data access, customer information protection, and responsible AI implementation. Facilitate workshops with customer service representatives, product teams, and business stakeholders to understand operational challenges and identify improvement opportunities. Analyze existing service processes, identify root causes of inefficiencies, and translate findings into practical AI-enabled improvements. Lead change management, user training, and adoption initiatives to ensure customer service teams can independently operate, monitor, and continuously improve the solution. Develop a phased implementation roadmap covering initial deployment, testing, optimization, and structured knowledge transfer over approximately 12 months. Coordinate the final handover to internal teams, ensuring they have the knowledge and capabilities required to maintain the AI solution. Contribute to an optional assessment of a voice automation pilot integrated with the existing contact center infrastructure. Requirements: Proven experience as an Architect or Technical Lead on at least one Agentforce implementation successfully deployed in a production environment, preferably using Salesforce Service Cloud. Recent hands-on Agentforce project experience, ideally involving a production deployment completed within the last 9 to 12 months. Ability to demonstrate previous implementation outcomes, measurable business results, and your individual contribution to the project. Deep expertise in Salesforce Service Cloud, including Email-to-Case, Omni-Channel routing, Knowledge Management, case lifecycle management, entitlements, and Service",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/375536cb-18e2-43c4-a305-4460aca2b041",
+      "isLive": true
+    },
+    {
+      "id": 2140769077,
+      "externalId": "b6a8cbf7-93f1-4c29-bbc8-dad71c1eade3",
+      "title": "Head of Digital Experience, Web & AI Search",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "general",
+      "age": "اليوم",
+      "publishedAt": "2026-12-07T05:03:09.952Z",
+      "skills": [
+        "JavaScript",
+        "Audit",
+        "Research",
+        "Sales",
+        "Marketing",
+        "Content",
+        "Operations"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Head of Digital Experience, Web & AI Search based in Romania. In this role, you will take full ownership of the organization's website and primary digital channels, driving their performance, visibility, and conversion. You will combine hands-on web development, digital strategy, SEO, and emerging AI search optimization to create high-performing digital experiences. Working across marketing, product, creative, and engineering teams, you will ensure that digital platforms effectively support both enterprise customers and self-service developer audiences. You will lead website improvements, leverage AI-powered development tools, and continuously optimize the customer journey through data-driven decisions. This is an individual contributor position offering significant autonomy, direct exposure to leadership, and the opportunity to shape a company's digital presence in a rapidly evolving technology landscape. The role is remote across Europe, with flexible working arrangements and measurable business impact. Accountabilities:: Take full ownership of the corporate website and primary digital channels, managing day-to-day operations, updates, backups, staging environments, maintenance, and troubleshooting. Lead the technical and strategic development of the website, including auditing existing infrastructure and implementing a prioritized improvement roadmap. Develop and execute comprehensive SEO strategies covering keyword research, website architecture, internal linking, redirects, international SEO, metadata, heading structures, and structured data. Drive Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO), ensuring website content is accessible, understandable, and easily cited by AI assistants and search platforms. Implement AI-friendly website infrastructure, including structured data, llms.txt files, crawler policies, and lightweight HTML or Markdown versions of essential pages. Monitor AI search visibility across platforms such as ChatGPT, Claude, Gemini, Perplexity, Copilot, and Google AI Overviews, identifying opportunities to improve brand recommendations and citations. Analyze competitor visibility in traditional and AI-powered search results, identifying content gaps and collaborating with marketing teams to strengthen online authority. Design, develop, and optimize landing pages and website sections that support both enterprise buying journeys and self-service developer experiences. Use AI-assisted coding tools to accelerate website development, create prototypes, implement new features, and maintain production-ready code through version control. Ensure website design consistency by working within established design systems and collaborating with creative teams on visual improvements and user experience. Oversee website hosting performance and coordinate with IT and engineering teams on DNS, SSL, Cloudflare, caching, security, and infrastructure-related matters. Monitor and improve website performance, including response times, Core Web Vitals, technical errors, and overall user experience. Track digital performance across Google Analytics, Google Search Console, Google Tag Manager, HubSpot, and AI visibility platforms. Plan and execute continuous A/B testing to improve enterprise demo requests, lead generation, and self-service developer registrations. Establish monthly performance reporting covering website traffic, engagement, search visibility, enterprise pipeline attribution, and self-service conversion rates. Collaborate with Product Marketing, Content, Documentation, Marketing Operations, Creative, IT, and Engineering teams to ensure consistent messaging, effective lead flows, and optimized digital experiences. Requirements: At least 5 years of professional experience building, managing, and optimizing B2B websites. Proven experience balancing enterprise sales j",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/b6a8cbf7-93f1-4c29-bbc8-dad71c1eade3",
+      "isLive": true
+    },
+    {
+      "id": 2296665251,
+      "externalId": "dc2a3de9-b806-4e2f-a172-224a062c5a36",
+      "title": "HSO International- Senior Program Manager",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 5,
+      "maxExp": 13,
+      "category": "projects",
+      "age": "اليوم",
+      "publishedAt": "2026-12-07T05:00:40.693Z",
+      "skills": [
+        "Excel",
+        "Sales",
+        "Leadership"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Program Manager – HSO International based in Romania. As a Senior Program Manager, you will lead complex, large-scale digital transformation programs, ensuring that multiple projects and workstreams deliver measurable business outcomes. You will oversee the full program lifecycle, from strategic planning and mobilization to execution, governance, and value realization. Working across international teams, you will establish clear roadmaps, manage dependencies, and guide critical decisions involving scope, timelines, costs, and resources. You will collaborate closely with senior stakeholders, customers, architects, and delivery teams to maintain alignment and protect solution quality. This role combines strategic leadership with delivery oversight in Microsoft Dynamics 365, Data, and AI transformation environments. It offers the opportunity to influence global initiatives while developing high-performing teams and strengthening organizational delivery excellence. Accountabilities:: Lead complex, multi-workstream transformation programs involving Microsoft Dynamics 365, Data, and AI, taking end-to-end responsibility for delivery outcomes. Develop and maintain integrated program roadmaps covering scope, milestones, dependencies, architecture, technical environments, and customer readiness. Establish and manage effective program governance, including steering committees, architecture boards, risk reviews, and change control processes. Align program execution with business objectives by defining expected benefits, monitoring performance indicators, and ensuring measurable value realization. Shape delivery strategies, organizational structures, and commercial approaches during pre-sales and program mobilization. Contribute to Statements of Work (SOW), ensuring clarity around assumptions, risks, delivery costs, team structures, project milestones, and change management. Ensure appropriate program leadership and resource coverage across solution architecture, integration, testing, project management, and PMO functions. Safeguard architectural and solution integrity by monitoring integration, data, security, and non-functional requirements in collaboration with technical leads. Maintain visibility over critical delivery activities, including backlog quality, requirements, testing readiness, defect management, data migration, and go-live preparation. Implement disciplined risk, assumption, issue, and dependency (RAID) management practices, providing fact-based recommendations and escalation options. Lead, mentor, and develop Project Managers, PMO professionals, and workstream leaders, promoting accountability and effective delivery practices. Oversee third-party delivery relationships, ensuring clear responsibilities, interfaces, commitments, and escalation procedures. Build strong partnerships with customers, supporting their transformation capabilities and improving decision-making processes. Contribute to the continuous improvement of delivery methodologies, standard working practices, and a culture of ownership and operational excellence. Requirements: At least 5 years of experience delivering ERP implementations or managing complex ERP transformation environments, with Microsoft Dynamics 365 experience strongly preferred. Proven experience leading large-scale, multi-workstream programs involving both business and technology teams. Strong ability to engage with senior stakeholders, manage expectations, and navigate competing priorities constructively. Experience working in international and multicultural environments, coordinating teams across different countries and time zones. Demonstrated ability to manage delivery responsibilities and dependencies across internal teams, external partners, and third-party providers. Ability to translate business objectives into executable program roadmaps with cl",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/dc2a3de9-b806-4e2f-a172-224a062c5a36",
+      "isLive": true
+    },
+    {
+      "id": 3893665379,
+      "externalId": "988b4802-9a8f-4e6c-b1a6-4f439db8039c",
+      "title": "Business Development Manager - GCC Partnerships",
+      "company": "Jobgether Partners",
+      "country": "الخليج / الشرق الأوسط",
+      "region": "India",
+      "location": "India",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 4,
+      "maxExp": 8,
+      "category": "sales",
+      "age": "اليوم",
+      "publishedAt": "2026-12-07T03:11:25.632Z",
+      "skills": [
+        "SAP",
+        "Excel",
+        "Research",
+        "Sales",
+        "Marketing",
+        "Operations",
+        "Leadership"
+      ],
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Business Development Manager – GCC Partnerships based in India. This is an exciting opportunity for an experienced business development professional to drive strategic partnerships and expand relationships within India's Global Capability Center (GCC) ecosystem. The role focuses on identifying high-value GCCs, engaging senior SAP and technology decision-makers, and developing new business opportunities around innovative SAP operations solutions. You will build relationships with key stakeholders, understand their technical and business challenges, and demonstrate how advanced observability, monitoring, and automation technologies can improve operational efficiency. Working closely with Account Executives, Presales, Marketing, Alliances, and Customer Success teams, you will help transform qualified opportunities into revenue growth. You will also develop connections between Indian GCCs and their global headquarters, creating opportunities for broader enterprise partnerships. This fully remote position offers significant exposure to international enterprise technology markets, with opportunities for professional development and strategic impact. Accountabilities:: GCC Identification and Development Build, manage, and maintain a prioritized target list of Global Capability Centers (GCCs) across India. Identify organizations with significant SAP environments, SAP Centers of Excellence (CoEs), SAP Basis teams, Application Management Services (AMS), IT operations, and automation requirements. Research GCC organizational structures, technology ownership, SAP leadership teams, and key decision-makers. Establish and develop strategic relationships with senior professionals in SAP, IT Operations, Infrastructure, and Enterprise Architecture. Build relationships across multiple stakeholder levels, creating opportunities to extend partnerships from Indian GCCs to their global corporate headquarters. - Business and Opportunity Development Identify business opportunities involving SAP operations, process automation, infrastructure optimization, and operational efficiency. Understand customer challenges and demonstrate how observability, monitoring, and automation solutions can address their business and technical needs. Qualify opportunities based on business requirements, technical suitability, purchasing timelines, stakeholder engagement, and potential commercial value. Develop qualified sales opportunities and coordinate their transition to the relevant Account Executives for further development and conversion. Build a sustainable pipeline of potential customers and strategic partnership opportunities within the GCC ecosystem. - Enablement and Stakeholder Engagement Coordinate product demonstrations, technical workshops, and customer engagements in collaboration with Presales teams. Develop internal champions and advocates within GCC organizations to support wider adoption and expansion opportunities. Represent the organization at GCC, SAP, and relevant industry events to strengthen market visibility and develop new relationships. Conduct face-to-face meetings with GCC leaders and technology decision-makers across India. Maintain regular engagement with prospects and stakeholders to strengthen relationships and identify emerging business needs. - Sales and Internal Collaboration Work closely with Account Executives, Presales, Marketing, Alliances, and Customer Success teams to coordinate business development activities. Provide sales teams with relevant account intelligence, stakeholder contacts, organizational insights, and opportunity information. Share market intelligence, GCC ecosystem developments, customer feedback, and competitive insights with leadership. Collaborate with Marketing to develop and execute targeted campaigns designed to generate awareness and qualified opportunities among GCCs. Maintain",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/988b4802-9a8f-4e6c-b1a6-4f439db8039c",
+      "isLive": true
+    },
     {
       "id": 465789184,
       "externalId": "c3a0c340-853d-4f29-8b54-5a173ac4ee9d",
@@ -565,7 +942,7 @@
       "minExp": 6,
       "maxExp": 10,
       "category": "general",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-04T09:51:55.624Z",
       "skills": [
         "Excel",
@@ -595,7 +972,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-04T09:48:25.328Z",
       "skills": [
         "Excel",
@@ -623,7 +1000,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-04T09:40:06.233Z",
       "skills": [
         "Excel",
@@ -652,7 +1029,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-04T09:39:28.417Z",
       "skills": [
         "Excel",
@@ -681,7 +1058,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-04T09:37:48.036Z",
       "skills": [
         "Excel",
@@ -710,7 +1087,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "hr",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-04T09:31:36.648Z",
       "skills": [
         "Excel",
@@ -739,7 +1116,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "hr",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-04T09:30:49.001Z",
       "skills": [
         "Excel",
@@ -768,7 +1145,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "hr",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-04T09:29:10.721Z",
       "skills": [
         "Excel",
@@ -797,7 +1174,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "technology",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-04T09:14:17.945Z",
       "skills": [
         "Excel",
@@ -827,7 +1204,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "technology",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-04T09:11:20.822Z",
       "skills": [
         "Excel",
@@ -857,7 +1234,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "technology",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-04T09:10:18.591Z",
       "skills": [
         "Excel",
@@ -887,7 +1264,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-04T09:06:19.555Z",
       "skills": [
         "Excel",
@@ -914,7 +1291,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-04T09:05:41.418Z",
       "skills": [
         "Excel",
@@ -941,7 +1318,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-04T09:04:06.137Z",
       "skills": [
         "Excel",
@@ -968,7 +1345,7 @@
       "minExp": 1,
       "maxExp": 9,
       "category": "security",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-04T06:50:00.598Z",
       "skills": [
         "Research",
@@ -994,7 +1371,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "security",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-04T06:24:54.816Z",
       "skills": [
         "Python",
@@ -1497,7 +1874,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T09:52:38.472Z",
       "skills": [
         "Excel",
@@ -1524,7 +1901,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T09:50:50.320Z",
       "skills": [
         "Excel",
@@ -1551,7 +1928,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T09:50:04.665Z",
       "skills": [
         "Excel",
@@ -1578,7 +1955,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T09:37:58.669Z",
       "skills": [
         "Insurance",
@@ -1605,7 +1982,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T09:37:54.464Z",
       "skills": [
         "SQL",
@@ -1635,7 +2012,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T09:35:52.416Z",
       "skills": [
         "SQL",
@@ -1665,7 +2042,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T09:35:11.696Z",
       "skills": [
         "SQL",
@@ -1695,7 +2072,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T09:34:29.499Z",
       "skills": [
         "Python",
@@ -1722,7 +2099,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T09:31:52.123Z",
       "skills": [
         "Excel",
@@ -1751,7 +2128,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T09:23:47.028Z",
       "skills": [
         "Excel",
@@ -1781,7 +2158,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T09:20:47.229Z",
       "skills": [
         "Excel",
@@ -1811,7 +2188,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "operations",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T09:20:14.863Z",
       "skills": [
         "Excel",
@@ -1842,7 +2219,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T09:19:33.683Z",
       "skills": [
         "Excel",
@@ -1872,7 +2249,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "operations",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T09:18:02.226Z",
       "skills": [
         "Excel",
@@ -1903,7 +2280,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "operations",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T09:17:08.407Z",
       "skills": [
         "Excel",
@@ -1934,7 +2311,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T08:04:03.155Z",
       "skills": [
         "Python",
@@ -1960,7 +2337,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T07:27:33.078Z",
       "skills": [
         "Research"
@@ -1985,7 +2362,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-03T07:20:23.701Z",
       "skills": [
         "SAP",
@@ -2486,7 +2863,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "security",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-02T06:34:31.923Z",
       "skills": [
         "Python",
@@ -2515,7 +2892,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "security",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-02T06:33:24.499Z",
       "skills": [
         "Python",
@@ -2544,7 +2921,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-02T06:29:21.556Z",
       "skills": [
         "Python",
@@ -2572,7 +2949,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-02T06:28:21.483Z",
       "skills": [
         "Python",
@@ -2600,7 +2977,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "marketing",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-02T06:24:19.331Z",
       "skills": [
         "Excel",
@@ -2631,7 +3008,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "marketing",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-02T06:22:45.356Z",
       "skills": [
         "Excel",
@@ -2662,7 +3039,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "marketing",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-02T06:22:26.203Z",
       "skills": [
         "Excel",
@@ -2693,7 +3070,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "healthcare",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-02T06:08:31.818Z",
       "skills": [
         "Excel",
@@ -2724,7 +3101,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "healthcare",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-02T06:07:13.666Z",
       "skills": [
         "Excel",
@@ -2755,7 +3132,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "healthcare",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-02T06:06:58.316Z",
       "skills": [
         "Excel",
@@ -2786,7 +3163,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "manufacturing",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-02T05:21:02.891Z",
       "skills": [
         "Excel",
@@ -2813,7 +3190,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "manufacturing",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-02T05:19:37.493Z",
       "skills": [
         "Excel",
@@ -2840,7 +3217,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "manufacturing",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-02T05:19:20.303Z",
       "skills": [
         "Excel",
@@ -3034,7 +3411,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T08:08:39.707Z",
       "skills": [
         "JavaScript",
@@ -3060,7 +3437,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T08:06:42.421Z",
       "skills": [
         "JavaScript",
@@ -3086,7 +3463,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T08:06:24.242Z",
       "skills": [
         "JavaScript",
@@ -3112,7 +3489,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T07:55:04.026Z",
       "skills": [
         "Research"
@@ -3137,7 +3514,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T07:53:01.823Z",
       "skills": [
         "Research"
@@ -3162,7 +3539,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T07:33:30.983Z",
       "skills": [
         "JavaScript",
@@ -3189,7 +3566,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "technology",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T07:25:40.823Z",
       "skills": [
         "Excel",
@@ -3215,7 +3592,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T06:27:46.179Z",
       "skills": [
         "Excel",
@@ -3246,7 +3623,7 @@
       "minExp": 12,
       "maxExp": 20,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T05:13:18.611Z",
       "skills": [
         "Excel",
@@ -3275,7 +3652,7 @@
       "minExp": 12,
       "maxExp": 20,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T05:12:21.852Z",
       "skills": [
         "Excel",
@@ -3304,7 +3681,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T03:06:29.037Z",
       "skills": [
         "Excel",
@@ -3333,7 +3710,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T03:02:00.637Z",
       "skills": [
         "MEP",
@@ -3360,7 +3737,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "customer",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T02:57:30.373Z",
       "skills": [
         "Excel",
@@ -3390,7 +3767,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "customer",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T02:56:20.689Z",
       "skills": [
         "Excel",
@@ -3420,7 +3797,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "customer",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T02:56:03.924Z",
       "skills": [
         "Excel",
@@ -3450,7 +3827,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "customer",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T02:48:21.030Z",
       "skills": [
         "Excel",
@@ -3481,7 +3858,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "customer",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T02:47:16.086Z",
       "skills": [
         "Excel",
@@ -3512,7 +3889,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "customer",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T02:46:59.677Z",
       "skills": [
         "Excel",
@@ -3543,7 +3920,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "customer",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T02:28:12.177Z",
       "skills": [
         "Excel",
@@ -3574,7 +3951,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "customer",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T02:26:33.123Z",
       "skills": [
         "Excel",
@@ -3605,7 +3982,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "customer",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T02:26:14.786Z",
       "skills": [
         "Excel",
@@ -3636,7 +4013,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T02:21:33.754Z",
       "skills": [
         "Excel",
@@ -3665,7 +4042,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T02:19:31.395Z",
       "skills": [
         "Excel",
@@ -3694,7 +4071,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T02:13:06.098Z",
       "skills": [
         "Excel",
@@ -3725,7 +4102,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-01T02:11:24.544Z",
       "skills": [
         "Excel",
@@ -4036,7 +4413,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-11-30T07:59:17.411Z",
       "skills": [
         "MEP",
@@ -4067,7 +4444,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-11-30T07:56:34.024Z",
       "skills": [
         "Excel",
@@ -4095,7 +4472,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-11-30T07:55:12.873Z",
       "skills": [
         "Excel",
@@ -4123,7 +4500,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-11-30T07:54:54.483Z",
       "skills": [
         "Excel",
@@ -4151,7 +4528,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "sales",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-11-30T07:46:24.292Z",
       "skills": [
         "Excel",
@@ -4178,7 +4555,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "sales",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-11-30T07:45:16.234Z",
       "skills": [
         "Excel",
@@ -4205,7 +4582,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "sales",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-11-30T07:44:56.690Z",
       "skills": [
         "Excel",
@@ -4232,7 +4609,7 @@
       "minExp": 6,
       "maxExp": 8,
       "category": "marketing",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-11-30T07:16:46.906Z",
       "skills": [
         "Excel",
@@ -4262,7 +4639,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-11-30T06:35:56.105Z",
       "skills": [
         "Excel",
@@ -4291,7 +4668,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-11-30T05:57:37.400Z",
       "skills": [
         "Excel",
@@ -4320,7 +4697,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-11-30T05:54:26.952Z",
       "skills": [
         "Excel",
@@ -4350,7 +4727,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-11-30T05:51:46.056Z",
       "skills": [
         "Excel",
@@ -4571,7 +4948,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 25 أيام",
+      "age": "منذ 26 أيام",
       "publishedAt": "2026-11-11T08:21:55.529Z",
       "skills": [
         "Finance",
@@ -4677,7 +5054,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 30 أيام",
+      "age": "منذ 31 أيام",
       "publishedAt": "2026-11-06T06:08:36.084Z",
       "skills": [
         "Excel",
@@ -4816,7 +5193,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "energy",
-      "age": "منذ 45 أيام",
+      "age": "منذ 46 أيام",
       "publishedAt": "2026-10-22T09:11:56.331Z",
       "skills": [
         "Python",
@@ -4847,7 +5224,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "projects",
-      "age": "منذ 45 أيام",
+      "age": "منذ 46 أيام",
       "publishedAt": "2026-10-22T06:05:40.595Z",
       "skills": [
         "PMP",
@@ -4904,7 +5281,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 47 أيام",
+      "age": "منذ 48 أيام",
       "publishedAt": "2026-10-20T09:51:08.047Z",
       "skills": [
         "Research"
@@ -4929,7 +5306,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 47 أيام",
+      "age": "منذ 48 أيام",
       "publishedAt": "2026-10-20T09:50:41.630Z",
       "skills": [
         "Research"
@@ -4954,7 +5331,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 47 أيام",
+      "age": "منذ 48 أيام",
       "publishedAt": "2026-10-20T09:31:49.383Z",
       "skills": [
         "Research"
@@ -4979,7 +5356,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "technology",
-      "age": "منذ 53 أيام",
+      "age": "منذ 54 أيام",
       "publishedAt": "2026-10-14T06:30:36.925Z",
       "skills": [
         "SQL",
@@ -5202,34 +5579,6 @@
       "isLive": true
     },
     {
-      "id": 2366392864,
-      "externalId": "e7fa1118-4ce8-42eb-ba57-387f387d90fb",
-      "title": "Assistant Vice President – Data Science",
-      "company": "Aldar Properties",
-      "country": "الإمارات",
-      "region": "Abu Dhabi",
-      "location": "أبوظبي",
-      "mode": "حضوري",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 6,
-      "maxExp": 14,
-      "category": "technology",
-      "age": "منذ 72 أيام",
-      "publishedAt": "2026-09-25T08:06:45.340Z",
-      "skills": [
-        "Python",
-        "SQL",
-        "Excel",
-        "Compliance"
-      ],
-      "description": "JOB PURPOSE As an AVP– Data Science, you will design, build, and productionize advanced analytics and AI solutions that drive measurable business value. You will work closely with Data Product Owners, Data Analysts, BI Developers, and Data Quality Specialists to translate complex business challenges into data-driven models and experiments. Leveraging Python, SQL, and modern ML frameworks, you will develop scalable machine learning solutions that are explainable, governed, and aligned with organizational priorities. ROLES AND RESPONSIBILITIES Translate business problems into data science projects by defining clear hypotheses, success metrics, and validation methods. Explore, clean, and transform structured and unstructured data using Python and SQL to prepare high-quality datasets for modeling. Design, train, and evaluate machine learning models using appropriate algorithms and statistical techniques (e.g., regression, classification, clustering, NLP, forecasting). Collaborate with engineering and platform teams to productionize AI models through reproducible pipelines and CI/CD workflows. Apply model explainability, fairness, and interpretability techniques (e.g., SHAP, LIME, feature importance) to ensure transparency and accountability. Support AI governance activities, including Model Risk Management (MRM) processes, ensuring compliance and responsible use of AI. Conduct and analyze A/B tests or controlled experiments to assess model and feature performance. Work with Data Product Owners to define business outcomes, monitor model performance post-deployment, and ensure continued relevance. Collaborate with Data Quality Specialists to ensure input data meets quality, lineage, and governance standards. Communicate results effectively through visualizations, storytelling, and presentations tailored to technical and non-technical audiences. RELATED YEARS OF EXPERIENCE 6+ years of experience in data science, applied machine learning, or advanced analytics. Proven experience delivering models that have been deployed and integrated into business processes or digital products. Experience working in agile, cross-functional teams with Product Owners, Data Analysts, and Data Engineers. FIELD OF EXPERIENCE Analytics, Data Science, Artificial Intelligence TECHNICAL AND INTERPERSONAL SKILLS Advanced proficiency in Python (pandas, NumPy, scikit-learn, XGBoost, LightGBM). Strong command of SQL for data extraction, transformation, and validation. Experience working in Databricks or equivalent data and ML platforms. Familiarity with deep learning frameworks (PyTorch, TensorFlow) and ML lifecycle tools (MLflow, Airflow, Docker, Kubernetes). Understanding of model explainability, ethics, fairness, and governance. Knowledge of AI governance processes and documentation standards, including Model Risk Management (MRM). Exposure to cloud platforms (Azure, Snowflake) and APIs for integrating AI models into applications. Familiarity with version control (Git/GitHub) and collaborative coding practices. Excellent communication skills to explain technical findings in clear business terms. Collaborative and curious, with a passion for continuous learning and innovation QUALIFICATION Bachelor’s degree in Computer Science, Data Science, Statistics, Mathematics, Engineering, or a related quantitative field. Master’s degree or higher in Data Science, Machine Learning, or Applied Statistics is an advantage.",
-      "source": "Lever · Aldar Properties",
-      "externalUrl": "https://jobs.lever.co/aldar/e7fa1118-4ce8-42eb-ba57-387f387d90fb",
-      "isLive": true
-    },
-    {
       "id": 2161398770,
       "externalId": "ed960a83-b111-4a58-92a1-e582bfe9f37c",
       "title": "Urdu (Romanized) Linguistic Evaluator & Functional Tester",
@@ -5244,7 +5593,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 73 أيام",
+      "age": "منذ 74 أيام",
       "publishedAt": "2026-09-24T09:23:39.128Z",
       "skills": [
         "Content"
@@ -5269,7 +5618,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 73 أيام",
+      "age": "منذ 74 أيام",
       "publishedAt": "2026-09-24T09:19:29.053Z",
       "skills": [
         "Content"
@@ -5319,7 +5668,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 74 أيام",
+      "age": "منذ 75 أيام",
       "publishedAt": "2026-09-23T05:18:15.252Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -5344,7 +5693,7 @@
       "minExp": 10,
       "maxExp": 12,
       "category": "technology",
-      "age": "منذ 74 أيام",
+      "age": "منذ 75 أيام",
       "publishedAt": "2026-09-23T05:08:30.489Z",
       "skills": [
         "Operations",
@@ -5397,7 +5746,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "general",
-      "age": "منذ 80 أيام",
+      "age": "منذ 81 أيام",
       "publishedAt": "2026-09-17T06:43:26.045Z",
       "skills": [
         "Excel",
@@ -5423,7 +5772,7 @@
       "minExp": 6,
       "maxExp": 14,
       "category": "general",
-      "age": "منذ 80 أيام",
+      "age": "منذ 81 أيام",
       "publishedAt": "2026-09-17T06:29:45.774Z",
       "skills": [
         "Excel",
@@ -5433,32 +5782,6 @@
       "description": "JOB PURPOSE •Assist in the purchasing activities of Aldar via reviewing spend, rates, and contractor’s performance. •Implement the strategic sourcing framework and maintain its continuity and effectiveness to ensure proper support to the business. ROLES AND RESPONSIBILITIES: •Assist in the review Prequalification of consultants, contractors and service providers and classifying them based on their expertise and other set criteria. •Manage Aldar approved vendors list to be available for reference by all stakeholders to be also use for pricing enquiries to obtain current market rates as and when required. •Adopt strategic sourcing for typical products/goods required on Aldar Projects (tiles, joinery, air conditioners, white goods, etc.). •Obtaining Expressions of Interest (EOIs) from shortlisted vendors for works or services. •Manage and maintain the construction contract Vendor List to be updated frequently and prequalified. •Conduct market research for adequate and innovative design and solution •Ensure integration with Department of Economy for vendors approved activities as approved in their trade license. •Implement Abu Dhabi Municipality new activities and Classification. •Assist in the monitoring of main sub-contractors performance in the construction contracts. •Conduct periodic study on ALDAR spend analysis as per category and vendor, in conjunction with the AVP – Strategic Sourcing. RELATED YEAR OF EXPERIENCE Min of 6+ years of experience in leading a procurement / sourcing function. TECHNICAL AND INTERPERSONAL SKILLS •Good understanding of site-based aspects of construction projects. •Good understanding of construction costs, cost estimation techniques and rate analysis. •IT proficient, with extensive experience working with Excel, Database and Estimating Software. •Knowledge of construction items and market rates. •Excellent analytical, problem solving and decision making skills. •Strong communication and interpersonal skills. •Ability to work under pressure and achieve tight deadlines. •Commitment to Professional Ethics, Integrity and Confidentiality. QUALIFICATION Bachelor degree in engineering or contract management. Formal contractual dispute resolution training is highly preferred.",
       "source": "Lever · Aldar Properties",
       "externalUrl": "https://jobs.lever.co/aldar/b48bcbb5-13d3-468f-9c2f-0a5ddbed135d",
-      "isLive": true
-    },
-    {
-      "id": 380616628,
-      "externalId": "13972ce6-c094-442f-98e2-0c82e3e248da",
-      "title": "Assistant Vice President – Asset Management (Retail)",
-      "company": "Aldar Properties",
-      "country": "الإمارات",
-      "region": "Abu Dhabi",
-      "location": "أبوظبي",
-      "mode": "حضوري",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "general",
-      "age": "منذ 80 أيام",
-      "publishedAt": "2026-09-17T05:54:05.061Z",
-      "skills": [
-        "Excel",
-        "Operations"
-      ],
-      "description": "JOB PURPOSE Support the execution of retail management strategy by analyzing financials, managing P&Ls, and support asset acquisitions, disposals, and transformations. Collaborate with teams to optimize asset performance, track financial targets, and identify investment opportunities for growth. This role is exclusive to UAE Nationals. ROLES AND RESPONSIBILITIES Support the execution of Retail Management Strategy, prepare detailed P&L statements, and consolidate financials for review by asset managers. Support the development pipeline by collaborating with AI-DM for timely asset delivery. Conduct market studies and coordinate acquisitions, managing the integration and handover of newly acquired assets. Analyze underperforming assets (IRR, ROI, ROE) to recommend disposals or transformations. Monitor the P&L for assigned retail assets, ensuring financial targets are met through strategies like rent pricing and tenant mix. Assist in building business cases for asset transformations and manage P&L for community malls, advising on rent rolls, pricing, and asset operations. Analyze market trends and perform financial analysis on potential acquisitions, disposals, or transformations to identify growth opportunities. Contribute to the company’s growth by identifying investment opportunities. Coordinate with Retail GMs to identify synergies, optimize performance, and track monthly operational and financial targets. Provide insights to SVP Asset Management on cross-retail strategies, rent pricing, leasing/tenant mix, and KPIs to enhance asset performance and customer satisfaction. RELATED YEARS OF EXPERIENCE Min of 8+ years of related experience in managing retail asset properties with annual revenue in excess of AED 1Bn million FIELD OF EXPERIENCE Experience in retail management i.e., malls and community retail Strong exposure to the GCC real estate market Experience in Property Management and respective remedial auctions TECHNICAL AND INTERPERSONAL SKILLS Good analytical skills Good conflict resolution/managements skills Good communication, planning and organizing skills Demonstrated skills in building and maintaining strong relationships with internal and external stakeholders Excellent negotiation and persuasion skills Interpersonal skills Excellent relationships with major Middle East regional retailers QUALIFICATION Bachelor’s degree in engineering, business, or economics",
-      "source": "Lever · Aldar Properties",
-      "externalUrl": "https://jobs.lever.co/aldar/13972ce6-c094-442f-98e2-0c82e3e248da",
       "isLive": true
     },
     {
@@ -5529,7 +5852,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "manufacturing",
-      "age": "منذ 82 أيام",
+      "age": "منذ 83 أيام",
       "publishedAt": "2026-09-15T06:50:37.096Z",
       "skills": [
         "Excel",
@@ -5714,7 +6037,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 88 أيام",
+      "age": "منذ 89 أيام",
       "publishedAt": "2026-09-09T05:44:32.524Z",
       "skills": [
         "Excel",
@@ -5741,7 +6064,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 88 أيام",
+      "age": "منذ 89 أيام",
       "publishedAt": "2026-09-09T05:31:11.945Z",
       "skills": [
         "Sales"
@@ -5766,7 +6089,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "administration",
-      "age": "منذ 89 أيام",
+      "age": "منذ 90 أيام",
       "publishedAt": "2026-09-08T04:40:50.396Z",
       "skills": [
         "Excel"
@@ -5849,7 +6172,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 95 أيام",
+      "age": "منذ 96 أيام",
       "publishedAt": "2026-09-02T05:40:58.164Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -5874,7 +6197,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "general",
-      "age": "منذ 96 أيام",
+      "age": "منذ 97 أيام",
       "publishedAt": "2026-09-01T08:15:05.603Z",
       "skills": [
         "Excel",
@@ -5904,7 +6227,7 @@
       "minExp": 6,
       "maxExp": 14,
       "category": "finance",
-      "age": "منذ 96 أيام",
+      "age": "منذ 97 أيام",
       "publishedAt": "2026-09-01T07:45:14.868Z",
       "skills": [
         "Excel",
@@ -5984,7 +6307,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 109 أيام",
+      "age": "منذ 110 أيام",
       "publishedAt": "2026-08-19T09:20:20.297Z",
       "skills": [
         "Excel",
@@ -6014,7 +6337,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 110 أيام",
+      "age": "منذ 111 أيام",
       "publishedAt": "2026-08-18T08:10:56.768Z",
       "skills": [
         "SAP",
@@ -6144,7 +6467,7 @@
       "minExp": 4,
       "maxExp": 6,
       "category": "sales",
-      "age": "منذ 128 أيام",
+      "age": "منذ 129 أيام",
       "publishedAt": "2026-07-31T05:49:03.529Z",
       "skills": [
         "Excel",
@@ -6155,36 +6478,6 @@
       "description": "JOB PURPOSE: • Responsible for selling properties to Aldar new and existing customers, focusing on matching costumer needs with available inventory and launches. This role primarily emphasizes day-to-day interactions with potential buyers, generating leads, and facilitating transactions. ROLES AND RESPONSIBILITIES: • Generate leads through networking, marketing campaigns, and broker databases. • Showcase available properties to potential buyers and highlight key features. •Source and connect with potential buyers (both by Direct sources or indirect) – Conduct site visits and prepare presentations – Issue sales offers to potential buyers • Own quarterly sales targets as per the annual overall sales target • Prepare and manage contracts, payment plans, and other documentation related to the sales process. • Ensure all sales adhere to regulatory guidelines and company policies. • Develop client database and update CRM. • Build and maintain strong relationships with HNWIs, corporate clients, and brokers. • Provide a consultative sales approach, advising clients on the benefits of the development and its investment potential. • Act as a trusted advisor to clients, assisting them with financing options, market trends, and legal processes. • Manage the lead process and ensure all opportunities are up-to-date. • Address any client concerns during or after the transaction and ensure to support customers requirements • Provide property visits and show home management, and respond to inquiries about pricing, amenities, and payment terms. RELATED YEARS OF EXPERIENCE Min of 4-6+ years in residential real estate sales with a track record of sales of 100million AED per annum. Working Conditions • Work Location: Indoor Office/Sales Centers and or Exhibition Spaces • 6-day workweek FIELD OF EXPERIENCE •Solid track record and experience in tenant/customer relationship management. •Significant exposure to GCC and UAE real estate market. TECHNICAL AND INTERPERSONAL SKILLS •Demonstrated skills in building and maintaining strong relationships with internal and external stakeholders •Excellent negotiation and persuasion skills •Excellent conflict resolution/management skills •Excellent communication and interpersonal skills •Business-level+ command of Arabic and English, written and verbal. QUALIFICATION •Diploma degree in business administration/management, or equivalent is required. Bachelor Degree is an added value.",
       "source": "Lever · Aldar Properties",
       "externalUrl": "https://jobs.lever.co/aldar/81c08e77-61b1-4dda-aef3-e8542a25e845",
-      "isLive": true
-    },
-    {
-      "id": 3227835829,
-      "externalId": "8ceda84e-e690-48cc-b9a6-7f7c30e65813",
-      "title": "Vice President – Asset Management (Commercial)",
-      "company": "Aldar Properties",
-      "country": "الإمارات",
-      "region": "Abu Dhabi",
-      "location": "أبوظبي",
-      "mode": "حضوري",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 5,
-      "maxExp": 13,
-      "category": "sales",
-      "age": "منذ 132 أيام",
-      "publishedAt": "2026-07-27T11:44:58.735Z",
-      "skills": [
-        "Excel",
-        "Accounting",
-        "Finance",
-        "Education",
-        "Operations",
-        "Hospitality"
-      ],
-      "description": "JOB PURPOSE Lead the strategic management of Aldar's assigned commercial assets to maximize portfolio value, optimize financial performance, and enhance customer experience. Drive asset performance through leasing strategy, capital investment, service provider governance, sustainability initiatives, and cross-functional collaboration while supporting Aldar's long-term investment objectives. The role is for the UAE national ROLES AND RESPONSIBILITIES 1. Strategic Asset & Portfolio Management Develop and implement asset strategies to maximize long-term value and portfolio performance. Drive portfolio optimization through asset repositioning, enhancement, and capital recycling initiatives. Monitor market trends and asset performance to support strategic decision-making. 2. Financial Performance & Capital Management Manage portfolio financial performance, including NOI, occupancy, yield, valuation, and total return. Identify value creation opportunities and oversee annual business planning, budgeting, and financial reporting. Support investment decisions through financial analysis and performance insights. 3. Leasing, Commercialisation & Tenant Experience Lead leasing strategies to maximize occupancy, rental growth, and tenant retention. Identify commercialisation opportunities and oversee tenant engagement initiatives to improve customer satisfaction and NPS. Review key leasing transactions and ensure alignment with portfolio objectives. 4. Asset Enhancement & Development Coordination Lead asset enhancement programmes and CAPEX initiatives to improve asset performance and customer experience. Coordinate with Development, Legal, Finance, and Operations to ensure successful project delivery and asset handover. Monitor post-completion performance against approved business cases. 5. Service Provider Governance Oversee the performance of Property and Facilities Management service providers through agreed SLAs, KPIs, and governance frameworks. Drive continuous improvement, operational excellence, and cost optimization across the portfolio. 6. Stakeholder & Portfolio Collaboration Partner with internal business units, including Development, Finance, Legal, Retail, Hospitality, and Education, to deliver integrated portfolio initiatives. Build and maintain effective relationships with tenants, brokers, consultants, contractors, and external stakeholders. RELATED YEARS OF EXPERIENCE Min of 10+ years of at least 5 years of experience in real estate, property and asset management, investment banking, buy side or sell side advisory or other related field. YOE IN MANAGERIAL POSITION Min of 2+ years in a related managerial position FIELD OF EXPERIENCE Banking, real estate consultancy, management consultancy. TECHNICAL AND INTERPERSONAL SKILLS Outstanding analytical and quantitative skills; proficiency with standard software, including MS Office; advanced Excel skills is a must. Proven track record in conducting valuation / financial models. Able to analyze, evaluate and move quickly to support rapid decision making. Ability to interpret and manage transaction documentation: NDAs, MoUs, LoI’s, and SPA’s Ability to develop Board level papers and investment memoranda. QUALIFICATION Bachelor Degree in Engineering, Economics, Finance or Accounting, MBA (Finance), CFA, CA or CPA preferred.",
-      "source": "Lever · Aldar Properties",
-      "externalUrl": "https://jobs.lever.co/aldar/8ceda84e-e690-48cc-b9a6-7f7c30e65813",
       "isLive": true
     },
     {
@@ -6311,7 +6604,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 152 أيام",
+      "age": "منذ 153 أيام",
       "publishedAt": "2026-07-07T09:06:51.302Z",
       "skills": [
         "Content",
@@ -6320,6 +6613,33 @@
       "description": "As a trusted global transformation partner, Welo Global accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welo Global delivers multilingual content transformation services in translation, localization, and adaptation for over 250 languages with a growing network of over 400,000 in-country linguistic resources. Driving innovation in language services, Welo Global delivers high-quality training data transformation solutions for NLP-enabled machine learning by blending technology and human intelligence to collect, annotate, and evaluate all content types. Our team works across locations in North America, Europe, and Asia serving our global clients in the markets that matter to them. To perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. Welo Global | Enterprise Localization, AI & Multilingual Solutions Platform OVERVIEW At Park IP, Welo Global’s Legal Service Line, we are currently seeking experienced patent translators to support our growing portfolio of patent translation projects. We are looking for linguists with proven experience translating patents from English US (en-US) into Romanian (ro-RO): The ideal candidate will have strong experience in translating and proofreading patents, specifically in the field of Biology. Project Details Job Title: English US into Romanian (ro-RO) Patent Translator Location: Remote Content Type: Biology Expected Weighted Volume Per Week: 2,000 to 5,000 CAT Tool: JIRA, XTM Employment Type: Freelance Main Duties: Translate patent-related content from English US (en-US) into Romanian (ro-RO) , with original meaning conveyed in a manner that is readable and understandable to target audience. The Style adequacy is a key aspect for our client; Follow instructions, for example Translation process, CAT tool usage, etc. Communicate effectively and response promptly in English. Requirements: Minimum two years' experience translating and reviewing content in the patent field of Biology; Native fluency in target language; Degree in linguistics, translation or equivalent experience.",
       "source": "Lever · Welo Data",
       "externalUrl": "https://jobs.lever.co/weloglobal/7b14d503-e5e0-4c1d-ab94-73ea769c8bc4",
+      "isLive": true
+    },
+    {
+      "id": 942285198,
+      "externalId": "51677add-c96f-43fa-b3f7-cb2064cdb7e5",
+      "title": "Social Media Intern",
+      "company": "SOUM",
+      "country": "السعودية",
+      "region": "Riyadh",
+      "location": "الرياض",
+      "mode": "حضوري",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "media",
+      "age": "منذ 173 أيام",
+      "publishedAt": "2026-06-16T19:39:01.027Z",
+      "skills": [
+        "Research",
+        "Marketing",
+        "Content"
+      ],
+      "description": "🚀 Social Media Intern Join an app with 10M+ downloads and kickstart your career at one of Saudi Arabia's fastest-growing startups. At Soum, you'll gain hands-on experience creating content, managing social media, working with influencers, and launching campaigns across Electronics, Cars, and Buying & Selling—all while reaching 25K+ users every day. Why Join Soum? 💰 Paid internship 🎓 Student-friendly and flexible with university schedules 🚀 Work on real campaigns with an experienced marketing team 📱 Learn across multiple business verticals ⭐ High-performing interns may have the opportunity to continue with Soum in a full-time role after the internship Role & Responsibilities:: Support Soum's social media channels. Create and organise content for different platforms. Assist with influencer campaigns. Research trends and brainstorm content ideas. Help track campaign performance. Requirements:: Current student or fresh graduate. Passion for social media and content creation. Creative, organized, and eager to learn. Interested in growing with Soum beyond the internship. Arabic required, English is a plus.",
+      "source": "Lever · SOUM",
+      "externalUrl": "https://jobs.lever.co/soum/51677add-c96f-43fa-b3f7-cb2064cdb7e5",
       "isLive": true
     },
     {
@@ -6349,34 +6669,6 @@
       "description": "About Us: Soum is on a mission to revolutionize e-commerce in the MENA region and beyond by building the most convenient and trustworthy re-commerce marketplace in the region. We're reshaping how C2C marketplaces operate, making buying and selling second-hand products seamless and reliable. Since our launch in July 2021, Soum has become one of the fastest-growing startups in the region, achieving rapid expansion in both our team and product offerings. In recognition of our impact and growth, we were proudly named one of the Top 10 LinkedIn Startups in Saudi Arabia for 2024. Role & Responsibilities:: Manage the full customer journey from lead assignment to deal closure. Qualify leads and identify customer needs to maximize conversion opportunities. Present suitable vehicle options and explain inspection results and financing solutions. Follow up with customers and handle objections throughout the sales process. Encourage qualified customers to proceed with vehicle inspections and purchase completion. Maintain accurate customer information and sales activities in the CRM. Achieve monthly sales targets and convert KPIs. Coordinate with Operations, Inspection, Financing, and Customer Support teams to ensure smooth deal completion. Conduct post-sale follow-ups to ensure customer satisfaction. Requirements:: Strong command of the Saudi Accent (mandatory requirement) 0-2 years of experience in sales, Customer Service, Operations. Diploma or Bachelor’s degree in Business Administration, Marketing, or a related field. Proven ability to meet and exceed sales targets. Strong skills in negotiation and relationship-building.",
       "source": "Lever · SOUM",
       "externalUrl": "https://jobs.lever.co/soum/26cea2c7-ac71-4d4b-b53d-7846fbf931f9",
-      "isLive": true
-    },
-    {
-      "id": 982893878,
-      "externalId": "402d418c-5a78-4773-ab35-59978c893de2",
-      "title": "Vice President - Loyalty Operations",
-      "company": "Aldar Properties",
-      "country": "الإمارات",
-      "region": "Abu Dhabi",
-      "location": "أبوظبي",
-      "mode": "حضوري",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "operations",
-      "age": "منذ 206 أيام",
-      "publishedAt": "2026-05-14T10:28:50.593Z",
-      "skills": [
-        "Finance",
-        "Marketing",
-        "Administration",
-        "Operations"
-      ],
-      "description": "JOB PURPOSE Lead the operational strategy of the programme as part of the overall loyalty strategy and execute according to scope, service level, operating procedures and cost, to drive short and long term financial and operational goals. Design and lead the strategic development of loyalty product and product roadmap. Management and continuous improvement of the loyalty platform technology operating environment. Working across the digital product lifecycle, this position is accountable for delivering key, prioritized parts of the digital loyalty strategy guided by customer, commercial and technical innovations. This position will also measure the product post-launch to ensure efficiency, customer adoption and satisfaction This role is exclusive to UAE Nationals Roles and Responsibilities Strategic Responsibilities Responsible for creating a seamless and personalized digital experience through the loyalty programme, that is engaging, valuable and fun for members across product management, ecommerce and user experience Partner with Technology and Digital Products teams to provide guidance and recommendations to drive loyalty innovation and growth based on the programme’s road map timing Deliver and update the multi-year digital loyalty roadmap, including digital customer journey, benefits, customer KPIs and drive new and dynamic digital initiatives to our existing base of members while reaching out to new prospect members Deliver a point of view on best-in-class digital loyalty practices and technologies, based on customer insights, customer-level testing and analytics and market and competitive data with the goal of driving incremental customer loyalty and financial value Formulate and enhance the digital strategy by staying up to date on Loyalty technologies and trends Functional Responsibilities Define and manage the Darna loyalty offer(s), including program structure, roadmap, benefits, program offer expense management, as well as implementing and managing the data architecture systems needed to support long-term goals. Champion the digital loyalty roadmap and prioritization of new features; provide input to the annual product lifecycles including roadmap, backlog grooming and launch as well as the enhancement and extensibility of existing loyalty products and services In line with the loyalty programme strategy and design, seek out and exploit digital loyalty programme development opportunities, innovation and gamification to drive customer acquisition and penetration within the business portfolios Conceptualize and launch loyalty digital platforms and initiatives, from business case development, user story creation, prototyping and piloting, through activation Work closely with stakeholders to ensure all dependencies and impediments are understood so new features can be released in a timely manner: Highlight product features and improvements in a manner clearly understandable to the development team; Drive sprint planning and demo meetings to track and monitor sprint achievement, as well as to scrum team; Define and execute go-to-market strategies for the digital loyalty initiatives across all participating brands and markets; and training plans, working with marketing, operations, change management and development teams Collaborate with IT to develop appropriate capital budget investments to support and grow the digital initiatives of loyalty programme Work with project teams and sub-teams to develop and implement digital loyalty enhancements and products. Manages these projects in accordance with loyalty programme’s established program methodologies. Ensures that multiple projects meet specified timelines and deliver expected results People Development Guide and motivate subordinates to enhance performance and produce quality work, and ensure that they are continuously developed for higher-level roles Coach and mentor the team and stakeholders on domain expertise of loyalty, consumer marketing and brand marketing RELATE",
-      "source": "Lever · Aldar Properties",
-      "externalUrl": "https://jobs.lever.co/aldar/402d418c-5a78-4773-ab35-59978c893de2",
       "isLive": true
     },
     {
@@ -6425,7 +6717,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 237 أيام",
+      "age": "منذ 238 أيام",
       "publishedAt": "2026-04-13T07:28:26.803Z",
       "skills": [
         "Education",
@@ -6481,7 +6773,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 244 أيام",
+      "age": "منذ 245 أيام",
       "publishedAt": "2026-04-06T09:05:43.236Z",
       "skills": [
         "Audit",
@@ -6512,7 +6804,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "projects",
-      "age": "منذ 277 أيام",
+      "age": "منذ 278 أيام",
       "publishedAt": "2026-03-04T08:52:35.403Z",
       "skills": [
         "Excel",
@@ -6556,33 +6848,6 @@
       "isLive": true
     },
     {
-      "id": 2711545574,
-      "externalId": "620ed136-aa49-401b-8939-3941a4b45b42",
-      "title": "Vice President – Business Intelligence and Analytics",
-      "company": "Aldar Properties",
-      "country": "الإمارات",
-      "region": "Abu Dhabi",
-      "location": "أبوظبي",
-      "mode": "حضوري",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "general",
-      "age": "منذ 290 أيام",
-      "publishedAt": "2026-02-19T06:41:38.833Z",
-      "skills": [
-        "Python",
-        "SQL",
-        "Leadership"
-      ],
-      "description": "JOB PURPOSE The VP – Business Intelligence & Analytics is a senior, hands-on leader responsible for designing, building, and scaling the organization’s Business Intelligence and analytics capabilities. This role focuses on delivering highly interactive, executive-grade dashboards for CxOs while enabling enterprise-wide self-service analytics through robust data models, governance, and BI best practices. You will personally develop Tableau dashboards used by senior leadership, define semantic and data modeling layers that power trusted insights, and advise, mentor, and lead a team of BI developers to deliver consistent, high-quality analytics across the organization. ROLES AND RESPONSIBILITIES Design, build, and maintain high-impact, interactive Tableau dashboards for C-suite executives and senior leadership. Actively optimize performance, usability, and scalability of all business intelligence dashboards and reporting. Architect and roll out self-service BI capabilities, including governed datasets, certified data sources, and reusable semantic layers. Define BI standards, templates, and best practices that empower business users while maintaining governance and data quality. Drive BI adoption and analytics literacy across business functions. Design and maintain advanced analytical data models (star, snowflake, and hybrid models) optimized for BI consumption. Write advanced SQL and Python to support complex transformations, calculations, and analytical logic. Lead, advise, and mentor junior BI developers, providing hands-on guidance, technical coaching, and regular feedback. Establish development standards, code review practices, and dashboard design guidelines for the BI team. Ensure dashboards and reports are trusted, explainable, and aligned with enterprise definitions. Act as a technical authority for BI platforms, influencing architecture, best practices, and enterprise-wide metrics RELATED YEARS OF EXPERIENCE 8+ years of hands-on experience in Business Intelligence, analytics engineering, or data analytics roles. Proven experience delivering executive-level dashboards for CxOs and senior leadership, with a focus on clarity, storytelling, and decision support. Demonstrated success rolling out self-service BI capabilities at enterprise scale, including governed datasets, certified metrics, and semantic layers. Deep expertise with Tableau (Desktop, Server/Cloud), including advanced dashboard design, performance tuning, and scalable deployment. Strong experience designing and maintaining analytical and dimensional data models (star, snowflake, hybrid). Hands-on experience leading, mentoring, or acting as a technical authority for BI teams, while remaining actively involved in dashboard development. FIELD OF EXPERIENCE Business Intelligence or Data Analytics TECHNICAL AND INTERPERSONAL SKILLS Expert-level Tableau skills, including advanced calculations, parameters, LOD expressions, and dashboard performance optimization. Advanced SQL for analytics, metric logic, and complex transformations; strong Python skills for data preparation, advanced analytics, and BI automation. Deep understanding of dimensional modelling and analytics engineering principles. Experience building and managing enterprise semantic layers and governed metric frameworks. Familiarity with modern analytics workflows, including version control for BI assets and CI/CD for analytics. Strong focus on data trust, explainability, and governance, ensuring consistent definitions across dashboards. Exceptional stakeholder engagement skills, including direct interaction with executives. QUALIFICATION Bachelor’s degree in Computer Science, Information Systems, Data Analytics, or a related field. Master’s degree and/or BI/analytics certifications (Tableau, data modelling, analytics engineering) are a plus.",
-      "source": "Lever · Aldar Properties",
-      "externalUrl": "https://jobs.lever.co/aldar/620ed136-aa49-401b-8939-3941a4b45b42",
-      "isLive": true
-    },
-    {
       "id": 1789756222,
       "externalId": "7b5e2e1c-cc58-4830-aea6-fd9df57cb2e1",
       "title": "Vice  President - Civil Design",
@@ -6597,7 +6862,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "civil",
-      "age": "منذ 290 أيام",
+      "age": "منذ 291 أيام",
       "publishedAt": "2026-02-19T06:23:32.551Z",
       "skills": [
         "AutoCAD",
@@ -6625,7 +6890,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 307 أيام",
+      "age": "منذ 308 أيام",
       "publishedAt": "2026-02-02T07:23:16.709Z",
       "skills": [
         "Finance",
@@ -6655,7 +6920,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "government",
-      "age": "منذ 318 أيام",
+      "age": "منذ 319 أيام",
       "publishedAt": "2026-01-22T05:22:02.669Z",
       "skills": [
         "Excel",
@@ -6681,7 +6946,7 @@
       "minExp": 12,
       "maxExp": 20,
       "category": "projects",
-      "age": "منذ 381 أيام",
+      "age": "منذ 382 أيام",
       "publishedAt": "2025-11-20T04:47:02.192Z",
       "skills": [
         "Excel",
@@ -6958,7 +7223,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "legal",
-      "age": "منذ 578 أيام",
+      "age": "منذ 579 أيام",
       "publishedAt": "2025-05-07T08:19:01.580Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -7009,7 +7274,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "projects",
-      "age": "منذ 668 أيام",
+      "age": "منذ 669 أيام",
       "publishedAt": "2025-02-06T04:32:02.400Z",
       "skills": [
         "Primavera P6",
@@ -7036,7 +7301,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 685 أيام",
+      "age": "منذ 686 أيام",
       "publishedAt": "2025-01-20T08:12:44.468Z",
       "skills": [
         "Audit",
@@ -7091,7 +7356,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 886 أيام",
+      "age": "منذ 887 أيام",
       "publishedAt": "2024-07-03T07:43:10.387Z",
       "skills": [
         "Excel",
