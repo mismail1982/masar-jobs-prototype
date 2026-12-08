@@ -1,8 +1,261 @@
 {
-  "generatedAt": "2026-12-07T23:50:21.333Z",
-  "total": 241,
+  "generatedAt": "2026-12-08T10:57:09.283Z",
+  "total": 250,
   "feeds": 13,
   "jobs": [
+    {
+      "id": 2537422900,
+      "externalId": "0d8c717f-9f3d-4cda-9782-faa6b47336f4",
+      "title": "Product Manager [IC5]",
+      "company": "Jobgether Partners",
+      "country": "السعودية",
+      "region": "Saudi Arabia",
+      "location": "Saudi Arabia",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "technology",
+      "age": "اليوم",
+      "publishedAt": "2026-12-08T07:07:43.394Z",
+      "skills": [
+        "Excel",
+        "Research",
+        "Sales",
+        "Marketing",
+        "Leadership"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Product Manager [IC5] based in Saudi Arabia. We are looking for a highly technical, staff-level Product Manager to shape the future of developer tools and AI-powered software development. In this role, you will operate across multiple engineering teams, connecting customer needs, technical strategy, and product execution. You will lead product discovery, establish priorities, define requirements, and guide products from early experimentation through beta releases and general availability. Working closely with customers, engineers, and commercial teams, you will turn complex feedback into clear product decisions and measurable outcomes. You will help build the infrastructure that enables developers and AI agents to understand, navigate, and make changes across large and complex codebases. This is an opportunity to take significant ownership in a fast-moving, globally distributed organization where initiative, technical depth, and customer focus are highly valued. Accountabilities:: As a senior individual contributor, you will provide product leadership across several engineering teams, ensuring that customer insights, business priorities, and technical investments translate into successful products. Your responsibilities will include: Establish and manage a structured process for collecting, organizing, and prioritizing product feedback across teams. Conduct customer discovery and engage directly with developers, engineering leaders, and enterprise stakeholders to understand workflows, challenges, and emerging needs. Translate customer problems and technical insights into clear product requirements, specifications, and measurable success criteria. Lead prioritization and planning across multiple engineering teams, balancing customer requests, strategic investments, technical improvements, and available resources. Guide products through the complete lifecycle, from ideation and rapid experimentation to beta testing, launch, general availability, and continuous iteration. Support product experiments and prototypes, helping teams validate assumptions and make evidence-based decisions. Conduct market research and competitive analysis to inform product direction and investment decisions. Build scalable approaches to product discovery, feedback management, specification, launch planning, pricing, packaging, and measurement. Create alignment between Engineering, Product, Marketing, and Revenue teams by communicating what is being built, why it matters, and how success will be measured. Support sales enablement and product marketing by clearly articulating product capabilities, technical value, and customer benefits. Help shape the broader product strategy for enabling developers and AI agents to work effectively across large and complex codebases. Represent product vision and strategy internally and externally, including through customer conversations and public-facing communication. Improve decision-making processes while maintaining organizational agility and avoiding unnecessary bureaucracy. Requirements: The ideal candidate is an experienced product leader with a strong technical foundation, a customer-first mindset, and the ability to operate independently across multiple teams in a dynamic environment. You should bring: At least 8 years of product management experience, including experience in a startup, early-stage company, or similarly fast-moving organization. At least 3 years of professional software engineering experience or substantial hands-on coding experience. Experience building technical products for developers, engineering teams, or other highly technical audiences. A strong understanding of software development workflows, Git, source control, and modern developer tools. Proven experience working directly with customers throughout product discovery, development, beta testing, and product l",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/0d8c717f-9f3d-4cda-9782-faa6b47336f4",
+      "isLive": true
+    },
+    {
+      "id": 2868693963,
+      "externalId": "452e8c4f-5f63-4334-b621-b0b98c88865e",
+      "title": "Product Manager [IC5]",
+      "company": "Jobgether Partners",
+      "country": "الإمارات",
+      "region": "United Arab Emirates",
+      "location": "United Arab Emirates",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "technology",
+      "age": "اليوم",
+      "publishedAt": "2026-12-08T07:07:07.825Z",
+      "skills": [
+        "Excel",
+        "Research",
+        "Sales",
+        "Marketing",
+        "Leadership"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Product Manager [IC5] based in United Arab Emirates. We are looking for a highly technical, staff-level Product Manager to shape the future of developer tools and AI-powered software development. In this role, you will operate across multiple engineering teams, connecting customer needs, technical strategy, and product execution. You will lead product discovery, establish priorities, define requirements, and guide products from early experimentation through beta releases and general availability. Working closely with customers, engineers, and commercial teams, you will turn complex feedback into clear product decisions and measurable outcomes. You will help build the infrastructure that enables developers and AI agents to understand, navigate, and make changes across large and complex codebases. This is an opportunity to take significant ownership in a fast-moving, globally distributed organization where initiative, technical depth, and customer focus are highly valued. Accountabilities:: As a senior individual contributor, you will provide product leadership across several engineering teams, ensuring that customer insights, business priorities, and technical investments translate into successful products. Your responsibilities will include: Establish and manage a structured process for collecting, organizing, and prioritizing product feedback across teams. Conduct customer discovery and engage directly with developers, engineering leaders, and enterprise stakeholders to understand workflows, challenges, and emerging needs. Translate customer problems and technical insights into clear product requirements, specifications, and measurable success criteria. Lead prioritization and planning across multiple engineering teams, balancing customer requests, strategic investments, technical improvements, and available resources. Guide products through the complete lifecycle, from ideation and rapid experimentation to beta testing, launch, general availability, and continuous iteration. Support product experiments and prototypes, helping teams validate assumptions and make evidence-based decisions. Conduct market research and competitive analysis to inform product direction and investment decisions. Build scalable approaches to product discovery, feedback management, specification, launch planning, pricing, packaging, and measurement. Create alignment between Engineering, Product, Marketing, and Revenue teams by communicating what is being built, why it matters, and how success will be measured. Support sales enablement and product marketing by clearly articulating product capabilities, technical value, and customer benefits. Help shape the broader product strategy for enabling developers and AI agents to work effectively across large and complex codebases. Represent product vision and strategy internally and externally, including through customer conversations and public-facing communication. Improve decision-making processes while maintaining organizational agility and avoiding unnecessary bureaucracy. Requirements: The ideal candidate is an experienced product leader with a strong technical foundation, a customer-first mindset, and the ability to operate independently across multiple teams in a dynamic environment. You should bring: At least 8 years of product management experience, including experience in a startup, early-stage company, or similarly fast-moving organization. At least 3 years of professional software engineering experience or substantial hands-on coding experience. Experience building technical products for developers, engineering teams, or other highly technical audiences. A strong understanding of software development workflows, Git, source control, and modern developer tools. Proven experience working directly with customers throughout product discovery, development, beta testing, and p",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/452e8c4f-5f63-4334-b621-b0b98c88865e",
+      "isLive": true
+    },
+    {
+      "id": 2479867760,
+      "externalId": "26c40b30-7ec0-4c59-90d4-a84c6fbd0bb0",
+      "title": "Product Manager [IC5]",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "technology",
+      "age": "اليوم",
+      "publishedAt": "2026-12-08T07:05:33.017Z",
+      "skills": [
+        "Excel",
+        "Research",
+        "Sales",
+        "Marketing",
+        "Leadership"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Product Manager [IC5] based in Romania. We are looking for a highly technical, staff-level Product Manager to shape the future of developer tools and AI-powered software development. In this role, you will operate across multiple engineering teams, connecting customer needs, technical strategy, and product execution. You will lead product discovery, establish priorities, define requirements, and guide products from early experimentation through beta releases and general availability. Working closely with customers, engineers, and commercial teams, you will turn complex feedback into clear product decisions and measurable outcomes. You will help build the infrastructure that enables developers and AI agents to understand, navigate, and make changes across large and complex codebases. This is an opportunity to take significant ownership in a fast-moving, globally distributed organization where initiative, technical depth, and customer focus are highly valued. Accountabilities:: As a senior individual contributor, you will provide product leadership across several engineering teams, ensuring that customer insights, business priorities, and technical investments translate into successful products. Your responsibilities will include: Establish and manage a structured process for collecting, organizing, and prioritizing product feedback across teams. Conduct customer discovery and engage directly with developers, engineering leaders, and enterprise stakeholders to understand workflows, challenges, and emerging needs. Translate customer problems and technical insights into clear product requirements, specifications, and measurable success criteria. Lead prioritization and planning across multiple engineering teams, balancing customer requests, strategic investments, technical improvements, and available resources. Guide products through the complete lifecycle, from ideation and rapid experimentation to beta testing, launch, general availability, and continuous iteration. Support product experiments and prototypes, helping teams validate assumptions and make evidence-based decisions. Conduct market research and competitive analysis to inform product direction and investment decisions. Build scalable approaches to product discovery, feedback management, specification, launch planning, pricing, packaging, and measurement. Create alignment between Engineering, Product, Marketing, and Revenue teams by communicating what is being built, why it matters, and how success will be measured. Support sales enablement and product marketing by clearly articulating product capabilities, technical value, and customer benefits. Help shape the broader product strategy for enabling developers and AI agents to work effectively across large and complex codebases. Represent product vision and strategy internally and externally, including through customer conversations and public-facing communication. Improve decision-making processes while maintaining organizational agility and avoiding unnecessary bureaucracy. Requirements: The ideal candidate is an experienced product leader with a strong technical foundation, a customer-first mindset, and the ability to operate independently across multiple teams in a dynamic environment. You should bring: At least 8 years of product management experience, including experience in a startup, early-stage company, or similarly fast-moving organization. At least 3 years of professional software engineering experience or substantial hands-on coding experience. Experience building technical products for developers, engineering teams, or other highly technical audiences. A strong understanding of software development workflows, Git, source control, and modern developer tools. Proven experience working directly with customers throughout product discovery, development, beta testing, and product launch",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/26c40b30-7ec0-4c59-90d4-a84c6fbd0bb0",
+      "isLive": true
+    },
+    {
+      "id": 2064740590,
+      "externalId": "10f8b521-861f-4161-9e5d-6c788f9d530a",
+      "title": "Talent Acquisition Manager (IT)",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 3,
+      "maxExp": 11,
+      "category": "hr",
+      "age": "اليوم",
+      "publishedAt": "2026-12-08T05:59:24.046Z",
+      "skills": [
+        "Excel",
+        "Recruitment"
+      ],
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Talent Acquisition Manager (IT) based in Romania. In this role, you will lead full-cycle recruitment for Engineering and support hiring across Data & Solutions, Product, and AI Labs. You will work closely with hiring managers to define talent needs, develop effective sourcing strategies, and attract highly qualified technical professionals across international markets. Combining hands-on recruiting expertise with data-driven decision-making, you will continuously improve hiring processes and candidate experience. You will also take ownership of offer management and negotiations while helping build strong, diverse talent pipelines. This is a fully remote opportunity in a fast-paced, high-growth environment that values autonomy, collaboration, and technology-enabled recruitment. Accountabilities: Own the full-cycle recruitment process across Engineering, AI, Data, Product, and IT roles, from sourcing and initial engagement through interviews, offer negotiations, and successful hiring. Partner with hiring managers to understand business needs, define role requirements, establish hiring priorities, and align on candidate evaluation criteria. Build and maintain diverse talent pipelines through social media, job boards, niche communities, professional networks, and other effective sourcing channels. Recruit technical professionals, including backend and full-stack software engineers and data engineers, while supporting hiring needs across multiple departments. Monitor and analyze recruitment metrics, including time-to-fill and offer acceptance rates, to identify opportunities to improve hiring efficiency and quality. Advise hiring managers on interview best practices, candidate assessment methods, and effective recruitment processes. Deliver a positive candidate experience through timely, transparent, and personalized communication at every stage of the hiring journey. Independently manage offer processes and negotiations, covering salary, benefits, and other employment terms. Leverage AI-powered recruitment tools and modern technology to streamline workflows, improve sourcing, and enhance overall talent acquisition effectiveness. Requirements: At least 3 years of experience in Talent Acquisition, with demonstrated ownership of end-to-end recruitment processes across multiple roles and teams. Hands-on experience recruiting for software engineering positions, particularly backend and full-stack roles, as well as data engineering positions. Experience building Engineering teams from the ground up is an advantage. Previous experience recruiting across international markets and working with distributed teams, with an understanding of regional hiring practices and global talent pools. Active use of AI tools in recruitment, supported by a technology-oriented mindset and a willingness to continuously optimize hiring processes. Strong knowledge of modern sourcing strategies, talent acquisition frameworks, and market mapping techniques. Practical experience with ATS and HR systems such as Recruitee or Greenhouse, including maintaining accurate recruitment data and using analytics to support decisions. Fluent English proficiency at C1 level, with the ability to communicate confidently with international stakeholders. Excellent organizational and time-management skills, strong attention to detail, and the ability to manage several recruitment processes simultaneously. Adaptability and a proactive approach to working in a fast-paced, high-growth environment. Benefits: USD-based salary that reflects your expertise. Fully remote working arrangement, allowing you to work from anywhere. 31 days of paid time off, comprising 21 days of annual leave and 10 days of sick leave. Access to learning resources and opportunities for professional development and career progression. Virtual team activities, including online cookin",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/10f8b521-861f-4161-9e5d-6c788f9d530a",
+      "isLive": true
+    },
+    {
+      "id": 2266687640,
+      "externalId": "e23d9c70-cda3-4ea5-98f9-5b73bb3f0d77",
+      "title": "Senior Platform Security Engineer",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "security",
+      "age": "اليوم",
+      "publishedAt": "2026-12-08T05:44:02.613Z",
+      "skills": [
+        "Audit",
+        "Insurance",
+        "Operations"
+      ],
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Senior Platform Security Engineer based in Romania. The Senior Platform Security Engineer will build and strengthen the security foundations that support a modern cloud and AI infrastructure platform. This hands-on role goes beyond traditional vulnerability scanning, focusing on designing security services, automated controls, and secure engineering workflows. You will protect development pipelines, cloud infrastructure, software supply chains, and AI-powered agents across a distributed engineering environment. Working closely with platform and application security teams, you will make security accessible and practical for engineers without compromising delivery speed. The role offers the opportunity to shape security practices across multi-cloud environments and customer-deployed software. You will also help establish safeguards for emerging AI technologies and evolving infrastructure capabilities. Accountabilities: Own vulnerability management across source code, software artifacts, container images, and infrastructure, including scanning processes, vulnerability triage, remediation coordination, and automation. Manage and improve vulnerability detection and remediation workflows, partnering with engineering teams to prioritize risks and implement effective fixes. Strengthen build and release pipeline security, particularly within GitHub Actions and the infrastructure supporting automated workflows. Implement secure pipeline practices such as short-lived credentials, runner isolation, artifact provenance, and controlled access to sensitive resources. Design security controls that protect complex build, licensing, and testing workflows while maintaining development and release efficiency. Secure cloud and infrastructure environments across AWS, Google Cloud, and DigitalOcean, including Terraform configurations and Kubernetes platforms. Contribute to the security architecture of internal data centers as new infrastructure environments become operational. Develop security guardrails for AI-powered agents and automated workflows, including scoped tool permissions, approval requirements for sensitive actions, and prompt injection testing. Establish auditable security policies and enforcement mechanisms for agentic systems without relying solely on manual transcript reviews. Evaluate, select, and integrate security tools and services that can be adopted consistently across engineering teams. Document security standards, processes, and best practices, helping engineering teams integrate security into their everyday workflows. Collaborate closely with application security and platform engineering teams to align security initiatives with broader technical objectives. Apply threat modeling, risk assessment, and security prioritization to identify and address the vulnerabilities and exposures that matter most. Build automation, including AI-assisted solutions where appropriate, to reduce repetitive security work and improve consistency across the organization. Requirements: At least 5 years of hands-on experience in security engineering, platform security, DevSecOps, or a closely related technical role. Strong understanding of vulnerability management and CVE processes, with experience operating vulnerability scanning and remediation programs at scale. Practical experience with vulnerability management platforms and scanning tools such as Mend, Snyk, or comparable solutions. Demonstrated experience securing CI/CD pipelines, particularly GitHub Actions, including the runners and infrastructure used to execute workflows. Strong knowledge of software supply chain security, pipeline access controls, credential management, runner isolation, and artifact integrity. Experience securing infrastructure-as-code environments using Terraform. Hands-on experience with Kubernetes security and public cloud environments, ",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/e23d9c70-cda3-4ea5-98f9-5b73bb3f0d77",
+      "isLive": true
+    },
+    {
+      "id": 1526027519,
+      "externalId": "18717396-8ce2-4ea2-8b59-a1be1c2295be",
+      "title": "Tax Senior Associate",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 3,
+      "maxExp": 5,
+      "category": "finance",
+      "age": "اليوم",
+      "publishedAt": "2026-12-08T05:27:40.227Z",
+      "skills": [
+        "Excel",
+        "IFRS",
+        "Accounting",
+        "Audit",
+        "Finance",
+        "Compliance",
+        "Operations"
+      ],
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Tax Senior Associate based in Romania. The Tax Senior Associate will help establish and lead a modern tax function supporting a growing international technology business. Reporting directly to the CFO, you will oversee tax compliance, reporting, planning, and processes across multiple corporate entities and jurisdictions. This role offers the opportunity to shape scalable tax operations while navigating evolving international tax regulations. You will collaborate with external advisers and internal finance, legal, and business teams to ensure accurate reporting and effective tax management. Technology and automation will play an important part in improving controls, data management, and operational efficiency. The position is suited to a forward-thinking tax professional who combines strong technical expertise with strategic curiosity and a proactive approach. Accountabilities: Manage and coordinate the preparation, review, and timely submission of corporate income tax, VAT, and other relevant tax returns for multiple entities across different jurisdictions. Work with external tax advisers to develop transfer pricing documentation, identify tax planning opportunities, and lead the implementation of agreed strategies. Serve as a key contact for tax authority audits, enquiries, and information requests, coordinating responses and supporting documentation with external advisers. Design, establish, and continuously improve tax processes, controls, and data management practices to support accuracy, consistency, and operational efficiency. Identify opportunities to use technology, automation, and modern tax tools to streamline compliance activities and strengthen the tax function. Manage tax provisioning and financial reporting under IFRS, including effective tax rate calculations and preparation of tax-related financial statement disclosures. Collaborate with finance, legal, and business operations teams to provide tax guidance and ensure appropriate consideration of tax implications in business decisions. Monitor developments in tax legislation and regulatory requirements across relevant jurisdictions, assessing their potential impact on the organization. Work closely with the CFO to develop a scalable global tax framework that supports international expansion and adapts to changes in the regulatory environment. Contribute to the development of tax strategies addressing cross-border operations, digital services taxes, and other emerging international tax considerations. Requirements: Strong academic performance throughout high school and university studies. Undergraduate degree in Business, Finance, Economics, Technology, or another quantitative discipline. Full professional accounting qualification, such as ACA, ACCA, or CIMA, together with a tax qualification such as CTA, ADIT, or an equivalent credential. Approximately 3–5 years of relevant tax experience gained within a Big Four or Top 10 accounting firm, or an in-house tax function at a multinational organization. Demonstrated exposure to international tax matters and global tax considerations in a multinational business environment. Strong understanding of corporate tax, VAT, transfer pricing, tax planning, and international compliance requirements. Experience with tax provisioning and financial reporting under IFRS is important. Ability to interpret complex tax regulations and communicate their implications clearly to non-tax stakeholders. Excellent written and spoken English, with strong presentation and communication skills. Strong interpersonal skills, intellectual curiosity, flexibility, and a high level of personal accountability. Ability to work independently, take initiative, exchange feedback constructively, and contribute ideas with confidence. A results-driven mindset, with a strong work ethic and consistent commitment to delivering h",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/18717396-8ce2-4ea2-8b59-a1be1c2295be",
+      "isLive": true
+    },
+    {
+      "id": 2618091250,
+      "externalId": "1b20b433-5bc2-4ab5-b75a-d6bf8a8617b4",
+      "title": "Senior Technical Interviewer (Node.js / NestJS)",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "general",
+      "age": "اليوم",
+      "publishedAt": "2026-12-08T05:14:16.140Z",
+      "skills": [
+        "React",
+        "SQL",
+        "Excel",
+        "Recruitment"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Technical Interviewer (Node.js / NestJS) based in Romania. We are looking for an experienced Senior Technical Interviewer with strong backend and full-stack engineering expertise to assess senior-level software development candidates. In this role, you will conduct in-depth technical interviews for Senior and Senior+ Full-Stack Engineers, with a particular focus on backend technologies. You will evaluate candidates' practical knowledge, architectural thinking, problem-solving abilities, and experience handling complex production environments. Working closely with recruitment teams, you will help establish consistent technical evaluation standards and ensure accurate assessments of engineering capabilities. This opportunity is ideal for a seasoned software engineer who enjoys sharing technical knowledge, evaluating engineering talent, and contributing to high-quality recruitment decisions within a remote international environment. Accountabilities:: The Senior Technical Interviewer will be responsible for evaluating senior engineering candidates through structured technical discussions, assessing their technical maturity, and providing actionable feedback to recruitment teams. Key responsibilities include: Conduct technical interviews with Senior and Senior+ Full-Stack Developer candidates, primarily focusing on backend engineering. Assess candidates' practical experience and technical proficiency in Node.js, NestJS, and TypeScript. Evaluate knowledge of PostgreSQL, database design, query optimization, and high-performance database environments. Assess experience designing and maintaining microservices architectures and distributed systems. Evaluate System Design capabilities, production troubleshooting skills, and architectural decision-making processes. Analyze candidates' engineering independence, technical maturity, accountability, and ability to take ownership of complex technical decisions. Prepare structured, objective, and comprehensive technical feedback following each interview. Collaborate with recruitment teams to define technical evaluation criteria and ensure consistency throughout the candidate assessment process. Provide clear recommendations regarding candidates' technical strengths, development areas, and suitability for senior engineering positions. Requirements: The ideal candidate is a highly experienced software engineering professional with deep backend expertise, strong architectural knowledge, and proven experience evaluating senior technical talent. The following qualifications and skills are expected: At least 8 years of professional experience in Software Engineering. Strong backend development expertise in Node.js, TypeScript, and NestJS. In-depth understanding of PostgreSQL, database architecture, query optimization, and performance tuning. Hands-on experience building and maintaining high-load systems, microservices, and distributed architectures. Proven experience designing software architectures and supporting production environments. Good understanding of React and modern full-stack application architecture. Previous experience conducting technical interviews and assessing Senior Software Engineers. Ability to evaluate engineering expertise objectively and distinguish between theoretical knowledge and practical experience. Strong analytical and critical thinking skills, particularly when assessing complex technical challenges. Excellent communication skills and the ability to provide clear, constructive, and evidence-based feedback. Strong judgment when evaluating architectural decisions, technical ownership, and engineering maturity. Additional qualifications considered an advantage: Previous experience as a Tech Lead, Staff Engineer, Principal Engineer, or Software Architect. Experience mentoring engineers and supporting the professional development of techn",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/1b20b433-5bc2-4ab5-b75a-d6bf8a8617b4",
+      "isLive": true
+    },
+    {
+      "id": 1537019441,
+      "externalId": "3c0a72ab-5eef-4943-ae53-767b78a668e5",
+      "title": "Staff Software Engineer (Storage)",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "technology",
+      "age": "اليوم",
+      "publishedAt": "2026-12-08T05:11:36.905Z",
+      "skills": [
+        "Excel",
+        "Insurance",
+        "Operations",
+        "Leadership"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Staff Software Engineer (Storage) based in Romania. We are looking for an experienced Staff Software Engineer to shape the architecture and long-term evolution of a globally distributed, multi-petabyte storage platform. In this senior technical leadership role, you will tackle complex challenges involving distributed systems, performance optimization, data durability, and infrastructure efficiency. You will combine deep hands-on engineering expertise with architectural leadership, driving critical initiatives from initial design through production. Working with engineers across multiple teams, you will influence technical strategy, establish engineering standards, and mentor experienced developers. This opportunity offers the freedom to challenge conventional approaches and build high-performance storage systems at global scale within a fully remote, engineering-driven environment. Accountabilities:: The Staff Software Engineer will play a key role in defining the technical direction of the storage platform, solving foundational engineering challenges, and ensuring the reliability and scalability of critical infrastructure. Key responsibilities include: Influence the architecture and long-term technical direction of a globally distributed storage platform. Address complex engineering challenges related to performance, scalability, data durability, and resource efficiency. Design and develop high-performance software, optimize Linux environments, and maximize the capabilities of bare-metal infrastructure. Lead cross-functional engineering initiatives from architectural design through implementation and production deployment. Investigate and resolve complex technical problems involving distributed systems, low-level I/O, networking, and storage infrastructure. Collaborate with Engineering and Product teams to shape technical roadmaps and align architectural decisions with customer needs. Establish engineering standards covering system design, code quality, reliability, and operational excellence. Mentor senior engineers through technical discussions, design reviews, and complex problem-solving initiatives. Take ownership of system reliability, including investigating major incidents and resolving customer-reported issues. Evaluate architectural trade-offs and guide teams toward scalable, maintainable, and efficient technical solutions. Requirements: The ideal candidate brings extensive experience in backend engineering, distributed storage systems, and low-level infrastructure, combined with strong technical leadership and communication skills. The following qualifications are expected: Deep hands-on experience building complex backend systems in Linux environments. Proven ability to lead cross-team technical initiatives and influence architectural direction. Strong understanding of distributed databases and key-value stores, such as FoundationDB, TiKV, or TiDB. In-depth knowledge of filesystems, system calls, I/O operations, caching mechanisms, and storage hardware. Ability to investigate and debug technical issues beyond the application layer. Strong understanding of replication and event-driven architectures, including consistency, durability, and failure recovery trade-offs. Excellent knowledge of concurrency, performance optimization, and systems engineering principles. Experience mentoring senior engineers and influencing technical decisions without relying on formal management authority. Strong communication skills, with the ability to explain complex technical concepts and facilitate constructive discussions across teams. Curiosity, resourcefulness, and a proactive approach to challenging existing solutions and solving unfamiliar problems. Willingness to work with C# as the primary programming language, although extensive storage expertise is valued more than experience with a specific languag",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/3c0a72ab-5eef-4943-ae53-767b78a668e5",
+      "isLive": true
+    },
+    {
+      "id": 1756194285,
+      "externalId": "20927cc2-61e3-47bf-89cf-eba43e233dc5",
+      "title": "Generalist Environment Artist",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "creative",
+      "age": "اليوم",
+      "publishedAt": "2026-12-08T05:08:49.758Z",
+      "skills": [
+        "Excel",
+        "Research"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Generalist Environment Artist based in Romania. We are looking for a talented and versatile Generalist Environment Artist to contribute to the creation of immersive, visually compelling game worlds using Unreal Engine 5. In this role, you will transform concept art and creative research into optimized 3D environments, with a primary focus on props and additional involvement in level art. You will collaborate closely with multidisciplinary teams to ensure environments are both visually engaging and technically efficient. Combining strong artistic sensibilities with technical expertise, you will help establish innovative workflows and push visual quality to new levels. This opportunity offers the chance to contribute to ambitious game projects within a multicultural, collaborative, and creative environment. Accountabilities:: The Generalist Environment Artist will contribute to the artistic direction and technical quality of game environments, ensuring that every asset supports the overall player experience and production objectives. Key responsibilities include: Continuously improve the visual quality of environments, experiment with new approaches, and push artistic boundaries. Translate concept art and visual research into beautiful, optimized 3D environments, primarily focusing on props while contributing to level art when needed. Develop effective solutions that balance artistic vision, technical constraints, and performance requirements. Act as a proactive point of contact between the Environment Art team and other departments to create environments that are visually appealing, enjoyable to explore, and easy to iterate on. Communicate progress clearly, providing visibility into timelines, technical decisions, chosen approaches, and potential production impacts. Move comfortably between high-level environment composition and detailed asset creation, understanding how individual decisions affect both team workflows and overall game production. Contribute to a positive, collaborative, and productive team environment. Take on additional related responsibilities depending on project requirements. Requirements: The ideal candidate combines proven experience in game environment production with strong artistic judgment, technical knowledge, attention to detail, and the ability to work independently within a collaborative team. The following qualifications are expected: At least 3 years of professional experience as an Environment Artist, with contributions to several released video games. Experience across different environment-related disciplines, such as prop art, lighting, texturing, or level art. Strong artistic sensibilities and a solid understanding of visual arts, including painting, drawing, cinema, and video games. Excellent technical skills and an understanding of how world-building and prop creation influence game performance. Strong observation skills and the ability to understand how individual objects interact with their surroundings and contribute to the overall environment. Excellent attention to detail, particularly in environmental storytelling, scene composition, and prop creation. Confident experience working with real-time game editors, particularly Unreal Engine. Ability to meet deadlines, work independently, and communicate progress regularly. Strong communication skills and a collaborative, team-oriented mindset. Advanced English proficiency. Must be based in Europe to meet the position's location eligibility requirements. Additional qualifications considered an advantage: Experience with procedural environment creation techniques and tools such as Houdini, Blender, Maya, or 3ds Max. Knowledge of shader creation and implementation. Benefits: Opportunity to contribute to ambitious video game projects and help create distinctive, immersive game worlds. Remote working opportunities.",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/20927cc2-61e3-47bf-89cf-eba43e233dc5",
+      "isLive": true
+    },
     {
       "id": 523891579,
       "externalId": "201cde22-6f66-4c40-ba5b-e46354defdfd",
@@ -521,7 +774,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-07T10:02:47.748Z",
       "skills": [
         "Excel",
@@ -551,7 +804,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-07T10:01:03.361Z",
       "skills": [
         "Excel",
@@ -581,7 +834,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-07T10:00:10.664Z",
       "skills": [
         "Excel",
@@ -611,7 +864,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-07T09:49:53.939Z",
       "skills": [
         "JavaScript",
@@ -638,7 +891,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-07T09:47:57.632Z",
       "skills": [
         "JavaScript",
@@ -665,7 +918,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-07T09:47:16.705Z",
       "skills": [
         "JavaScript",
@@ -692,7 +945,7 @@
       "minExp": 8,
       "maxExp": 10,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-07T09:36:58.631Z",
       "skills": [
         "PMP",
@@ -723,7 +976,7 @@
       "minExp": 8,
       "maxExp": 10,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-07T09:34:26.521Z",
       "skills": [
         "PMP",
@@ -754,7 +1007,7 @@
       "minExp": 8,
       "maxExp": 10,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-07T09:33:36.655Z",
       "skills": [
         "PMP",
@@ -785,7 +1038,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "education",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-07T07:50:02.019Z",
       "skills": [
         "Python",
@@ -812,7 +1065,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "administration",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-07T06:55:39.228Z",
       "skills": [
         "Power BI",
@@ -839,7 +1092,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-07T06:44:01.312Z",
       "skills": [
         "Excel",
@@ -868,7 +1121,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "customer",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-07T05:30:53.727Z",
       "skills": [
         "Excel",
@@ -899,7 +1152,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-07T05:03:09.952Z",
       "skills": [
         "JavaScript",
@@ -930,7 +1183,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "projects",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-07T05:00:40.693Z",
       "skills": [
         "Excel",
@@ -957,7 +1210,7 @@
       "minExp": 4,
       "maxExp": 8,
       "category": "sales",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-07T03:11:25.632Z",
       "skills": [
         "SAP",
@@ -1506,7 +1759,7 @@
       "minExp": 1,
       "maxExp": 2,
       "category": "security",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-04T09:55:04.401Z",
       "skills": [
         "Python",
@@ -1535,7 +1788,7 @@
       "minExp": 6,
       "maxExp": 10,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-04T09:51:55.624Z",
       "skills": [
         "Excel",
@@ -1565,7 +1818,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-04T09:48:25.328Z",
       "skills": [
         "Excel",
@@ -1593,7 +1846,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-04T09:40:06.233Z",
       "skills": [
         "Excel",
@@ -1622,7 +1875,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-04T09:39:28.417Z",
       "skills": [
         "Excel",
@@ -1651,7 +1904,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-04T09:37:48.036Z",
       "skills": [
         "Excel",
@@ -1680,7 +1933,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "hr",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-04T09:30:49.001Z",
       "skills": [
         "Excel",
@@ -1709,7 +1962,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "hr",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-04T09:29:10.721Z",
       "skills": [
         "Excel",
@@ -1738,7 +1991,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "technology",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-04T09:14:17.945Z",
       "skills": [
         "Excel",
@@ -1768,7 +2021,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "technology",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-04T09:11:20.822Z",
       "skills": [
         "Excel",
@@ -1798,7 +2051,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "technology",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-04T09:10:18.591Z",
       "skills": [
         "Excel",
@@ -1828,7 +2081,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-04T09:06:19.555Z",
       "skills": [
         "Excel",
@@ -1855,7 +2108,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-04T09:05:41.418Z",
       "skills": [
         "Excel",
@@ -1882,7 +2135,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-04T09:04:06.137Z",
       "skills": [
         "Excel",
@@ -1909,7 +2162,7 @@
       "minExp": 1,
       "maxExp": 9,
       "category": "security",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-04T06:50:00.598Z",
       "skills": [
         "Research",
@@ -1935,7 +2188,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "security",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-04T06:24:54.816Z",
       "skills": [
         "Python",
@@ -2131,7 +2384,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T10:55:47.194Z",
       "skills": [
         "SAP",
@@ -2160,7 +2413,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T10:54:55.206Z",
       "skills": [
         "SAP",
@@ -2189,7 +2442,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "government",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T10:51:30.397Z",
       "skills": [
         "Excel",
@@ -2218,7 +2471,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "government",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T10:50:56.289Z",
       "skills": [
         "Excel",
@@ -2247,7 +2500,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "government",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T10:48:08.110Z",
       "skills": [
         "Excel",
@@ -2276,7 +2529,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T10:18:11.264Z",
       "skills": [
         "Excel",
@@ -2302,7 +2555,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T10:17:37.924Z",
       "skills": [
         "Excel",
@@ -2328,7 +2581,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T10:16:08.933Z",
       "skills": [
         "Excel",
@@ -2354,7 +2607,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T10:11:59.305Z",
       "skills": [
         "SAP",
@@ -2382,7 +2635,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T10:11:24.442Z",
       "skills": [
         "SAP",
@@ -2410,7 +2663,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T10:09:52.644Z",
       "skills": [
         "SAP",
@@ -2438,7 +2691,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T09:52:38.472Z",
       "skills": [
         "Excel",
@@ -2465,7 +2718,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T09:50:50.320Z",
       "skills": [
         "Excel",
@@ -2492,7 +2745,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T09:50:04.665Z",
       "skills": [
         "Excel",
@@ -2519,7 +2772,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T09:37:58.669Z",
       "skills": [
         "Insurance",
@@ -2546,7 +2799,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T09:37:54.464Z",
       "skills": [
         "SQL",
@@ -2576,7 +2829,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T09:35:52.416Z",
       "skills": [
         "SQL",
@@ -2606,7 +2859,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T09:35:11.696Z",
       "skills": [
         "SQL",
@@ -2636,7 +2889,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T09:34:29.499Z",
       "skills": [
         "Python",
@@ -2663,7 +2916,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T09:31:52.123Z",
       "skills": [
         "Excel",
@@ -2692,7 +2945,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T09:23:47.028Z",
       "skills": [
         "Excel",
@@ -2722,7 +2975,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T09:20:47.229Z",
       "skills": [
         "Excel",
@@ -2752,7 +3005,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "operations",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T09:20:14.863Z",
       "skills": [
         "Excel",
@@ -2783,7 +3036,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T09:19:33.683Z",
       "skills": [
         "Excel",
@@ -2813,7 +3066,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "operations",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T09:18:02.226Z",
       "skills": [
         "Excel",
@@ -2844,7 +3097,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "operations",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T09:17:08.407Z",
       "skills": [
         "Excel",
@@ -2875,7 +3128,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T08:04:03.155Z",
       "skills": [
         "Python",
@@ -2901,7 +3154,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T07:27:33.078Z",
       "skills": [
         "Research"
@@ -2926,7 +3179,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-03T07:20:23.701Z",
       "skills": [
         "SAP",
@@ -3181,7 +3434,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "marketing",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-02T06:24:19.331Z",
       "skills": [
         "Excel",
@@ -3379,7 +3632,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T08:08:39.707Z",
       "skills": [
         "JavaScript",
@@ -3405,7 +3658,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T08:06:42.421Z",
       "skills": [
         "JavaScript",
@@ -3431,7 +3684,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T08:06:24.242Z",
       "skills": [
         "JavaScript",
@@ -3457,7 +3710,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T07:55:04.026Z",
       "skills": [
         "Research"
@@ -3482,7 +3735,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T07:53:01.823Z",
       "skills": [
         "Research"
@@ -3507,7 +3760,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T07:33:30.983Z",
       "skills": [
         "JavaScript",
@@ -3534,7 +3787,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "technology",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T07:25:40.823Z",
       "skills": [
         "Excel",
@@ -3560,7 +3813,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T06:27:46.179Z",
       "skills": [
         "Excel",
@@ -3591,7 +3844,7 @@
       "minExp": 12,
       "maxExp": 20,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T05:13:18.611Z",
       "skills": [
         "Excel",
@@ -3620,7 +3873,7 @@
       "minExp": 12,
       "maxExp": 20,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T05:12:21.852Z",
       "skills": [
         "Excel",
@@ -3649,7 +3902,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T03:06:29.037Z",
       "skills": [
         "Excel",
@@ -3678,7 +3931,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T03:02:00.637Z",
       "skills": [
         "MEP",
@@ -3705,7 +3958,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "customer",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T02:57:30.373Z",
       "skills": [
         "Excel",
@@ -3735,7 +3988,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "customer",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T02:56:20.689Z",
       "skills": [
         "Excel",
@@ -3765,7 +4018,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "customer",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T02:56:03.924Z",
       "skills": [
         "Excel",
@@ -3795,7 +4048,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "customer",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T02:48:21.030Z",
       "skills": [
         "Excel",
@@ -3826,7 +4079,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "customer",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T02:47:16.086Z",
       "skills": [
         "Excel",
@@ -3857,7 +4110,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "customer",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T02:46:59.677Z",
       "skills": [
         "Excel",
@@ -3888,7 +4141,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "customer",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T02:28:12.177Z",
       "skills": [
         "Excel",
@@ -3919,7 +4172,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "customer",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T02:26:33.123Z",
       "skills": [
         "Excel",
@@ -3950,7 +4203,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "customer",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T02:26:14.786Z",
       "skills": [
         "Excel",
@@ -3981,7 +4234,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T02:21:33.754Z",
       "skills": [
         "Excel",
@@ -4010,7 +4263,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T02:19:31.395Z",
       "skills": [
         "Excel",
@@ -4039,7 +4292,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T02:13:06.098Z",
       "skills": [
         "Excel",
@@ -4070,7 +4323,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-01T02:11:24.544Z",
       "skills": [
         "Excel",
@@ -4292,7 +4545,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 26 أيام",
+      "age": "منذ 27 أيام",
       "publishedAt": "2026-11-11T08:21:55.529Z",
       "skills": [
         "Finance",
@@ -4398,7 +4651,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 31 أيام",
+      "age": "منذ 32 أيام",
       "publishedAt": "2026-11-06T06:08:36.084Z",
       "skills": [
         "Excel",
@@ -4483,7 +4736,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 39 أيام",
+      "age": "منذ 40 أيام",
       "publishedAt": "2026-10-29T10:50:46.515Z",
       "skills": [
         "Sales",
@@ -4509,7 +4762,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 40 أيام",
+      "age": "منذ 41 أيام",
       "publishedAt": "2026-10-28T10:00:42.776Z",
       "skills": [
         "Finance",
@@ -4537,7 +4790,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "energy",
-      "age": "منذ 46 أيام",
+      "age": "منذ 47 أيام",
       "publishedAt": "2026-10-22T09:11:56.331Z",
       "skills": [
         "Python",
@@ -4568,7 +4821,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "projects",
-      "age": "منذ 46 أيام",
+      "age": "منذ 47 أيام",
       "publishedAt": "2026-10-22T06:05:40.595Z",
       "skills": [
         "PMP",
@@ -4625,7 +4878,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 48 أيام",
+      "age": "منذ 49 أيام",
       "publishedAt": "2026-10-20T09:51:08.047Z",
       "skills": [
         "Research"
@@ -4650,7 +4903,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 48 أيام",
+      "age": "منذ 49 أيام",
       "publishedAt": "2026-10-20T09:50:41.630Z",
       "skills": [
         "Research"
@@ -4675,7 +4928,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 48 أيام",
+      "age": "منذ 49 أيام",
       "publishedAt": "2026-10-20T09:31:49.383Z",
       "skills": [
         "Research"
@@ -4700,7 +4953,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "technology",
-      "age": "منذ 54 أيام",
+      "age": "منذ 55 أيام",
       "publishedAt": "2026-10-14T06:30:36.925Z",
       "skills": [
         "SQL",
@@ -4937,7 +5190,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 74 أيام",
+      "age": "منذ 75 أيام",
       "publishedAt": "2026-09-24T09:23:39.128Z",
       "skills": [
         "Content"
@@ -4962,7 +5215,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 74 أيام",
+      "age": "منذ 75 أيام",
       "publishedAt": "2026-09-24T09:19:29.053Z",
       "skills": [
         "Content"
@@ -5012,7 +5265,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 75 أيام",
+      "age": "منذ 76 أيام",
       "publishedAt": "2026-09-23T05:18:15.252Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -5037,7 +5290,7 @@
       "minExp": 10,
       "maxExp": 12,
       "category": "technology",
-      "age": "منذ 75 أيام",
+      "age": "منذ 76 أيام",
       "publishedAt": "2026-09-23T05:08:30.489Z",
       "skills": [
         "Operations",
@@ -5090,7 +5343,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "general",
-      "age": "منذ 81 أيام",
+      "age": "منذ 82 أيام",
       "publishedAt": "2026-09-17T06:43:26.045Z",
       "skills": [
         "Excel",
@@ -5116,7 +5369,7 @@
       "minExp": 6,
       "maxExp": 14,
       "category": "general",
-      "age": "منذ 81 أيام",
+      "age": "منذ 82 أيام",
       "publishedAt": "2026-09-17T06:29:45.774Z",
       "skills": [
         "Excel",
@@ -5196,7 +5449,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "manufacturing",
-      "age": "منذ 83 أيام",
+      "age": "منذ 84 أيام",
       "publishedAt": "2026-09-15T06:50:37.096Z",
       "skills": [
         "Excel",
@@ -5331,7 +5584,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "projects",
-      "age": "منذ 89 أيام",
+      "age": "منذ 90 أيام",
       "publishedAt": "2026-09-09T10:47:54.392Z",
       "skills": [
         "SAP"
@@ -5356,7 +5609,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "projects",
-      "age": "منذ 89 أيام",
+      "age": "منذ 90 أيام",
       "publishedAt": "2026-09-09T10:42:51.771Z",
       "skills": [
         "SAP"
@@ -5381,7 +5634,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 89 أيام",
+      "age": "منذ 90 أيام",
       "publishedAt": "2026-09-09T05:44:32.524Z",
       "skills": [
         "Excel",
@@ -5408,7 +5661,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 89 أيام",
+      "age": "منذ 90 أيام",
       "publishedAt": "2026-09-09T05:31:11.945Z",
       "skills": [
         "Sales"
@@ -5433,7 +5686,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "administration",
-      "age": "منذ 90 أيام",
+      "age": "منذ 91 أيام",
       "publishedAt": "2026-09-08T04:40:50.396Z",
       "skills": [
         "Excel"
@@ -5516,7 +5769,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 96 أيام",
+      "age": "منذ 97 أيام",
       "publishedAt": "2026-09-02T05:40:58.164Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -5541,7 +5794,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "general",
-      "age": "منذ 97 أيام",
+      "age": "منذ 98 أيام",
       "publishedAt": "2026-09-01T08:15:05.603Z",
       "skills": [
         "Excel",
@@ -5571,7 +5824,7 @@
       "minExp": 6,
       "maxExp": 14,
       "category": "finance",
-      "age": "منذ 97 أيام",
+      "age": "منذ 98 أيام",
       "publishedAt": "2026-09-01T07:45:14.868Z",
       "skills": [
         "Excel",
@@ -5651,7 +5904,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 110 أيام",
+      "age": "منذ 111 أيام",
       "publishedAt": "2026-08-19T09:20:20.297Z",
       "skills": [
         "Excel",
@@ -5681,7 +5934,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 111 أيام",
+      "age": "منذ 112 أيام",
       "publishedAt": "2026-08-18T08:10:56.768Z",
       "skills": [
         "SAP",
@@ -5811,7 +6064,7 @@
       "minExp": 4,
       "maxExp": 6,
       "category": "sales",
-      "age": "منذ 129 أيام",
+      "age": "منذ 130 أيام",
       "publishedAt": "2026-07-31T05:49:03.529Z",
       "skills": [
         "Excel",
@@ -5948,7 +6201,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 153 أيام",
+      "age": "منذ 154 أيام",
       "publishedAt": "2026-07-07T09:06:51.302Z",
       "skills": [
         "Content",
@@ -6030,7 +6283,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 238 أيام",
+      "age": "منذ 239 أيام",
       "publishedAt": "2026-04-13T07:28:26.803Z",
       "skills": [
         "Education",
@@ -6086,7 +6339,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 245 أيام",
+      "age": "منذ 246 أيام",
       "publishedAt": "2026-04-06T09:05:43.236Z",
       "skills": [
         "Audit",
@@ -6117,7 +6370,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "projects",
-      "age": "منذ 278 أيام",
+      "age": "منذ 279 أيام",
       "publishedAt": "2026-03-04T08:52:35.403Z",
       "skills": [
         "Excel",
@@ -6175,7 +6428,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "civil",
-      "age": "منذ 291 أيام",
+      "age": "منذ 292 أيام",
       "publishedAt": "2026-02-19T06:23:32.551Z",
       "skills": [
         "AutoCAD",
@@ -6203,7 +6456,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 308 أيام",
+      "age": "منذ 309 أيام",
       "publishedAt": "2026-02-02T07:23:16.709Z",
       "skills": [
         "Finance",
@@ -6233,7 +6486,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "government",
-      "age": "منذ 319 أيام",
+      "age": "منذ 320 أيام",
       "publishedAt": "2026-01-22T05:22:02.669Z",
       "skills": [
         "Excel",
@@ -6259,7 +6512,7 @@
       "minExp": 12,
       "maxExp": 20,
       "category": "projects",
-      "age": "منذ 382 أيام",
+      "age": "منذ 383 أيام",
       "publishedAt": "2025-11-20T04:47:02.192Z",
       "skills": [
         "Excel",
@@ -6289,7 +6542,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "general",
-      "age": "منذ 398 أيام",
+      "age": "منذ 399 أيام",
       "publishedAt": "2025-11-04T10:29:24.468Z",
       "skills": [
         "AutoCAD",
@@ -6317,7 +6570,7 @@
       "minExp": 6,
       "maxExp": 14,
       "category": "security",
-      "age": "منذ 434 أيام",
+      "age": "منذ 435 أيام",
       "publishedAt": "2025-09-29T10:53:59.334Z",
       "skills": [
         "Excel",
@@ -6478,7 +6731,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 567 أيام",
+      "age": "منذ 568 أيام",
       "publishedAt": "2025-05-19T10:42:08.469Z",
       "skills": [
         "Excel",
@@ -6508,7 +6761,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 573 أيام",
+      "age": "منذ 574 أيام",
       "publishedAt": "2025-05-13T10:50:29.522Z",
       "skills": [
         "Customer Service",
@@ -6536,7 +6789,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "legal",
-      "age": "منذ 579 أيام",
+      "age": "منذ 580 أيام",
       "publishedAt": "2025-05-07T08:19:01.580Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -6587,7 +6840,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "projects",
-      "age": "منذ 669 أيام",
+      "age": "منذ 670 أيام",
       "publishedAt": "2025-02-06T04:32:02.400Z",
       "skills": [
         "Primavera P6",
@@ -6614,7 +6867,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 686 أيام",
+      "age": "منذ 687 أيام",
       "publishedAt": "2025-01-20T08:12:44.468Z",
       "skills": [
         "Audit",
@@ -6669,7 +6922,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 887 أيام",
+      "age": "منذ 888 أيام",
       "publishedAt": "2024-07-03T07:43:10.387Z",
       "skills": [
         "Excel",
