@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T11:31:04.291Z",
-  "total": 248,
+  "generatedAt": "2026-12-13T03:19:22.373Z",
+  "total": 240,
   "feeds": 13,
   "jobs": [
     {
@@ -18,7 +18,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T16:34:03.732Z",
       "skills": [
         "Excel",
@@ -49,7 +49,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T16:30:57.687Z",
       "skills": [
         "Excel",
@@ -77,7 +77,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "creative",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T16:28:13.034Z",
       "skills": [
         "Excel",
@@ -104,7 +104,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T15:00:29.479Z",
       "skills": [
         "HVAC",
@@ -135,7 +135,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T15:00:26.927Z",
       "skills": [
         "HVAC",
@@ -166,7 +166,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T15:00:19.730Z",
       "skills": [
         "HVAC",
@@ -197,7 +197,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T14:24:00.103Z",
       "skills": [
         "Excel",
@@ -226,7 +226,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T14:23:56.872Z",
       "skills": [
         "Excel",
@@ -255,7 +255,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T14:23:45.933Z",
       "skills": [
         "Excel",
@@ -284,7 +284,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T14:10:10.241Z",
       "skills": [
         "SQL",
@@ -310,7 +310,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T13:39:52.208Z",
       "skills": [
         "Excel",
@@ -338,7 +338,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "sales",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T13:32:51.719Z",
       "skills": [
         "Excel",
@@ -369,7 +369,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "sales",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T13:32:04.571Z",
       "skills": [
         "Excel",
@@ -400,7 +400,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "sales",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T13:29:57.741Z",
       "skills": [
         "Excel",
@@ -431,7 +431,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "manufacturing",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T13:10:23.007Z",
       "skills": [
         "Excel",
@@ -458,7 +458,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "manufacturing",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T13:06:47.839Z",
       "skills": [
         "Excel",
@@ -485,7 +485,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "manufacturing",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T13:05:45.344Z",
       "skills": [
         "Excel",
@@ -512,7 +512,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "insurance",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T12:58:22.870Z",
       "skills": [
         "Excel",
@@ -543,7 +543,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "insurance",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T12:57:41.557Z",
       "skills": [
         "Excel",
@@ -574,7 +574,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "insurance",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T12:52:15.942Z",
       "skills": [
         "Excel",
@@ -605,7 +605,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "sales",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T12:39:53.966Z",
       "skills": [
         "Excel",
@@ -633,7 +633,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "sales",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T12:39:50.550Z",
       "skills": [
         "Excel",
@@ -661,7 +661,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "sales",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-11T12:39:41.473Z",
       "skills": [
         "Excel",
@@ -975,7 +975,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-11T03:03:12.343Z",
       "skills": [
         "Excel",
@@ -1003,7 +1003,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "general",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-11T02:55:51.998Z",
       "skills": [
         "Excel",
@@ -1029,7 +1029,7 @@
       "minExp": 6,
       "maxExp": 14,
       "category": "technology",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-10T15:13:02.982Z",
       "skills": [
         "Excel",
@@ -1057,7 +1057,7 @@
       "minExp": 6,
       "maxExp": 14,
       "category": "technology",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-10T15:12:59.762Z",
       "skills": [
         "Excel",
@@ -1085,7 +1085,7 @@
       "minExp": 6,
       "maxExp": 14,
       "category": "technology",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-10T15:12:49.461Z",
       "skills": [
         "Excel",
@@ -1113,7 +1113,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-10T15:00:44.059Z",
       "skills": [
         "SAP",
@@ -1141,7 +1141,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-10T15:00:40.617Z",
       "skills": [
         "SAP",
@@ -1169,7 +1169,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-10T15:00:13.611Z",
       "skills": [
         "SAP",
@@ -1197,7 +1197,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-10T14:41:00.499Z",
       "skills": [
         "SQL",
@@ -1224,7 +1224,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-10T14:40:24.884Z",
       "skills": [
         "SQL",
@@ -1251,7 +1251,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-10T14:39:03.572Z",
       "skills": [
         "SQL",
@@ -1278,7 +1278,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-10T11:39:32.980Z",
       "skills": [
         "Excel",
@@ -1305,7 +1305,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-10T11:37:36.196Z",
       "skills": [
         "Excel",
@@ -1332,7 +1332,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-10T11:36:45.733Z",
       "skills": [
         "Excel",
@@ -1555,7 +1555,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "general",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-10T03:14:01.677Z",
       "skills": [
         "Excel",
@@ -1583,7 +1583,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-10T03:08:07.277Z",
       "skills": [
         "Python",
@@ -1609,7 +1609,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "projects",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-10T02:58:19.513Z",
       "skills": [
         "Excel",
@@ -1637,7 +1637,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-10T02:41:18.144Z",
       "skills": [
         "Excel",
@@ -1668,7 +1668,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-10T02:26:12.006Z",
       "skills": [
         "Excel",
@@ -1694,7 +1694,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "technology",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-09T11:32:00.856Z",
       "skills": [
         "Python",
@@ -1723,7 +1723,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "technology",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-09T11:31:22.757Z",
       "skills": [
         "Python",
@@ -2332,7 +2332,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-09T00:56:31.583Z",
       "skills": [
         "Excel",
@@ -2362,7 +2362,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-09T00:48:45.652Z",
       "skills": [
         "SAP",
@@ -2393,7 +2393,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "government",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-09T00:38:54.865Z",
       "skills": [
         "Excel",
@@ -2420,7 +2420,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T15:44:36.807Z",
       "skills": [
         "Education",
@@ -2448,7 +2448,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T14:30:29.420Z",
       "skills": [
         "Excel"
@@ -2473,7 +2473,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T14:29:51.637Z",
       "skills": [
         "Excel"
@@ -2498,7 +2498,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T14:28:28.896Z",
       "skills": [
         "Excel"
@@ -2523,7 +2523,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T14:14:12.721Z",
       "skills": [
         "Excel",
@@ -2550,7 +2550,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T14:13:33.621Z",
       "skills": [
         "Excel",
@@ -2577,7 +2577,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T14:12:04.040Z",
       "skills": [
         "Excel",
@@ -2604,7 +2604,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T13:12:14.402Z",
       "skills": [
         "Excel",
@@ -2633,7 +2633,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T13:09:35.482Z",
       "skills": [
         "Excel",
@@ -2662,7 +2662,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T13:07:48.773Z",
       "skills": [
         "Excel",
@@ -2691,7 +2691,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "administration",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T13:01:42.781Z",
       "skills": [
         "Excel",
@@ -2717,7 +2717,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "insurance",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T12:52:29.369Z",
       "skills": [
         "Excel",
@@ -2745,7 +2745,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "insurance",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T12:50:16.208Z",
       "skills": [
         "Excel",
@@ -2773,7 +2773,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "insurance",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T12:49:09.260Z",
       "skills": [
         "Excel",
@@ -2801,7 +2801,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "security",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T12:34:09.873Z",
       "skills": [
         "Audit",
@@ -2829,7 +2829,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "security",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T12:27:23.953Z",
       "skills": [
         "Audit",
@@ -2857,7 +2857,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "security",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T12:26:31.143Z",
       "skills": [
         "Audit",
@@ -2885,7 +2885,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T12:10:37.753Z",
       "skills": [
         "Excel",
@@ -2912,7 +2912,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T12:00:56.228Z",
       "skills": [
         "MEP"
@@ -2937,7 +2937,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T11:59:29.460Z",
       "skills": [
         "MEP"
@@ -2962,7 +2962,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T11:58:47.991Z",
       "skills": [
         "MEP"
@@ -2987,7 +2987,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T11:57:34.829Z",
       "skills": [
         "MEP",
@@ -3013,7 +3013,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T11:56:57.437Z",
       "skills": [
         "MEP",
@@ -3039,7 +3039,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T11:55:27.809Z",
       "skills": [
         "MEP",
@@ -3065,7 +3065,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "operations",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T11:45:49.292Z",
       "skills": [
         "Excel",
@@ -3094,7 +3094,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "operations",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T11:44:28.452Z",
       "skills": [
         "Excel",
@@ -3123,7 +3123,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "operations",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-08T11:43:57.758Z",
       "skills": [
         "Excel",
@@ -3405,7 +3405,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "hr",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-07T15:53:11.657Z",
       "skills": [
         "Excel",
@@ -3434,7 +3434,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "hr",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-07T15:52:17.801Z",
       "skills": [
         "Excel",
@@ -3463,7 +3463,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "hr",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-07T15:50:47.178Z",
       "skills": [
         "Excel",
@@ -3492,7 +3492,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "culture",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-07T15:40:03.843Z",
       "skills": [
         "Excel",
@@ -3522,7 +3522,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "culture",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-07T15:39:11.060Z",
       "skills": [
         "Excel",
@@ -3535,36 +3535,6 @@
       "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a People & Culture Specialist (Mandarin-Speaking) based in United Arab. We are looking for a proactive and detail-oriented People & Culture Specialist to support a fully remote, international workforce. In this role, you will manage a diverse range of HR responsibilities, spanning recruitment, employee lifecycle management, and day-to-day people operations. You will work closely with the People & Culture Manager and hiring managers to ensure smooth, consistent, and effective HR processes. Your Mandarin and English language skills will be essential in supporting bilingual HR documentation and Taiwan-related administrative activities. You will also contribute to payroll coordination, employee engagement, and continuous process improvement. This is an opportunity to take meaningful ownership, collaborate across time zones, and help shape a positive employee experience within a growing global organization. Accountabilities:: Manage assigned recruitment processes from start to finish, including job postings, candidate screening, interview coordination, candidate communications, and applicant tracking system updates. Coordinate key employee lifecycle activities, including onboarding, offboarding, 30-day and 90-day check-ins, performance review cycles, and employee requests. Support employee engagement initiatives and activities that strengthen team collaboration, satisfaction, and workplace culture. Maintain accurate and up-to-date employee records, HR trackers, documentation, and internal databases. Identify opportunities to simplify HR workflows, improve administrative efficiency, and establish clearer people processes. Prepare and maintain bilingual HR documents, policies, guidelines, and communications in English and Traditional Chinese. Provide HR administrative support for Taiwan-related matters, including coordination with local vendors and follow-up on administrative requirements. Assist with payroll preparation by gathering employee information, processing updates, and preparing payroll inputs for review. Work closely with the People & Culture Manager and hiring managers to ensure timely execution of HR activities and consistent employee support. Handle sensitive employee information with discretion while coordinating effectively with colleagues across different time zones. Requirements: At least 3 years of professional experience in Human Resources, People Operations, recruitment, or a related field. Professional fluency in both English and Mandarin Chinese, with strong reading and writing skills in Traditional Chinese. Practical experience managing recruitment processes, including candidate screening, interview scheduling, and recruitment administration. Experience coordinating employee onboarding and offboarding activities and supporting broader employee lifecycle processes. Strong organizational skills and exceptional attention to detail, with the ability to manage multiple responsibilities and ensure accurate task completion. Excellent follow-through, with the ability to identify potential issues early, communicate proactively, and take ownership of assigned tasks. High level of discretion and professionalism when handling confidential employee information. Ability to work independently and collaborate asynchronously with an international team across multiple time zones. Nice to have: Practical knowledge of Taiwan labor law and experience with labor and health insurance registration. Familiarity with Taiwan-specific HR administration and payroll platforms. Experience coordinating recruitment or HR operations across multiple countries. Previous experience using Workable, Jira, Confluence, or similar recruitment and project management tools. Benefits: Fully Remote Work: Work remotely as part of an international team distributed across different regions. Flexible Working Hours: Benefit from flexi",
       "source": "Lever · Jobgether Partners",
       "externalUrl": "https://jobs.lever.co/jobgether/f1f5367d-7326-4d14-ae91-998ce1c05f6e",
-      "isLive": true
-    },
-    {
-      "id": 1195219933,
-      "externalId": "b145b7b3-2834-4e2c-a6d5-0fc547638ae5",
-      "title": "People & Culture Specialist (Mandarin-Speaking)",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "culture",
-      "age": "منذ 4 أيام",
-      "publishedAt": "2026-12-07T15:37:36.997Z",
-      "skills": [
-        "Excel",
-        "Insurance",
-        "Human Resources",
-        "Recruitment",
-        "Administration",
-        "Operations"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a People & Culture Specialist (Mandarin-Speaking) based in Romania. We are looking for a proactive and detail-oriented People & Culture Specialist to support a fully remote, international workforce. In this role, you will manage a diverse range of HR responsibilities, spanning recruitment, employee lifecycle management, and day-to-day people operations. You will work closely with the People & Culture Manager and hiring managers to ensure smooth, consistent, and effective HR processes. Your Mandarin and English language skills will be essential in supporting bilingual HR documentation and Taiwan-related administrative activities. You will also contribute to payroll coordination, employee engagement, and continuous process improvement. This is an opportunity to take meaningful ownership, collaborate across time zones, and help shape a positive employee experience within a growing global organization. Accountabilities:: Manage assigned recruitment processes from start to finish, including job postings, candidate screening, interview coordination, candidate communications, and applicant tracking system updates. Coordinate key employee lifecycle activities, including onboarding, offboarding, 30-day and 90-day check-ins, performance review cycles, and employee requests. Support employee engagement initiatives and activities that strengthen team collaboration, satisfaction, and workplace culture. Maintain accurate and up-to-date employee records, HR trackers, documentation, and internal databases. Identify opportunities to simplify HR workflows, improve administrative efficiency, and establish clearer people processes. Prepare and maintain bilingual HR documents, policies, guidelines, and communications in English and Traditional Chinese. Provide HR administrative support for Taiwan-related matters, including coordination with local vendors and follow-up on administrative requirements. Assist with payroll preparation by gathering employee information, processing updates, and preparing payroll inputs for review. Work closely with the People & Culture Manager and hiring managers to ensure timely execution of HR activities and consistent employee support. Handle sensitive employee information with discretion while coordinating effectively with colleagues across different time zones. Requirements: At least 3 years of professional experience in Human Resources, People Operations, recruitment, or a related field. Professional fluency in both English and Mandarin Chinese, with strong reading and writing skills in Traditional Chinese. Practical experience managing recruitment processes, including candidate screening, interview scheduling, and recruitment administration. Experience coordinating employee onboarding and offboarding activities and supporting broader employee lifecycle processes. Strong organizational skills and exceptional attention to detail, with the ability to manage multiple responsibilities and ensure accurate task completion. Excellent follow-through, with the ability to identify potential issues early, communicate proactively, and take ownership of assigned tasks. High level of discretion and professionalism when handling confidential employee information. Ability to work independently and collaborate asynchronously with an international team across multiple time zones. Nice to have: Practical knowledge of Taiwan labor law and experience with labor and health insurance registration. Familiarity with Taiwan-specific HR administration and payroll platforms. Experience coordinating recruitment or HR operations across multiple countries. Previous experience using Workable, Jira, Confluence, or similar recruitment and project management tools. Benefits: Fully Remote Work: Work remotely as part of an international team distributed across different regions. Flexible Working Hours: Benefit from flexible ",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/b145b7b3-2834-4e2c-a6d5-0fc547638ae5",
       "isLive": true
     },
     {
@@ -3582,7 +3552,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "marketing",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-07T15:19:56.855Z",
       "skills": [
         "Excel",
@@ -3613,7 +3583,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "marketing",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-07T15:19:10.976Z",
       "skills": [
         "Excel",
@@ -3627,113 +3597,6 @@
       "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Executive, SEO & GEO based in United Arab Emirates. We are seeking a results-driven SEO & GEO professional to lead strategic relationships with enterprise-level clients and deliver impactful search optimization strategies. This role combines client account leadership with hands-on expertise in technical SEO, Generative Engine Optimization (GEO), content strategy, and performance analytics. You will act as a trusted advisor, translating complex search insights into actionable business recommendations. Working closely with multidisciplinary teams, you will develop integrated strategies that strengthen online visibility, increase qualified traffic, and improve conversions. This is an opportunity to take ownership of high-value accounts, influence strategic decisions, and contribute to innovative digital marketing initiatives in a fast-paced, collaborative environment. Accountabilities: -: Lead day-to-day management of enterprise SEO and GEO accounts, acting as the primary strategic partner and trusted advisor to clients. Develop and implement comprehensive SEO and GEO strategies covering technical optimization, keyword research, search intent, content performance, and authority building. Conduct technical audits, identify optimization opportunities, and translate findings into actionable recommendations. Present strategic insights, performance reports, and data-driven recommendations to senior stakeholders, including marketing executives and business leaders. Monitor and report on key performance indicators, including search visibility, organic traffic, engagement, rankings, and conversions. Analyze search trends, algorithm developments, and competitive activity to continuously refine strategies and improve results. Build and maintain strong client relationships through proactive communication, transparent reporting, and effective expectation management. Oversee client onboarding, communication processes, and ongoing strategic alignment throughout the account lifecycle. Coordinate with SEO specialists, content creators, PR professionals, creative teams, web experts, and analytics specialists to ensure integrated campaign execution. Collaborate with internal leadership to identify opportunities for service innovation, improve delivery processes, and strengthen competitive positioning. Requirements: 2–4 years of professional experience in SEO, GEO, digital strategy, or integrated marketing, including significant experience managing enterprise-level clients. Strong expertise in technical SEO, Generative Engine Optimization, content strategy, search intent, ranking factors, and organic search performance. Experience conducting technical audits, developing keyword strategies, optimizing content, and implementing authority-building initiatives. Proficiency in analytics platforms and the ability to interpret performance data to develop actionable business recommendations. Proven ability to manage complex client relationships and deliver measurable results across multiple accounts. Excellent communication, presentation, and consultative skills, with the ability to explain technical concepts to non-technical stakeholders. Strong analytical thinking, problem-solving abilities, and a strategic approach to digital marketing challenges. Excellent organizational and project management skills, with the ability to prioritize competing demands and manage multiple enterprise accounts simultaneously. Ability to work collaboratively across multidisciplinary teams while maintaining ownership and accountability. Previous agency experience is preferred but not mandatory. Familiarity with CRM platforms and project management tools is considered an advantage. Benefits: 100% Remote Work: Permanent remote working arrangements, offering the flexibility to work from anywhere in the world. Comprehensive Health Coverage: Ac",
       "source": "Lever · Jobgether Partners",
       "externalUrl": "https://jobs.lever.co/jobgether/52974469-4de1-4cde-bcd1-2500259b1e74",
-      "isLive": true
-    },
-    {
-      "id": 4374958096,
-      "externalId": "2904b970-7d44-41a8-8fc8-35be1fa588c3",
-      "title": "Account Executive, SEO & GEO",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 2,
-      "maxExp": 4,
-      "category": "marketing",
-      "age": "منذ 4 أيام",
-      "publishedAt": "2026-12-07T15:16:19.823Z",
-      "skills": [
-        "Excel",
-        "Audit",
-        "Insurance",
-        "Research",
-        "Marketing",
-        "Content",
-        "Leadership"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Executive, SEO & GEO based in Romania. We are seeking a results-driven SEO & GEO professional to lead strategic relationships with enterprise-level clients and deliver impactful search optimization strategies. This role combines client account leadership with hands-on expertise in technical SEO, Generative Engine Optimization (GEO), content strategy, and performance analytics. You will act as a trusted advisor, translating complex search insights into actionable business recommendations. Working closely with multidisciplinary teams, you will develop integrated strategies that strengthen online visibility, increase qualified traffic, and improve conversions. This is an opportunity to take ownership of high-value accounts, influence strategic decisions, and contribute to innovative digital marketing initiatives in a fast-paced, collaborative environment. Accountabilities: -: Lead day-to-day management of enterprise SEO and GEO accounts, acting as the primary strategic partner and trusted advisor to clients. Develop and implement comprehensive SEO and GEO strategies covering technical optimization, keyword research, search intent, content performance, and authority building. Conduct technical audits, identify optimization opportunities, and translate findings into actionable recommendations. Present strategic insights, performance reports, and data-driven recommendations to senior stakeholders, including marketing executives and business leaders. Monitor and report on key performance indicators, including search visibility, organic traffic, engagement, rankings, and conversions. Analyze search trends, algorithm developments, and competitive activity to continuously refine strategies and improve results. Build and maintain strong client relationships through proactive communication, transparent reporting, and effective expectation management. Oversee client onboarding, communication processes, and ongoing strategic alignment throughout the account lifecycle. Coordinate with SEO specialists, content creators, PR professionals, creative teams, web experts, and analytics specialists to ensure integrated campaign execution. Collaborate with internal leadership to identify opportunities for service innovation, improve delivery processes, and strengthen competitive positioning. Requirements: 2–4 years of professional experience in SEO, GEO, digital strategy, or integrated marketing, including significant experience managing enterprise-level clients. Strong expertise in technical SEO, Generative Engine Optimization, content strategy, search intent, ranking factors, and organic search performance. Experience conducting technical audits, developing keyword strategies, optimizing content, and implementing authority-building initiatives. Proficiency in analytics platforms and the ability to interpret performance data to develop actionable business recommendations. Proven ability to manage complex client relationships and deliver measurable results across multiple accounts. Excellent communication, presentation, and consultative skills, with the ability to explain technical concepts to non-technical stakeholders. Strong analytical thinking, problem-solving abilities, and a strategic approach to digital marketing challenges. Excellent organizational and project management skills, with the ability to prioritize competing demands and manage multiple enterprise accounts simultaneously. Ability to work collaboratively across multidisciplinary teams while maintaining ownership and accountability. Previous agency experience is preferred but not mandatory. Familiarity with CRM platforms and project management tools is considered an advantage. Benefits: 100% Remote Work: Permanent remote working arrangements, offering the flexibility to work from anywhere in the world. Comprehensive Health Coverage: Access to three",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/2904b970-7d44-41a8-8fc8-35be1fa588c3",
-      "isLive": true
-    },
-    {
-      "id": 1458317891,
-      "externalId": "5f9863ca-aa0b-429b-afe8-6ee1cc5d43c2",
-      "title": "Senior Platform Engineer - AI Resilience & Security Enhancements (Contract)",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "security",
-      "age": "منذ 4 أيام",
-      "publishedAt": "2026-12-07T14:08:32.810Z",
-      "skills": [
-        "راجع الوصف الوظيفي"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Platform Engineer - AI Resilience & Security Enhancements (Contract) based in Romania. This is an opportunity to join a highly collaborative engineering team as a senior platform engineer, helping evolve the security and resilience of a cloud-native payments platform. You will design, build, and operate capabilities that keep systems secure, trusted, and resilient as the technology landscape changes. The role combines hands-on infrastructure engineering with security-focused platform development, covering API security, cryptographic controls, AI governance, software supply chain security, and automated security tooling. You will work closely with engineers, platform specialists, and security experts to deliver production-ready solutions that are scalable, maintainable, and embedded into the software development lifecycle. This is a 100% remote contract role open to contractors based in select European countries. Note that the original posting lists Europe-based locations (not the UK) and a London office visit on day one, so please confirm location eligibility during the process. Accountabilities:: Design, build, and operate platform capabilities that strengthen the security and resilience of a cloud-native payments platform. Develop security-focused solutions across API security, cryptographic controls, AI governance, software supply chain security, and automated security tooling. Run and troubleshoot Kubernetes workloads and cloud networks in production on AWS and GCP. Manage infrastructure as code with Terraform and build and maintain CI pipelines. Collaborate closely with engineers, platform specialists, and security experts to deliver production-ready, scalable, and maintainable solutions. Embed security controls into the software development lifecycle. Write and test platform tools and services, working in Go when needed. Requirements: Experience running Kubernetes in production and troubleshooting cloud networks in AWS or GCP. Experience managing infrastructure with Terraform or an equivalent tool, and building or maintaining CI pipelines. Practical knowledge of cloud security fundamentals, including identity and access management. Ability to write and test platform tools in a language you know well, and willingness to work in Go when needed. Exceptional spoken and written English for a highly collaborative synchronous and asynchronous environment. Legal right to work in the country of engagement without current or future employer sponsorship. Willingness to visit the London office on starting to collect equipment and meet the team. Nice to have: experience across AWS and GCP, including deploying or operating cloud load balancers. Nice to have: familiarity with API security and authorisation using OAuth 2.0. Nice to have: working knowledge of TLS, mutual TLS (mTLS), or public key infrastructure (PKI). Nice to have: experience with GitHub Actions CI/CD pipelines, including supply chain controls such as dependency scanning or artifact signing. Nice to have: experience securing production access, for example through bastion hosts or least-privilege access controls. Nice to have: contributions to Go services, and a background in payments or other regulated industries. Benefits: 100% remote contract engagement. Collaborative engineering environment working on a mission-critical payments platform. Modern tech stack including Terraform, AWS, GCP, Kubernetes, Helm, Kong, OAuth 2.0, mTLS, and GitHub Actions. Equipment provided, with the initial London office visit fully expensed. Inclusive hiring process, with a guaranteed interview for neurodiverse and physically disabled applicants who meet the minimum criteria, and reasonable adjustments available. Commitment to a diverse, open-minded, and inclusive work environment.",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/5f9863ca-aa0b-429b-afe8-6ee1cc5d43c2",
-      "isLive": true
-    },
-    {
-      "id": 2621007380,
-      "externalId": "7f14c447-7350-4bec-9f83-357fbd113170",
-      "title": "Korean to Spanish (Mexico) Lyrics Evaluator/Annotator",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "general",
-      "age": "منذ 4 أيام",
-      "publishedAt": "2026-12-07T13:34:15.582Z",
-      "skills": [
-        "Audit",
-        "Content"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Korean to Spanish (Mexico) Lyrics Evaluator/Annotator based in Romania. This is an opportunity to join a global language services leader as a Korean to Spanish (Mexico) evaluator and annotator on a lyrics-focused initiative. You will evaluate and annotate model-generated outputs, turning them into clear, accurate, and publishable Mexican Spanish. The work centers on ensuring lyrics content is safe, readable, and faithful to both core and subtle meanings. The project covers approximately 135 songs, assessed against four criteria: Safety, Readability, Core Meaning, and Subtle Meaning. You will also flag common AI failure modes, such as hallucinations, and help refine annotation guidelines and quality audits. This is a freelance, fully remote engagement, with a rate of $11 - $14 per hour. Accountabilities:: Evaluate outputs against Safety, Readability, Core Meaning, and Subtle Meaning criteria. Annotate decisions and provide rationale aligned to project guidelines. Correct grammar, style, factual inaccuracies, and structure to produce publication-ready Spanish (Mexico). Identify and flag common LLM failure modes, such as hallucinations, and propose corrective actions. Transform raw model outputs into clear, accurate, and audience-appropriate copy. Contribute to the creation and iteration of annotation guidelines, and support quality audits and peer reviews. Requirements: Native-level proficiency in Spanish (Mexico), with the ability to capture nuance and tone, and working knowledge of Korean for the source-language lyrics. Proven quality control (QC) experience. Strong writing and editing skills with hands-on annotation experience. Ability to correct grammar, style, factual inaccuracies, and structure. Understanding of common LLM failure modes, including hallucinations. Proven ability to transform raw outputs into polished, publishable text. Experience creating annotation guidelines and performing quality audits. Nice to have: experience with lyrics, music, or audiovisual content. Nice to have: background in LLM evaluation, safety review, or content moderation. Nice to have: experience on large-scale annotation projects and related tooling. Benefits: Hourly rate of $11 - $14. Fully remote freelance work arrangement. Opportunity to work on a creative, music-focused AI project. Exposure to LLM evaluation and annotation work with a global language services provider. Opportunity to help shape annotation guidelines and quality processes.",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/7f14c447-7350-4bec-9f83-357fbd113170",
-      "isLive": true
-    },
-    {
-      "id": 686762505,
-      "externalId": "76895be6-3389-4cc7-8bb9-ebac29cb446b",
-      "title": "2D UI Motion Designer / Spine Animator",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 3,
-      "maxExp": 11,
-      "category": "general",
-      "age": "منذ 4 أيام",
-      "publishedAt": "2026-12-07T13:09:41.032Z",
-      "skills": [
-        "راجع الوصف الوظيفي"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a 2D UI Motion Designer / Spine Animator based in Romania. This is an opportunity to join a game development studio with nearly two decades of experience and 400+ completed projects as a 2D UI motion designer and Spine animator on a mobile 5v5 hero shooter. You will create a character rig and idle animation loop, along with UI micro-animations and smooth transitions between key game screens. The role also includes producing pre-rendered character and weapon turntables and a showcase video of the main screens. You will explore AI-powered animation tools to improve production efficiency without compromising quality. The project is a short paid engagement of about three weeks, starting around December 16-22, 2026, with availability required during the holiday period. This is a part-time, fully remote hourly contract with flexible working hours and potential for further collaboration after successful approval. Accountabilities:: Create a character rig and idle animation loop in Spine for the main menu. Create UI micro-animations and smooth transitions between game screens. Produce pre-rendered character and weapon turntables using provided 3D models. Create an MP4 video showcasing transitions between the Main Home, Hero Selection, and Armoury screens. Explore AI-powered animation tools where they can improve production efficiency without compromising quality. Implement feedback and prepare final animation exports. Requirements : 3+ years of experience in 2D game animation. Strong proficiency in Spine, including bones, meshes, skins, rigging, and character animation. Proficiency in After Effects for UI motion and video production. Experience creating UI animations and screen transitions. A portfolio demonstrating both Spine character animation and UI motion. Experience integrating AI tools into an animation production workflow. Availability during the holiday period (December 22 to January 8). Nice to have: experience with mobile F2P, shooters, MOBA, or hero-based games. Nice to have: experience with Blender, Marmoset, or Cinema 4D for rendering turntables. Nice to have: ability to prepare layered character artwork for rigging. Nice to have: experience with Figma Smart Animate or Rive. Nice to have: experience with AI video generation and image-to-video tools. Benefits: Fully remote work, from anywhere in the world. Flexible working hours. Part-time, hourly contract arrangement. Short, well-defined project of approximately three weeks. Potential for further collaboration after successful approval. Opportunity to work with a studio that partners with major gaming companies. Chance to work on a mobile hero shooter and explore AI-assisted animation workflows.",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/76895be6-3389-4cc7-8bb9-ebac29cb446b",
       "isLive": true
     },
     {
@@ -3751,7 +3614,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-07T13:08:02.142Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -3776,7 +3639,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-07T13:07:12.311Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -3801,7 +3664,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-07T13:00:42.665Z",
       "skills": [
         "Insurance",
@@ -3829,7 +3692,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-07T12:59:39.802Z",
       "skills": [
         "Insurance",
@@ -3857,7 +3720,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-07T12:57:50.369Z",
       "skills": [
         "Insurance",
@@ -3885,7 +3748,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-07T12:44:56.398Z",
       "skills": [
         "Research",
@@ -3912,7 +3775,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-07T12:43:17.277Z",
       "skills": [
         "Research",
@@ -3939,7 +3802,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-07T12:42:37.687Z",
       "skills": [
         "Research",
@@ -4216,89 +4079,6 @@
       "isLive": true
     },
     {
-      "id": 3499616338,
-      "externalId": "7a174fed-c308-4814-a13a-a4600040d330",
-      "title": "Senior Machine Learning Engineer: ML Recall / Search Quality",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 4,
-      "maxExp": 12,
-      "category": "education",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-12-07T07:50:02.019Z",
-      "skills": [
-        "Python",
-        "Excel",
-        "Research"
-      ],
-      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Senior Machine Learning Engineer: ML Recall / Search Quality based in Romania. We are looking for an experienced Machine Learning Engineer to build and optimise advanced AI-powered search and discovery systems used by leading global e-commerce businesses. Depending on the team you join, you will focus on improving search relevance and quality or developing high-performance retrieval systems that surface the most relevant products in milliseconds. You will work with modern deep learning architectures, transformer models, dense and sparse retrieval, and multimodal search technologies. The role combines hands-on machine learning engineering with applied research, experimentation and production deployment. You will tackle complex challenges across more than 40 languages and 20 industry domains, developing models that generalise at scale without relying on customer-specific rules. Your work will be validated through live experiments and A/B testing, with a direct impact on search performance, user experience and business outcomes. Accountabilities: Design, train, fine-tune and deploy production machine learning models for search retrieval, relevance evaluation and recommendation systems. Develop and improve search recall capabilities using modern retrieval architectures, including dense and sparse models and query-understanding techniques. Build and optimise LLM-based evaluation models that assess search relevance, interpret user intent, represent complex product catalogues and align model judgments with real user behaviour. Develop real-time search quality solutions involving reranking, filtering and signal computation, balancing relevance improvements with strict latency requirements. Build automated quality-monitoring pipelines to detect performance degradations, identify underperforming patterns and generate actionable insights. Develop agent-based systems that recommend improvements to product data and search configurations. Contribute to visual and multimodal search capabilities, including image search, visual recommendations and \"shop the look\" experiences. Build and maintain reusable deep learning models and platform capabilities that can be leveraged by other engineering teams. Design evaluation methodologies and establish reliable ground truth for measuring retrieval quality, including identifying relevant products that existing search results may fail to surface. Experiment with new model architectures and approaches, run A/B tests on live traffic and measure their impact on search quality and business performance. Own machine learning models throughout their lifecycle, from problem definition and experimentation to deployment, monitoring and continuous improvement. Requirements: At least 4 years of experience building and deploying production machine learning systems. Professional experience with search, information retrieval or recommendation systems. Hands-on experience training, fine-tuning and evaluating transformer-based models. Strong programming skills in Python and practical experience with PyTorch. Familiarity with data orchestration and processing tools such as Apache Spark and Airflow. Experience owning machine learning models end to end, from problem framing and model development through deployment and production rollout. Proven ability to design, execute and analyse A/B tests to validate model performance and business impact. Understanding of retrieval architectures, model evaluation and the trade-offs between search quality, computational efficiency and latency. Strong analytical and problem-solving skills, with the ability to investigate complex technical challenges and translate findings into practical solutions. Excellent English communication skills and the ability to collaborate effectively within a distributed, cross-functional team. Benefits: Fully remote working arrang",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/7a174fed-c308-4814-a13a-a4600040d330",
-      "isLive": true
-    },
-    {
-      "id": 853119998,
-      "externalId": "a6d4f021-c6c3-4ee7-bfbf-e337b9597e57",
-      "title": "Microsoft Fabric Capacity Manager, Fabric & Power BI Administration",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "administration",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-12-07T06:55:39.228Z",
-      "skills": [
-        "Power BI",
-        "Administration",
-        "Operations"
-      ],
-      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Microsoft Fabric Capacity Manager, Fabric & Power BI Administration based in Romania. We are looking for an experienced Microsoft Fabric Capacity Manager to oversee the day-to-day administration and optimisation of a dedicated Microsoft Fabric environment. In this remote role, you will ensure that capacity remains secure, stable, appropriately sized and efficiently utilised. You will take ownership of capacity monitoring, workspace governance, access management and performance troubleshooting across Power BI and Fabric workloads. Working with technical teams and business stakeholders, you will establish clear operational standards and proactive monitoring practices. Your expertise will help improve platform reliability, manage consumption and support the effective use of analytics and AI capabilities. This opportunity is open to candidates based in Europe who have the right to work in Europe and can travel at the beginning of the project and when required. Accountabilities: Administer Microsoft Fabric capacity settings, features, permissions and Microsoft Entra ID security groups. Monitor capacity utilisation, capacity unit (CU) consumption, throttling, rejected operations and major workload consumers using the Fabric Capacity Metrics app. Coordinate workspace creation, migration, capacity assignment and access governance, ensuring a structured onboarding process covering ownership, workload classification, expected consumption, security design, performance testing and recovery arrangements. Investigate and troubleshoot Power BI and Fabric performance issues involving visuals, DAX queries, semantic models, data refreshes, notebooks, pipelines and AI workloads. Define remediation actions, track progress and escalate unresolved issues. Review workspace security standards and ensure appropriate Dev/Test/Prod practices are followed. Monitor Copilot and AI Functions consumption, coordinating with solution owners while leaving business-specific model maintenance under their responsibility. Establish fair-use policies covering refresh frequency, model size, visual density, AI consumption and background processing. Define utilisation and throttling thresholds, proactive alerts and escalation procedures. Maintain operational documentation, including the capacity runbook, ownership register, issue backlog and management reports. Requirements: Bachelor's or Master's degree in a relevant field. At least 5 years of relevant IT experience. Strong hands-on experience administering Microsoft Fabric capacity. Advanced Power BI performance troubleshooting and optimisation skills. Solid understanding of Fabric Capacity Metrics, capacity units (CUs), throttling, smoothing, refresh behaviour and workload optimisation. Experience with workspace security, deployment pipelines and environment governance. Practical experience with DAX, Power Query, DAX Studio, Tabular Editor and data modelling. Familiarity with semantic models and Microsoft Entra ID. Strong analytical, problem-solving and communication skills, with the ability to coordinate remediation activities and communicate technical issues clearly. Based in Europe, with the legal right to work in Europe. Travel must be possible at the start of the project and when required. Key technologies: Microsoft Fabric, Fabric Capacity Administration, Power BI, Power BI Administration, Performance Tuning, DAX, Power Query, DAX Studio, Tabular Editor, Data Modelling, Semantic Models, Microsoft Entra ID, Deployment Pipelines and Fabric Capacity Metrics. Benefits: Remote working arrangement within Europe. Opportunity to take ownership of a dedicated Microsoft Fabric capacity environment. Exposure to a broad range of Microsoft Fabric, Power BI, analytics and AI workloads. Opportunity to contribute to platform optimisation, security and operational governance. International project",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/a6d4f021-c6c3-4ee7-bfbf-e337b9597e57",
-      "isLive": true
-    },
-    {
-      "id": 872033437,
-      "externalId": "e1007358-21aa-4a22-8c60-4546c3cbed6a",
-      "title": "Fintech Co-Founder / CMO",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "general",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-12-07T06:44:01.312Z",
-      "skills": [
-        "Excel",
-        "Sales",
-        "Marketing",
-        "Operations",
-        "Leadership"
-      ],
-      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Fintech Co-Founder / CMO based in Romania. This opportunity is designed for an ambitious entrepreneur ready to build and scale an independent fintech startup with the potential to become a high-growth business. As a founder, you will take full ownership of your venture, shaping its vision, strategy, product, and go-to-market approach. You will benefit from personalized guidance from experienced serial entrepreneurs and founders who have built and scaled successful companies. Through a tailored development program, you will strengthen your leadership, execution, and business-building capabilities. You will also gain access to an extensive network of professionals, peers, and investors to support team building, customer acquisition, and fundraising. The goal is to help you achieve product-market fit and build a scalable business with the potential to reach significant revenue milestones. Accountabilities: Found, own, and lead an independent startup in the fintech sector, taking responsibility for its strategy, operations, growth, and long-term success. Define the company's vision, business model, and market positioning, developing a clear roadmap toward building a high-growth venture. Lead product development and continuously refine the offering through experimentation, customer feedback, and market validation until achieving product-market fit. Develop and execute the go-to-market strategy, including building a scalable marketing engine and establishing an effective sales organization. Recruit, develop, and lead a high-performing team, leveraging an extensive professional network and guidance from experienced entrepreneurs. Participate in a personalized founder development program focused on improving goal setting, time management, energy management, leadership, and execution. Engage in regular one-to-one mentoring and strategic discussions with experienced founders to address business challenges and accelerate growth. Prepare the startup for fundraising by refining its business model, investment proposition, growth strategy, and pitch materials. Build relationships with investors and pursue funding opportunities, with support aimed at securing a multi-million-euro investment round. Take full accountability for scaling the business toward ambitious revenue targets, potentially exceeding €100 million. Requirements: Based in Europe or the Americas, or willing to relocate to an eligible location. Strong entrepreneurial ambition and a genuine commitment to founding, owning, and scaling a startup. Willingness to take full responsibility for building a company, making strategic decisions, and managing the challenges of entrepreneurship. Interest in developing a fintech venture with the ambition to create a high-growth business. Excellent spoken and written English communication skills. Strong leadership, strategic thinking, decision-making, and problem-solving abilities. Ability to operate independently, take initiative, and maintain focus in a demanding and fast-moving entrepreneurial environment. Motivation to learn from experienced founders, apply feedback, and continuously develop as a business leader. Benefits: Financial support: Option to receive a salary while building your startup through direct employment, or choose an alternative funding option of up to €500,000. Founder mentorship: Weekly one-to-one strategic sparring sessions with experienced unicorn founders and serial entrepreneurs. Exclusive community: Access to a network of high-performing founders, peers, and investors. Talent acquisition support: Access to a network of more than 50,000 professionals to help recruit and build a strong founding team. Go-to-market guidance: Practical support in achieving product-market fit, developing customer acquisition strategies, and building a sales or marketing engine. Personalized development: A cus",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/e1007358-21aa-4a22-8c60-4546c3cbed6a",
-      "isLive": true
-    },
-    {
       "id": 3093663808,
       "externalId": "375536cb-18e2-43c4-a305-4460aca2b041",
       "title": "AI Customer Service Consultant",
@@ -4402,7 +4182,7 @@
       "minExp": 4,
       "maxExp": 8,
       "category": "sales",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-07T03:11:25.632Z",
       "skills": [
         "SAP",
@@ -4433,7 +4213,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "manufacturing",
-      "age": "منذ 8 أيام",
+      "age": "منذ 9 أيام",
       "publishedAt": "2026-12-03T13:03:05.474Z",
       "skills": [
         "Python",
@@ -4461,7 +4241,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 10 أيام",
+      "age": "منذ 11 أيام",
       "publishedAt": "2026-12-01T15:26:35.724Z",
       "skills": [
         "Excel",
@@ -4487,7 +4267,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 10 أيام",
+      "age": "منذ 11 أيام",
       "publishedAt": "2026-12-01T15:26:20.558Z",
       "skills": [
         "Sales"
@@ -4512,7 +4292,7 @@
       "minExp": 4,
       "maxExp": 6,
       "category": "marketing",
-      "age": "منذ 12 أيام",
+      "age": "منذ 13 أيام",
       "publishedAt": "2026-11-29T15:26:15.556Z",
       "skills": [
         "Excel",
@@ -4541,7 +4321,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 21 أيام",
+      "age": "منذ 22 أيام",
       "publishedAt": "2026-11-20T08:43:26-05:00",
       "skills": [
         "Excel"
@@ -4566,7 +4346,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 21 أيام",
+      "age": "منذ 22 أيام",
       "publishedAt": "2026-11-20T08:42:41-05:00",
       "skills": [
         "Excel"
@@ -4591,7 +4371,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 22 أيام",
+      "age": "منذ 23 أيام",
       "publishedAt": "2026-11-19T17:22:11.306Z",
       "skills": [
         "Excel",
@@ -4619,7 +4399,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 23 أيام",
+      "age": "منذ 24 أيام",
       "publishedAt": "2026-11-18T16:10:01.940Z",
       "skills": [
         "SAP",
@@ -4650,7 +4430,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "technology",
-      "age": "منذ 25 أيام",
+      "age": "منذ 26 أيام",
       "publishedAt": "2026-11-16T14:55:16.967Z",
       "skills": [
         "Excel"
@@ -4732,7 +4512,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 31 أيام",
+      "age": "منذ 32 أيام",
       "publishedAt": "2026-11-10T09:37:49-05:00",
       "skills": [
         "Excel",
@@ -4758,7 +4538,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 31 أيام",
+      "age": "منذ 32 أيام",
       "publishedAt": "2026-11-10T09:37:49-05:00",
       "skills": [
         "Excel",
@@ -4784,7 +4564,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 35 أيام",
+      "age": "منذ 36 أيام",
       "publishedAt": "2026-11-06T11:47:12.630Z",
       "skills": [
         "Sales"
@@ -4835,7 +4615,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "legal",
-      "age": "منذ 43 أيام",
+      "age": "منذ 44 أيام",
       "publishedAt": "2026-10-29T18:19:21.691Z",
       "skills": [
         "Excel",
@@ -4864,7 +4644,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 43 أيام",
+      "age": "منذ 44 أيام",
       "publishedAt": "2026-10-29T15:45:59.006Z",
       "skills": [
         "SAP",
@@ -4977,7 +4757,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "sales",
-      "age": "منذ 51 أيام",
+      "age": "منذ 52 أيام",
       "publishedAt": "2026-10-21T12:14:36.095Z",
       "skills": [
         "Excel",
@@ -5036,7 +4816,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 60 أيام",
+      "age": "منذ 61 أيام",
       "publishedAt": "2026-10-12T12:22:58.148Z",
       "skills": [
         "Excel",
@@ -5065,7 +4845,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 64 أيام",
+      "age": "منذ 65 أيام",
       "publishedAt": "2026-10-08T13:58:08.204Z",
       "skills": [
         "SAP",
@@ -5096,7 +4876,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 64 أيام",
+      "age": "منذ 65 أيام",
       "publishedAt": "2026-10-08T13:52:32.927Z",
       "skills": [
         "SAP",
@@ -5127,7 +4907,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 64 أيام",
+      "age": "منذ 65 أيام",
       "publishedAt": "2026-10-08T13:36:09.377Z",
       "skills": [
         "Audit",
@@ -5156,7 +4936,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 64 أيام",
+      "age": "منذ 65 أيام",
       "publishedAt": "2026-10-08T11:51:46.180Z",
       "skills": [
         "SAP",
@@ -5187,7 +4967,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 68 أيام",
+      "age": "منذ 69 أيام",
       "publishedAt": "2026-10-04T20:56:32.354Z",
       "skills": [
         "Finance",
@@ -5216,7 +4996,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 70 أيام",
+      "age": "منذ 71 أيام",
       "publishedAt": "2026-10-02T11:45:47.851Z",
       "skills": [
         "Excel",
@@ -5292,7 +5072,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 79 أيام",
+      "age": "منذ 80 أيام",
       "publishedAt": "2026-09-23T17:48:28.416Z",
       "skills": [
         "Content"
@@ -5368,7 +5148,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 81 أيام",
+      "age": "منذ 82 أيام",
       "publishedAt": "2026-09-21T12:10:38.082Z",
       "skills": [
         "Excel",
@@ -5448,7 +5228,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 86 أيام",
+      "age": "منذ 87 أيام",
       "publishedAt": "2026-09-16T12:38:30.005Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -5473,7 +5253,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "general",
-      "age": "منذ 86 أيام",
+      "age": "منذ 87 أيام",
       "publishedAt": "2026-09-16T12:18:06.725Z",
       "skills": [
         "Finance",
@@ -5528,7 +5308,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 88 أيام",
+      "age": "منذ 89 أيام",
       "publishedAt": "2026-09-14T20:16:03.084Z",
       "skills": [
         "Excel",
@@ -5555,7 +5335,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "sales",
-      "age": "منذ 93 أيام",
+      "age": "منذ 94 أيام",
       "publishedAt": "2026-09-09T11:39:00.380Z",
       "skills": [
         "Excel",
@@ -5663,7 +5443,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 100 أيام",
+      "age": "منذ 101 أيام",
       "publishedAt": "2026-09-02T12:36:44.958Z",
       "skills": [
         "Excel",
@@ -5883,7 +5663,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 120 أيام",
+      "age": "منذ 121 أيام",
       "publishedAt": "2026-08-13T12:01:07.661Z",
       "skills": [
         "Operations"
@@ -5908,7 +5688,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 120 أيام",
+      "age": "منذ 121 أيام",
       "publishedAt": "2026-08-13T11:55:04.485Z",
       "skills": [
         "Operations",
@@ -6014,7 +5794,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 145 أيام",
+      "age": "منذ 146 أيام",
       "publishedAt": "2026-07-19T14:35:06.019Z",
       "skills": [
         "Finance",
@@ -6042,7 +5822,7 @@
       "minExp": 4,
       "maxExp": 5,
       "category": "operations",
-      "age": "منذ 149 أيام",
+      "age": "منذ 150 أيام",
       "publishedAt": "2026-07-15T20:43:54.041Z",
       "skills": [
         "Operations",
@@ -6069,7 +5849,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 150 أيام",
+      "age": "منذ 151 أيام",
       "publishedAt": "2026-07-14T17:21:56.371Z",
       "skills": [
         "Research",
@@ -6095,7 +5875,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "translation",
-      "age": "منذ 156 أيام",
+      "age": "منذ 157 أيام",
       "publishedAt": "2026-07-08T12:41:35.292Z",
       "skills": [
         "Excel",
@@ -6149,7 +5929,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "منذ 178 أيام",
+      "age": "منذ 179 أيام",
       "publishedAt": "2026-06-16T19:39:01.027Z",
       "skills": [
         "Research",
@@ -6176,7 +5956,7 @@
       "minExp": 0,
       "maxExp": 2,
       "category": "sales",
-      "age": "منذ 186 أيام",
+      "age": "منذ 187 أيام",
       "publishedAt": "2026-06-08T18:45:32.064Z",
       "skills": [
         "Customer Service",
@@ -6236,7 +6016,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "projects",
-      "age": "منذ 247 أيام",
+      "age": "منذ 248 أيام",
       "publishedAt": "2026-04-08T11:49:43.031Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -6322,7 +6102,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 290 أيام",
+      "age": "منذ 291 أيام",
       "publishedAt": "2026-02-24T21:59:01.795Z",
       "skills": [
         "Excel",
@@ -6519,7 +6299,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "general",
-      "age": "منذ 480 أيام",
+      "age": "منذ 481 أيام",
       "publishedAt": "2025-08-18T11:49:20.672Z",
       "skills": [
         "Excel",
@@ -6547,7 +6327,7 @@
       "minExp": 3,
       "maxExp": 4,
       "category": "security",
-      "age": "منذ 509 أيام",
+      "age": "منذ 510 أيام",
       "publishedAt": "2025-07-20T16:56:05.026Z",
       "skills": [
         "Audit",
@@ -6574,7 +6354,7 @@
       "minExp": 12,
       "maxExp": 20,
       "category": "general",
-      "age": "منذ 513 أيام",
+      "age": "منذ 514 أيام",
       "publishedAt": "2025-07-16T12:45:37.544Z",
       "skills": [
         "Excel",
@@ -6601,7 +6381,7 @@
       "minExp": 12,
       "maxExp": 20,
       "category": "general",
-      "age": "منذ 513 أيام",
+      "age": "منذ 514 أيام",
       "publishedAt": "2025-07-16T12:38:56.781Z",
       "skills": [
         "Excel",
@@ -6628,7 +6408,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "education",
-      "age": "منذ 560 أيام",
+      "age": "منذ 561 أيام",
       "publishedAt": "2025-05-30T14:36:01.234Z",
       "skills": [
         "Content"
@@ -6736,7 +6516,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 632 أيام",
+      "age": "منذ 633 أيام",
       "publishedAt": "2025-03-19T20:33:36.186Z",
       "skills": [
         "Excel",
@@ -6816,7 +6596,7 @@
       "minExp": 6,
       "maxExp": 14,
       "category": "customer",
-      "age": "منذ 771 أيام",
+      "age": "منذ 772 أيام",
       "publishedAt": "2024-10-31T12:09:49.201Z",
       "skills": [
         "Excel",
@@ -6873,7 +6653,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 897 أيام",
+      "age": "منذ 898 أيام",
       "publishedAt": "2024-06-27T12:18:56.852Z",
       "skills": [
         "Finance",
@@ -6903,7 +6683,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 933 أيام",
+      "age": "منذ 934 أيام",
       "publishedAt": "2024-05-22T12:17:49.028Z",
       "skills": [
         "Excel",
@@ -6934,7 +6714,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "translation",
-      "age": "منذ 2474 أيام",
+      "age": "منذ 2475 أيام",
       "publishedAt": "2020-03-03T19:47:29.279Z",
       "skills": [
         "Excel",
