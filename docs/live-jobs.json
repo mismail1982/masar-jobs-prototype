@@ -1,8 +1,68 @@
 {
-  "generatedAt": "2026-12-18T02:46:01.710Z",
-  "total": 197,
+  "generatedAt": "2026-12-18T08:52:43.494Z",
+  "total": 200,
   "feeds": 13,
   "jobs": [
+    {
+      "id": 571624969,
+      "externalId": "9cbfb6e3-1d37-4591-8349-3bf3cd79ec65",
+      "title": "Vice President – Portfolio Management (Industrial & Logistics)",
+      "company": "Aldar Properties",
+      "country": "الإمارات",
+      "region": "Abu Dhabi",
+      "location": "أبوظبي",
+      "mode": "حضوري",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "operations",
+      "age": "اليوم",
+      "publishedAt": "2026-12-18T07:13:39.673Z",
+      "skills": [
+        "Finance",
+        "Education",
+        "Operations",
+        "Logistics",
+        "Leadership"
+      ],
+      "description": "JOB PURPOSE Lead the Portfolio Management & Performance pillar, owning asset business plans, budgets, NOI, occupancy and capex across the I&L portfolio Provide independent portfolio intelligence and challenge of growth and operations performance to support investment and hold decisions The role is for a UAE National only. ROLES AND RESPONSIBILITIES Asset Business Plans & NOI Own asset business plans, budgets, NOI, occupancy and capex targets for all operational assets Accept assets from Investment Management at close against the handover pack and track delivery against the underwriting case Prepare the operations handover pack (leases, budget, capex, warranties) for the Operations pillar Reporting & KPIs Deliver financial reporting, the asset register, KPI dashboards and valuation insight Lead quarterly portfolio reviews and re-forecasts; prepare Investment Committee documents Independent Challenge & Insight Provide market, competitor and tenant insight to inform growth cases and Investment Management underwriting, without a parallel model Independently challenge growth and operations performance against plan Business Planning & Recycling Lead the annual business plan and budget with Group Finance Prepare hold, reposition or recycle recommendations for D4 Team Leadership Lead and develop the Portfolio Management team Related Years of Experience 10+ years of relevant professional experience Years of Experience in Managerial Positions 2+ years in managerial positions Field(s) of Experience Real estate asset and portfolio management Financial reporting, budgeting and valuation of income-generating assets Industrial & logistics or commercial real estate markets Business and Interpersonal Skills Functional: Financial Analysis; Real Estate Investments Business: Performance Measurement Behavioural: Analytical Thinking Education Qualification Bachelor’s degree in Finance, Real Estate, Economics or a related field Master’s degree preferred",
+      "source": "Lever · Aldar Properties",
+      "externalUrl": "https://jobs.lever.co/aldar/9cbfb6e3-1d37-4591-8349-3bf3cd79ec65",
+      "isLive": true
+    },
+    {
+      "id": 3545589414,
+      "externalId": "89f28d0c-e646-41e8-a0cb-c432268e7482",
+      "title": "Commercial Financial Analyst",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "finance",
+      "age": "اليوم",
+      "publishedAt": "2026-12-18T06:48:22.071Z",
+      "skills": [
+        "SAP",
+        "Excel",
+        "IFRS",
+        "Accounting",
+        "Audit",
+        "Finance",
+        "Sales"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Commercial Financial Analyst based in Romania. The Commercial Financial Analyst will support revenue reporting, financial analysis, and planning activities for go-to-market teams within a growing SaaS business. This role focuses on maintaining accurate ARR, NRR, and IFRS 15 revenue recognition models while delivering reliable financial insights. Working closely with the GTM Finance Business Partner, the successful candidate will collaborate with Revenue Operations, Sales, Marketing, and Customer Excellence teams. The position combines recurring management reporting, forecasting, budgeting, and ad hoc commercial analysis. As part of a developing finance team, the analyst will help establish new KPIs and reporting processes while contributing to broader FP&A activities. This is a fully remote opportunity in a collaborative, international environment, with colleagues working asynchronously across Europe. It is well suited to a detail-oriented finance professional who takes ownership, embraces technology, and wants to develop their expertise in SaaS financial operations. Accountabilities: Maintain and update ARR, NRR, and xP&A revenue recognition models, including reporting related to migrations. Prepare monthly bookings-to-revenue reports by product and country, collaborating with Revenue Operations and using AI tools where appropriate. Develop charts, KPIs, and supporting commentary for monthly go-to-market management reports. Produce monthly GTM profit and loss reports by function, ensuring consistency with management reporting. Support quarterly forecasts and annual budgets covering revenue, cost of goods sold, personnel expenses, and operating expenses. Assist with IFRS 15 sales commission calculations for forecasts, year-end reporting, and financial revisions. Investigate financial variances, identify relevant trends, and provide ad hoc analysis to support commercial business cases. Work closely with the GTM Finance Business Partner and collaborate with Sales, Marketing, Revenue Operations, and Customer Excellence stakeholders. Contribute to the development of new financial KPIs, reporting frameworks, and processes within the GTM finance function. Support the wider FP&A team with accurate, timely financial information and analysis. Requirements At least 4 years of hands-on experience in FP&A, commercial finance, audit, or accounting, with a track record of delivering reports and reconciliations within strict deadlines. Solid understanding of accounting fundamentals and an interest in revenue recognition principles under IFRS 15. Strong Excel skills, including lookup functions, pivot tables, and the ability to build straightforward financial models. Curiosity about AI tools and willingness to incorporate them into everyday financial analysis and reporting. Excellent attention to detail and the ability to maintain accuracy across recurring financial processes. Fluent English, with strong written and verbal communication skills and the ability to explain financial information clearly to colleagues. Ability to work collaboratively with commercial stakeholders and manage priorities in an evolving, international environment. Additional qualifications considered an advantage: Progress toward ACA, ACCA, or CIMA certification, or a recognized local equivalent. Previous exposure to SaaS or subscription-based business models and metrics such as Annual Recurring Revenue (ARR) and Net Revenue Retention (NRR). Experience using SAP, Business Central, Salesforce, or dedicated financial planning and analysis tools. Benefits Fully remote working arrangement with flexible and hybrid working options through a model that allows employees to organize their working hours and location around professional responsibilities. Opportunity to work from another country for up to 90 days per year through an external mobility par",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/89f28d0c-e646-41e8-a0cb-c432268e7482",
+      "isLive": true
+    },
     {
       "id": 2211521374,
       "externalId": "12a1a83d-8e0c-476c-a0ee-652e3b709741",
@@ -478,7 +538,7 @@
       "minExp": 15,
       "maxExp": 23,
       "category": "operations",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-17T06:58:21.733Z",
       "skills": [
         "Excel",
@@ -506,7 +566,7 @@
       "minExp": 15,
       "maxExp": 23,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-17T06:51:20.210Z",
       "skills": [
         "Excel",
@@ -861,7 +921,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-16T06:57:30.579Z",
       "skills": [
         "Python",
@@ -888,7 +948,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "marketing",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-16T03:17:29.714Z",
       "skills": [
         "Excel",
@@ -918,7 +978,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "general",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-16T03:09:07.546Z",
       "skills": [
         "Excel",
@@ -1536,7 +1596,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-15T07:48:56.590Z",
       "skills": [
         "Excel",
@@ -1564,7 +1624,7 @@
       "minExp": 7,
       "maxExp": 15,
       "category": "marketing",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-15T06:24:16.259Z",
       "skills": [
         "React",
@@ -1593,7 +1653,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-15T06:13:27.477Z",
       "skills": [
         "Excel",
@@ -1621,7 +1681,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "legal",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-15T04:46:44.297Z",
       "skills": [
         "Excel",
@@ -1651,7 +1711,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "legal",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-15T04:46:41.855Z",
       "skills": [
         "Excel",
@@ -1681,7 +1741,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "legal",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-15T04:46:34.417Z",
       "skills": [
         "Excel",
@@ -1711,7 +1771,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "education",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-15T04:33:16.270Z",
       "skills": [
         "Python",
@@ -1741,7 +1801,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "education",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-15T04:33:13.036Z",
       "skills": [
         "Python",
@@ -1771,7 +1831,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "education",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-15T04:33:05.667Z",
       "skills": [
         "Python",
@@ -1801,7 +1861,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-15T04:29:39.552Z",
       "skills": [
         "Excel",
@@ -1829,7 +1889,7 @@
       "minExp": 7,
       "maxExp": 15,
       "category": "finance",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-15T04:26:43.439Z",
       "skills": [
         "Power BI",
@@ -1859,7 +1919,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-15T04:23:48.425Z",
       "skills": [
         "Python",
@@ -1888,7 +1948,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "finance",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-15T04:22:32.344Z",
       "skills": [
         "Excel",
@@ -1916,7 +1976,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "finance",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-15T04:22:28.808Z",
       "skills": [
         "Excel",
@@ -1944,7 +2004,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "finance",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-15T04:22:20.538Z",
       "skills": [
         "Excel",
@@ -2763,7 +2823,7 @@
       "minExp": 3,
       "maxExp": 6,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-14T08:38:38.695Z",
       "skills": [
         "Excel",
@@ -2792,7 +2852,7 @@
       "minExp": 3,
       "maxExp": 6,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-14T08:35:38.644Z",
       "skills": [
         "Excel",
@@ -2821,7 +2881,7 @@
       "minExp": 3,
       "maxExp": 6,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-14T08:34:53.240Z",
       "skills": [
         "Excel",
@@ -2850,7 +2910,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "sales",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-14T08:21:36.683Z",
       "skills": [
         "Excel",
@@ -2880,7 +2940,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "sales",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-14T08:18:34.351Z",
       "skills": [
         "Excel",
@@ -2910,7 +2970,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "sales",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-14T08:17:51.974Z",
       "skills": [
         "Excel",
@@ -2940,7 +3000,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-14T07:46:30.427Z",
       "skills": [
         "Excel",
@@ -2970,7 +3030,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-14T04:54:53.889Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -2995,7 +3055,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-14T04:38:54.924Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -3774,7 +3834,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "operations",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-11T03:43:35.185Z",
       "skills": [
         "Excel",
@@ -3802,7 +3862,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-11T02:55:51.998Z",
       "skills": [
         "Excel",
@@ -4060,35 +4120,6 @@
       "isLive": true
     },
     {
-      "id": 3527373666,
-      "externalId": "11cc81a4-800c-4ec2-8c65-5a485374f267",
-      "title": "Vice President – Asset Management (Industrial & Logistics)",
-      "company": "Aldar Properties",
-      "country": "الإمارات",
-      "region": "Abu Dhabi",
-      "location": "أبوظبي",
-      "mode": "حضوري",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "operations",
-      "age": "منذ 36 أيام",
-      "publishedAt": "2026-11-11T08:21:55.529Z",
-      "skills": [
-        "Finance",
-        "Compliance",
-        "Operations",
-        "Logistics",
-        "Leadership"
-      ],
-      "description": "JOB PURPOSE Lead role in owning the strategy and managing the performance of Aldar’s Industrial & Logistics (“I&L”) real estate portfolio across the GCC region, by driving I&L strategy and execution planning, strategic asset planning, feasibility studies, and IC / MC materials, alongside asset-level business plans, budgets and post-transaction partnership management. The role works closely with the Investments team, contributing asset management insight to new opportunities. The role is for a UAE National ROLES AND RESPONSIBILITIES I&L Strategy & Execution Planning Own the I&L strategy and translate it into execution plans, portfolio business plans and KPIs Develop strategy documents and present to senior stakeholders, tracking delivery against plan Develop portfolio plans based on market position, competitor landscape and available capital Strategic Asset Planning & Value Enhancement Drive strategic asset plans, including hold / sell analysis, capex planning and repositioning Develop and execute asset enhancement plans, and manage value-add and transformation projects Support execution of asset-level transactions (disposals, refinancings) with AI Finance and Group Legal Feasibility Studies & Business Cases Own and execute feasibility studies for developments, expansions, repositioning and capex initiatives Develop robust financial models, run sensitivity analyses, and evaluate returns Investment Committee (IC) / Management Committee (MC) Presentations Prepare and own IC / MC decks, board presentations and memos across the I&L portfolio Present business cases, risks and projected returns to senior leadership and secure approvals Asset Performance, Budgets & Reporting Monitor and enhance asset performance (occupancy, NOI, yields, WALT) against approved business plans Build asset-level budgets, business plans, forecasts and reports, working with AI Finance Lead valuation processes, and track capital expenditure and funding requirements across the portfolio JV & Partnership Management Manage partnerships post-transaction, including partner reporting, JV board materials and follow-ups Coordinate with JV partners on capital calls, drawdowns, and financial obligations Leasing & Operations Oversight Oversee leasing strategy and performance delivered by the Leasing team, including major renewals Oversee property management performance, ESG initiatives and compliance at asset level Investments Support Provide asset management input to the Investments team on new opportunities and due diligence Contribute to the review of adjacent I&L sub-asset classes (e.g., data centers, self storage) RELATED YEARS OF EXPERIENCE Min of 10+ years of regional experience in real estate asset management, investments, private equity, or strategy consulting, with a focus on logistics, industrial, or infrastructure sectors YOE IN MANAGERIAL POSITION Min of 2+ years managerial experience in an asset management or investment management position (investor and / or corporate) with direct exposure to senior stakeholders and experience in taking asset business plans, investments / long term lease commitments through internal investment committee / corporate approvals process FIELD OF EXPERIENCE Proven experience in real estate asset management and strategy, including feasibility analysis, business planning and IC approvals Good background in investment evaluation and transaction support (from real estate investment firms, funds, consulting, or corporates) Specialized expertise in Industrial & Logistics (I&L) highly preferred, backed by well-rounded real estate and analytical skills Solid exposure to key regional markets, including the UAE, KSA, and Egypt TECHNICAL AND INTERPERSONAL SKILLS Proven track record in improving asset performance and delivering value-add initiatives Strong stakeholder management and relationship-building skills Clear, confident communicator across diverse teams Sharp analytical and financial acumen Collaborative, ethical, and adaptable te",
-      "source": "Lever · Aldar Properties",
-      "externalUrl": "https://jobs.lever.co/aldar/11cc81a4-800c-4ec2-8c65-5a485374f267",
-      "isLive": true
-    },
-    {
       "id": 4312291281,
       "externalId": "8037693",
       "title": "Associate, Client Service, Arabic Speaker, 2027",
@@ -4180,7 +4211,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 41 أيام",
+      "age": "منذ 42 أيام",
       "publishedAt": "2026-11-06T06:08:36.084Z",
       "skills": [
         "Excel",
@@ -4319,7 +4350,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "technology",
-      "age": "منذ 64 أيام",
+      "age": "منذ 65 أيام",
       "publishedAt": "2026-10-14T06:30:36.925Z",
       "skills": [
         "SQL",
@@ -4424,6 +4455,35 @@
       "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over 500,000 linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by seven ISO certifications. Welo Global’s five brands—Welocalize (multilingual content and localization services for global enterprises), Park IP (intellectual property and patent translation services for law firms and corporate legal teams), Welo Life Sciences (regulated language and compliance-aligned content solutions for pharmaceutical, biotech, and medical device organizations), Adapt (multilingual performance-led digital marketing agency), and Welo Data (multilingual data generation, evaluation, and human data infrastructure for AI systems)—serve distinct customer segments with purpose-built expertise, fit-for-purpose solutions, and supporting technology. weloglobal.com The Role We are seeking an experienced English into Serbian (Cyrillic) Review Lead to serve as the language quality owner and primary client-facing linguistic expert for a leading global technology client. You will own the locale’s interpretation of the client’s quality standards and make sure that the Post-Editing Lead, Post Editors, and Reviewers all work to the same shared understanding of “good”. You will be the main point of contact for the client’s Language Manager on quality discussions, arbitration, and escalations, and you will drive consistency, quality governance, and continuous improvement across UI, marketing, product, informational, legal, and support content. Project Details - Location: Remote (based in one of the approved countries below) - Expected volume: Approximately 24 hours per month - Employment type: Freelance / Independent Contract - Task type: Language Lead Support - Content types: UI, Marketing, Informational, Legal, Product, Support - Language pair: English into Serbian (Cyrillic) What You Will Do -Analyse requirements: Review every style guide and glossary update, assess which quality categories and content types it affects, and record the changes. Track what the client’s Language Manager actually corrects and says in calibration and quality calls, not only what is written down. -Relay expectations: Run regular alignment roundtables with the language community and publish a structured monthly quality digest covering performance, priority improvement areas, style guide updates, and notable errors and arbitration outcomes. -Manage review quality actively: Coach Reviewers one-to-one using specific examples, run shadowing sessions built from real alignment data. -Improve the standard: Turn recurring justification patterns into well-reasoned style guide proposals, and share cross-locale patterns with the Welocalize Quality Manager. -Maintain alignment with the client: Treat Language Manager decisions as the standard, raise concerns with evidence at the right forum, and aim for fewer surprises over time. What You Will Own -The locale’s review service score, including RQE audit and alignment performance -The community’s shared understanding of quality -The integrity of the arbitration record, ensuring that every arbitration sent to the client is valid and well-evidenced -The working relationship with the client’s Language Manager, including clarifications, escalations, and expectation tracking Requirements - Experience: 3 to 5+ years in Localization Quality Assurance (LQA), Senior Language Lead, or Quality Governance roles - Client and stakeholder management: Direct experience as the primary point of contact for client Language Managers, managing formal arbitration or escalation processes, and facilitating conflict resolution - Quality audit frameworks: Deep, practical experience with localization evaluation frameworks, including RQE, LQE, error rubrics, and severity mapping - Style g",
       "source": "Lever · Welo Data",
       "externalUrl": "https://jobs.lever.co/weloglobal/88806f02-9476-45f3-afab-ff77491b6b82",
+      "isLive": true
+    },
+    {
+      "id": 4066371949,
+      "externalId": "088ad3b5-4e2e-406d-b115-c4a6db6cbdf5",
+      "title": "English to Kyrgyz Review Lead for UI, Marketing & Product Content",
+      "company": "Welo Data",
+      "country": "الإمارات",
+      "region": "Greece / Turkey / South Korea / Germany / Dubai, UAE / Remote / Remote - Europe / Remote, Worldwide",
+      "location": "دبي",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 3,
+      "maxExp": 5,
+      "category": "media",
+      "age": "منذ 70 أيام",
+      "publishedAt": "2026-10-08T13:36:09.377Z",
+      "skills": [
+        "Audit",
+        "Marketing",
+        "Content",
+        "Compliance",
+        "Translation"
+      ],
+      "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over 500,000 linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by seven ISO certifications. Welo Global’s five brands—Welocalize (multilingual content and localization services for global enterprises), Park IP (intellectual property and patent translation services for law firms and corporate legal teams), Welo Life Sciences (regulated language and compliance-aligned content solutions for pharmaceutical, biotech, and medical device organizations), Adapt (multilingual performance-led digital marketing agency), and Welo Data (multilingual data generation, evaluation, and human data infrastructure for AI systems)—serve distinct customer segments with purpose-built expertise, fit-for-purpose solutions, and supporting technology. weloglobal.com The Role We are seeking an experienced English into Kyrgyz Review Lead to serve as the language quality owner and primary client-facing linguistic expert for a leading global technology client. You will own the locale’s interpretation of the client’s quality standards and make sure that the Post-Editing Lead, Post Editors, and Reviewers all work to the same shared understanding of “good”. You will be the main point of contact for the client’s Language Manager on quality discussions, arbitration, and escalations, and you will drive consistency, quality governance, and continuous improvement across UI, marketing, product, informational, legal, and support content. Project Details - Location: Remote (based in one of the approved countries below) - Expected volume: Approximately 24 hours per month - Employment type: Freelance / Independent Contract - Task type: Language Lead Support - Content types: UI, Marketing, Informational, Legal, Product, Support - Language pair: English into Kyrgyz What You Will Do -Analyse requirements: Review every style guide and glossary update, assess which quality categories and content types it affects, and record the changes. Track what the client’s Language Manager actually corrects and says in calibration and quality calls, not only what is written down. -Relay expectations: Run regular alignment roundtables with the language community and publish a structured monthly quality digest covering performance, priority improvement areas, style guide updates, and notable errors and arbitration outcomes. -Manage review quality actively: Coach Reviewers one-to-one using specific examples, run shadowing sessions, and deliver training built from real alignment data. -Improve the standard: Turn recurring justification patterns into well-reasoned style guide proposals, and share cross-locale patterns with the Welocalize Quality Manager. -Maintain alignment with the client: Treat Language Manager decisions as the standard, raise concerns with evidence at the right forum, and aim for fewer surprises over time. What You Will Own -The locale’s review service score, including RQE audit and alignment performance -The community’s shared understanding of quality -The integrity of the arbitration record, ensuring that every arbitration sent to the client is valid and well-evidenced -The working relationship with the client’s Language Manager, including clarifications, escalations, and expectation tracking Requirements - Experience: 3 to 5+ years in Localization Quality Assurance (LQA), Senior Language Lead, or Quality Governance roles - Client and stakeholder management: Direct experience as the primary point of contact for client Language Managers, managing formal arbitration or escalation processes, and facilitating conflict resolution - Quality audit frameworks: Deep, practical experience with localization evaluation frameworks, including RQE, LQE, error rubrics, and severity mapping - Style gui",
+      "source": "Lever · Welo Data",
+      "externalUrl": "https://jobs.lever.co/weloglobal/088ad3b5-4e2e-406d-b115-c4a6db6cbdf5",
       "isLive": true
     },
     {
@@ -4602,7 +4662,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 85 أيام",
+      "age": "منذ 86 أيام",
       "publishedAt": "2026-09-23T05:18:15.252Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -4627,7 +4687,7 @@
       "minExp": 10,
       "maxExp": 12,
       "category": "technology",
-      "age": "منذ 85 أيام",
+      "age": "منذ 86 أيام",
       "publishedAt": "2026-09-23T05:08:30.489Z",
       "skills": [
         "Operations",
@@ -4724,6 +4784,34 @@
       "isLive": true
     },
     {
+      "id": 3713452023,
+      "externalId": "f5340ed5-e29b-4597-8ae9-3046ad82b2f2",
+      "title": "Assistant Vice President – Financial Planning & Analysis",
+      "company": "Aldar Properties",
+      "country": "الإمارات",
+      "region": "Abu Dhabi",
+      "location": "أبوظبي",
+      "mode": "حضوري",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "finance",
+      "age": "منذ 106 أيام",
+      "publishedAt": "2026-09-02T12:36:44.958Z",
+      "skills": [
+        "Excel",
+        "IFRS",
+        "Accounting",
+        "Finance"
+      ],
+      "description": "JOB PURPOSE Executing effective financial forecasting and planning, including monitoring and tracking divisional and projects’ financial performance Quarterly performance and KPIs review Financial analysis for new business proposals Preparation of FP&A presentations and reports for the Management This role is for a UAE National ROLES AND RESPONSIBILITIES Business Planning & Forecasting Assist in the preparation, update and overall management of the 5-year Business Plan & financial projections Monitor the Business Plan and Forecast for deviations, keep the plan updated for quarterly changes, and escalate changes to the Management as necessary Support the Management in planning capital allocation by building financial models, to ensure that adequate funds are available and investments appropriately valued Prepare Management reports and presentations (funding requirements, valuations, capital allocation and surplus capital, scenario/sensitivity analysis, dividend analysis, and other financial analysis) Monthly Business Update Assist in the preparation and management of the Monthly Business Update report, in coordination with all the relevant corporate functions, teams and divisions Presentation of the results to the Management Quarterly Performance and KPI Review Preparation and development of the quarterly performance reports and KPIs for various projects and divisions, in coordination with the Financial Reporting and Development teams New Developments/Projects/JVs/Ventures Financial analysis Provide financial analysis in line with internal policies for new business proposals, focusing on valuation, funding requirements and returns Financial Policies Assist in updating, monitoring and reviewing internal financial policies RELATED YEAR OF EXPERIENCE Min of 6+ years of related experience in corporate finance/financial analysis FIELD OF EXPERIENCE Advanced corporate finance and investment analysis experience Good understanding of IFRS accounting for a real estate developer preferrable TECHNICAL AND INTERPERSONAL SKILLS Excellent Excel modeling and PowerPoint drafting skills Excellent analytical skills and attention to detail High level of professional and personal ethical standards Strong communication and interpersonal skills (verbal and written), adept at building strong relationships and teamwork Strong time management capabilities QUALIFICATION Bachelor’s degree in finance, management or economics from a reputable university Professional financial qualification is preferred e.g., CFA, MBA, CIMA, CMA, CPA, etc.",
+      "source": "Lever · Aldar Properties",
+      "externalUrl": "https://jobs.lever.co/aldar/f5340ed5-e29b-4597-8ae9-3046ad82b2f2",
+      "isLive": true
+    },
+    {
       "id": 315526775,
       "externalId": "dc61a8a9-2360-4ec7-8218-456af2ff4220",
       "title": "Bulgarian Localization QA Tester / Proofreader",
@@ -4794,7 +4882,7 @@
       "minExp": 6,
       "maxExp": 14,
       "category": "finance",
-      "age": "منذ 107 أيام",
+      "age": "منذ 108 أيام",
       "publishedAt": "2026-09-01T07:45:14.868Z",
       "skills": [
         "Excel",
@@ -4879,7 +4967,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 121 أيام",
+      "age": "منذ 122 أيام",
       "publishedAt": "2026-08-18T08:10:56.768Z",
       "skills": [
         "SAP",
@@ -5009,7 +5097,7 @@
       "minExp": 4,
       "maxExp": 6,
       "category": "sales",
-      "age": "منذ 139 أيام",
+      "age": "منذ 140 أيام",
       "publishedAt": "2026-07-31T05:49:03.529Z",
       "skills": [
         "Excel",
