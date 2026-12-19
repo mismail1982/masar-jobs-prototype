@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T08:38:43.912Z",
+  "generatedAt": "2026-12-19T14:41:31.518Z",
   "total": 176,
   "feeds": 13,
   "jobs": [
@@ -18,7 +18,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-18T14:30:13.171Z",
       "skills": [
         "Excel",
@@ -48,7 +48,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "healthcare",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-18T12:31:58.791Z",
       "skills": [
         "Excel",
@@ -449,7 +449,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-17T12:48:21.644Z",
       "skills": [
         "Excel",
@@ -479,7 +479,7 @@
       "minExp": 12,
       "maxExp": 15,
       "category": "legal",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-17T09:48:45.464Z",
       "skills": [
         "Audit",
@@ -508,7 +508,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-17T09:32:17.325Z",
       "skills": [
         "Excel",
@@ -538,7 +538,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-17T09:29:09.044Z",
       "skills": [
         "Excel",
@@ -568,7 +568,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "projects",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-17T09:24:15.448Z",
       "skills": [
         "Power BI",
@@ -817,7 +817,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "sales",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-16T12:35:02.630Z",
       "skills": [
         "Excel",
@@ -848,7 +848,7 @@
       "minExp": 15,
       "maxExp": 23,
       "category": "general",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-16T11:32:27.896Z",
       "skills": [
         "Sales",
@@ -925,7 +925,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "security",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-16T10:46:56.839Z",
       "skills": [
         "Insurance",
@@ -951,7 +951,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "technology",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-16T10:00:28.709Z",
       "skills": [
         "Excel",
@@ -1065,7 +1065,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "finance",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T13:54:42.069Z",
       "skills": [
         "React",
@@ -1095,7 +1095,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "finance",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T13:47:58.614Z",
       "skills": [
         "React",
@@ -1125,7 +1125,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "finance",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T13:45:44.452Z",
       "skills": [
         "React",
@@ -1155,7 +1155,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "operations",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T13:24:10.727Z",
       "skills": [
         "React",
@@ -1184,7 +1184,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "operations",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T13:21:28.910Z",
       "skills": [
         "React",
@@ -1213,7 +1213,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "operations",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T13:19:56.031Z",
       "skills": [
         "React",
@@ -1242,7 +1242,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T12:58:40.365Z",
       "skills": [
         "React",
@@ -1268,7 +1268,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T12:54:43.094Z",
       "skills": [
         "React",
@@ -1294,7 +1294,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T12:50:53.854Z",
       "skills": [
         "React",
@@ -1320,7 +1320,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T11:58:09.399Z",
       "skills": [
         "Accounting",
@@ -1351,7 +1351,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "administration",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T11:13:56.616Z",
       "skills": [
         "Excel",
@@ -1378,7 +1378,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T11:03:54.882Z",
       "skills": [
         "Excel",
@@ -1405,7 +1405,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T11:02:17.122Z",
       "skills": [
         "Excel",
@@ -1432,7 +1432,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "creative",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T11:01:33.085Z",
       "skills": [
         "Excel",
@@ -1459,7 +1459,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "education",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T11:00:06.027Z",
       "skills": [
         "Insurance",
@@ -1487,7 +1487,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "education",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T10:59:31.601Z",
       "skills": [
         "Insurance",
@@ -1515,7 +1515,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "education",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T10:58:08.618Z",
       "skills": [
         "Insurance",
@@ -1543,7 +1543,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T10:47:07.269Z",
       "skills": [
         "Excel",
@@ -1570,7 +1570,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T10:46:22.081Z",
       "skills": [
         "Excel",
@@ -1597,7 +1597,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T10:44:55.459Z",
       "skills": [
         "Excel",
@@ -1624,7 +1624,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-15T10:17:38.363Z",
       "skills": [
         "Power BI",
@@ -2423,7 +2423,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T12:44:15.008Z",
       "skills": [
         "Excel",
@@ -2451,7 +2451,7 @@
       "minExp": 2,
       "maxExp": 3,
       "category": "sales",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T12:38:30.766Z",
       "skills": [
         "JavaScript",
@@ -2482,7 +2482,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T12:24:19.993Z",
       "skills": [
         "Excel",
@@ -2509,7 +2509,7 @@
       "minExp": 1,
       "maxExp": 2,
       "category": "administration",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T11:48:37.045Z",
       "skills": [
         "Excel",
@@ -2540,7 +2540,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T11:39:30.077Z",
       "skills": [
         "Teaching",
@@ -2566,7 +2566,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T11:38:03.792Z",
       "skills": [
         "Teaching",
@@ -2592,7 +2592,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T11:37:17.802Z",
       "skills": [
         "Teaching",
@@ -2618,7 +2618,7 @@
       "minExp": 2,
       "maxExp": 3,
       "category": "sales",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T11:36:03.001Z",
       "skills": [
         "Sales",
@@ -2644,7 +2644,7 @@
       "minExp": 2,
       "maxExp": 3,
       "category": "sales",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T11:35:27.284Z",
       "skills": [
         "Sales",
@@ -2670,7 +2670,7 @@
       "minExp": 2,
       "maxExp": 3,
       "category": "sales",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T11:34:03.572Z",
       "skills": [
         "Sales",
@@ -2696,7 +2696,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T11:23:22.400Z",
       "skills": [
         "Audit",
@@ -2727,7 +2727,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T11:22:44.009Z",
       "skills": [
         "Audit",
@@ -2758,7 +2758,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T11:21:20.169Z",
       "skills": [
         "Audit",
@@ -2789,7 +2789,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "finance",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T08:56:02.363Z",
       "skills": [
         "Power BI",
@@ -2820,7 +2820,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "finance",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T08:53:39.409Z",
       "skills": [
         "Power BI",
@@ -2851,7 +2851,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "finance",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T08:52:48.832Z",
       "skills": [
         "Power BI",
@@ -3414,7 +3414,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 36 أيام",
+      "age": "منذ 37 أيام",
       "publishedAt": "2026-11-12T11:01:45.581Z",
       "skills": [
         "Sales",
@@ -3442,7 +3442,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 38 أيام",
+      "age": "منذ 39 أيام",
       "publishedAt": "2026-11-10T09:37:49-05:00",
       "skills": [
         "Excel",
@@ -3468,7 +3468,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 38 أيام",
+      "age": "منذ 39 أيام",
       "publishedAt": "2026-11-10T09:37:49-05:00",
       "skills": [
         "Excel",
@@ -3494,7 +3494,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 42 أيام",
+      "age": "منذ 43 أيام",
       "publishedAt": "2026-11-06T11:47:12.630Z",
       "skills": [
         "Sales"
@@ -3604,7 +3604,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 50 أيام",
+      "age": "منذ 51 أيام",
       "publishedAt": "2026-10-29T10:50:46.515Z",
       "skills": [
         "Sales",
@@ -3630,7 +3630,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 51 أيام",
+      "age": "منذ 52 أيام",
       "publishedAt": "2026-10-28T10:00:42.776Z",
       "skills": [
         "Finance",
@@ -3689,7 +3689,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 67 أيام",
+      "age": "منذ 68 أيام",
       "publishedAt": "2026-10-12T12:22:58.148Z",
       "skills": [
         "Excel",
@@ -3718,7 +3718,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 71 أيام",
+      "age": "منذ 72 أيام",
       "publishedAt": "2026-10-08T13:58:08.204Z",
       "skills": [
         "SAP",
@@ -3749,7 +3749,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 71 أيام",
+      "age": "منذ 72 أيام",
       "publishedAt": "2026-10-08T13:52:32.927Z",
       "skills": [
         "SAP",
@@ -3780,7 +3780,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 71 أيام",
+      "age": "منذ 72 أيام",
       "publishedAt": "2026-10-08T13:36:09.377Z",
       "skills": [
         "Audit",
@@ -3809,7 +3809,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 71 أيام",
+      "age": "منذ 72 أيام",
       "publishedAt": "2026-10-08T11:51:46.180Z",
       "skills": [
         "SAP",
@@ -3869,7 +3869,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 77 أيام",
+      "age": "منذ 78 أيام",
       "publishedAt": "2026-10-02T11:45:47.851Z",
       "skills": [
         "Excel",
@@ -3895,7 +3895,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 85 أيام",
+      "age": "منذ 86 أيام",
       "publishedAt": "2026-09-24T09:23:39.128Z",
       "skills": [
         "Content"
@@ -3920,7 +3920,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 85 أيام",
+      "age": "منذ 86 أيام",
       "publishedAt": "2026-09-24T09:19:29.053Z",
       "skills": [
         "Content"
@@ -4021,7 +4021,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 88 أيام",
+      "age": "منذ 89 أيام",
       "publishedAt": "2026-09-21T12:10:38.082Z",
       "skills": [
         "Excel",
@@ -4075,7 +4075,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "sales",
-      "age": "منذ 100 أيام",
+      "age": "منذ 101 أيام",
       "publishedAt": "2026-09-09T11:39:00.380Z",
       "skills": [
         "Excel",
@@ -4106,7 +4106,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 107 أيام",
+      "age": "منذ 108 أيام",
       "publishedAt": "2026-09-02T12:36:44.958Z",
       "skills": [
         "Excel",
@@ -4134,7 +4134,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 108 أيام",
+      "age": "منذ 109 أيام",
       "publishedAt": "2026-09-01T14:12:37.987Z",
       "skills": [
         "Research",
@@ -4162,7 +4162,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 108 أيام",
+      "age": "منذ 109 أيام",
       "publishedAt": "2026-09-01T14:08:50.668Z",
       "skills": [
         "Research",
@@ -4220,7 +4220,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 115 أيام",
+      "age": "منذ 116 أيام",
       "publishedAt": "2026-08-25T11:15:50.932Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -4245,7 +4245,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 121 أيام",
+      "age": "منذ 122 أيام",
       "publishedAt": "2026-08-19T09:20:20.297Z",
       "skills": [
         "Excel",
@@ -4302,7 +4302,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 127 أيام",
+      "age": "منذ 128 أيام",
       "publishedAt": "2026-08-13T12:01:07.661Z",
       "skills": [
         "Operations"
@@ -4327,7 +4327,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 127 أيام",
+      "age": "منذ 128 أيام",
       "publishedAt": "2026-08-13T11:55:04.485Z",
       "skills": [
         "Operations",
@@ -4353,7 +4353,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 137 أيام",
+      "age": "منذ 138 أيام",
       "publishedAt": "2026-08-03T11:28:28.426Z",
       "skills": [
         "Operations",
@@ -4379,7 +4379,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 137 أيام",
+      "age": "منذ 138 أيام",
       "publishedAt": "2026-08-03T11:24:13.619Z",
       "skills": [
         "React",
@@ -4433,7 +4433,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 152 أيام",
+      "age": "منذ 153 أيام",
       "publishedAt": "2026-07-19T14:35:06.019Z",
       "skills": [
         "Finance",
@@ -4461,7 +4461,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 155 أيام",
+      "age": "منذ 156 أيام",
       "publishedAt": "2026-07-16T12:44:59.788Z",
       "skills": [
         "Content",
@@ -4540,7 +4540,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "translation",
-      "age": "منذ 163 أيام",
+      "age": "منذ 164 أيام",
       "publishedAt": "2026-07-08T12:41:35.292Z",
       "skills": [
         "Excel",
@@ -4568,7 +4568,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 164 أيام",
+      "age": "منذ 165 أيام",
       "publishedAt": "2026-07-07T09:06:51.302Z",
       "skills": [
         "Content",
@@ -4650,7 +4650,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 256 أيام",
+      "age": "منذ 257 أيام",
       "publishedAt": "2026-04-06T09:05:43.236Z",
       "skills": [
         "Audit",
@@ -4681,7 +4681,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 261 أيام",
+      "age": "منذ 262 أيام",
       "publishedAt": "2026-04-01T13:34:53.536Z",
       "skills": [
         "Research",
@@ -4764,7 +4764,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "education",
-      "age": "منذ 567 أيام",
+      "age": "منذ 568 أيام",
       "publishedAt": "2025-05-30T14:36:01.234Z",
       "skills": [
         "Content"
@@ -4789,7 +4789,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 578 أيام",
+      "age": "منذ 579 أيام",
       "publishedAt": "2025-05-19T10:42:08.469Z",
       "skills": [
         "Excel",
@@ -4819,7 +4819,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 584 أيام",
+      "age": "منذ 585 أيام",
       "publishedAt": "2025-05-13T10:50:29.522Z",
       "skills": [
         "Customer Service",
@@ -4873,7 +4873,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 904 أيام",
+      "age": "منذ 905 أيام",
       "publishedAt": "2024-06-27T12:18:56.852Z",
       "skills": [
         "Finance",
@@ -4903,7 +4903,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 940 أيام",
+      "age": "منذ 941 أيام",
       "publishedAt": "2024-05-22T12:17:49.028Z",
       "skills": [
         "Excel",
