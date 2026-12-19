@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T18:52:19.205Z",
-  "total": 177,
+  "generatedAt": "2026-12-19T22:11:00.621Z",
+  "total": 174,
   "feeds": 13,
   "jobs": [
     {
@@ -337,7 +337,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "legal",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-17T19:39:10.964Z",
       "skills": [
         "SAP",
@@ -366,7 +366,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "healthcare",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-17T19:34:05.926Z",
       "skills": [
         "Excel",
@@ -397,7 +397,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-17T19:05:10.607Z",
       "skills": [
         "Excel",
@@ -2687,32 +2687,6 @@
       "isLive": true
     },
     {
-      "id": 3298161815,
-      "externalId": "7c2c8700-c30e-4fd5-95a0-181bf4a86c30",
-      "title": "Partnerships Manager (3 month pilot)",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 2,
-      "maxExp": 3,
-      "category": "sales",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-12-14T11:34:03.572Z",
-      "skills": [
-        "Sales",
-        "Marketing"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Partnerships Manager (3-Month Pilot) based in Romania. Shape the next stage of partner-led growth for a skills-based talent discovery platform. In this remote contract role, you will test partnership models and discover which channels can deliver the greatest value. You will work with HR technology, integration and co-selling partners, as well as startup and nonprofit programs. Your work will help build a measurable revenue pipeline while strengthening existing relationships. You will collaborate with go-to-market, product, engineering and marketing colleagues in an AI-fluent environment. This 3 to 4 day per week pilot suits an entrepreneurial partnership builder, with a possible extension. Accountabilities: Test and learn: Evaluate referral, marketplace and co-branded models to identify the most promising channels. Build the foundation: Launch a partner management platform, improve documentation and set up two-way referral tracking. Grow the ecosystem: Lead AI-assisted outreach, sign referral and integration partners and develop relationships with applicant tracking system (ATS) providers. Drive revenue: Own the partner pipeline and report monthly on sourced and influenced pipeline and closed revenue. Enable partners: Create materials and train partner sales teams. Collaborate on launches: Align with product and engineering on integrations, and run co-marketing campaigns and webinars. Expand after the pilot: If extended, develop further referral programs and ecosystem opportunities. Requirements At least 2 to 3 years of partnerships experience. Experience launching a partner program, process or first partnership function. Experience negotiating referral, revenue-share or co-marketing agreements. Comfort with cold outreach and outbound prospecting. Strong organizational skills for managing a large pipeline and documentation. Fluent English. Daily use of AI tools, such as Claude or ChatGPT, including building AI-assisted workflows. Availability to start in January. Nice to have: Quota-carrying sales, SaaS or HR technology experience; familiarity with ATS platforms or PartnerStack; and experience training partner sales teams. Benefits Fully remote contract, 3 to 4 days per week. Competitive day rate, with no commission during the pilot. Possible extension beyond 3 months, with a longer-term pay structure to be discussed, including partner revenue commissions. Opportunity to shape partnership strategy and test new ideas.",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/7c2c8700-c30e-4fd5-95a0-181bf4a86c30",
-      "isLive": true
-    },
-    {
       "id": 1200197723,
       "externalId": "cca5ac71-21a8-43b4-8460-ff6cfb67c466",
       "title": "Salesforce Operations Senior Manager",
@@ -2772,37 +2746,6 @@
       "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Salesforce Operations Senior Manager based in United Arab Emirates. Own the Salesforce platform that powers commercial operations at an AI-driven creative services company. In this remote-first role, you will shape its architecture, integrations, data model and administration standards. Your work will connect the CRM with finance, delivery, marketing and analytics systems. You will help AI tools and agents use trusted data, with clear rules for access and changes. You will work within Revenue Operations, alongside a peer responsible for commercial operations processes. It is an ideal opportunity for a hands-on platform leader who can balance business needs with long-term scalability. Accountabilities: Own the architecture: Design and document the core data model, assess the impact of business changes and explain key design decisions. Govern the platform: Manage sandboxes, deployments, change control, administration standards, security, permissions, releases and API usage. Lead integrations: Own connections between the CRM, the delivery platform and NetSuite, and improve data pipelines with HubSpot and the data warehouse. Monitor system health: Maintain the integration catalogue, review new tools and detect failures before they affect users. Support sales operations: Build automation for lead, contact and account processes, and turn leadership requests into scalable solutions. Protect data quality: Lead deduplication, validation and field governance. Enable AI: Manage governed AI access and write-back rules, evaluate tools from pilot to production and maintain reliable definitions and metadata. Collaborate and share: Support analytics teams with a clean CRM foundation and share effective AI-assisted development practices. Requirements At least 5 years of hands-on Salesforce experience in a B2B organization with multiple integrations. Salesforce Certified Platform Administrator certification. Experience with source-driven deployments, such as SFDX or DevOps Center, and Git. Advanced knowledge of Flows, and the ability to read, write and debug Apex and Lightning Web Components (LWC). Experience with Salesforce REST and Bulk APIs, Named Credentials and Platform Events. Experience integrating Salesforce with an ERP (NetSuite preferred), HubSpot and a data warehouse or reverse ETL environment. A track record of data model design that supports reporting and finance. Strong written documentation skills and the ability to explain trade-offs to non-technical stakeholders. Practical experience using AI tools in Salesforce work, with a clear approach to permissions, audit trails and write-back rules. Nice to have: Additional Salesforce certifications, experience with Model Context Protocol (MCP) or agent integrations, Agentforce, Clari, Chili Piper or Ironclad. Benefits Fully remote, remote-first work environment. A global team representing more than 60 nationalities. Mentorship, meaningful responsibility and career growth. A high-trust culture with direct feedback and collaborative leadership.",
       "source": "Lever · Jobgether Partners",
       "externalUrl": "https://jobs.lever.co/jobgether/d7923ab2-6dc8-4735-a7e7-6d5d3a4dc562",
-      "isLive": true
-    },
-    {
-      "id": 1911323198,
-      "externalId": "abe2f27d-a3a6-4571-9be0-039badbd6881",
-      "title": "Salesforce Operations Senior Manager",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "sales",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-12-14T11:21:20.169Z",
-      "skills": [
-        "Audit",
-        "Finance",
-        "Sales",
-        "Marketing",
-        "Administration",
-        "Operations",
-        "Leadership"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Salesforce Operations Senior Manager based in Romania. Own the Salesforce platform that powers commercial operations at an AI-driven creative services company. In this remote-first role, you will shape its architecture, integrations, data model and administration standards. Your work will connect the CRM with finance, delivery, marketing and analytics systems. You will help AI tools and agents use trusted data, with clear rules for access and changes. You will work within Revenue Operations, alongside a peer responsible for commercial operations processes. It is an ideal opportunity for a hands-on platform leader who can balance business needs with long-term scalability. Accountabilities: Own the architecture: Design and document the core data model, assess the impact of business changes and explain key design decisions. Govern the platform: Manage sandboxes, deployments, change control, administration standards, security, permissions, releases and API usage. Lead integrations: Own connections between the CRM, the delivery platform and NetSuite, and improve data pipelines with HubSpot and the data warehouse. Monitor system health: Maintain the integration catalogue, review new tools and detect failures before they affect users. Support sales operations: Build automation for lead, contact and account processes, and turn leadership requests into scalable solutions. Protect data quality: Lead deduplication, validation and field governance. Enable AI: Manage governed AI access and write-back rules, evaluate tools from pilot to production and maintain reliable definitions and metadata. Collaborate and share: Support analytics teams with a clean CRM foundation and share effective AI-assisted development practices. Requirements At least 5 years of hands-on Salesforce experience in a B2B organization with multiple integrations. Salesforce Certified Platform Administrator certification. Experience with source-driven deployments, such as SFDX or DevOps Center, and Git. Advanced knowledge of Flows, and the ability to read, write and debug Apex and Lightning Web Components (LWC). Experience with Salesforce REST and Bulk APIs, Named Credentials and Platform Events. Experience integrating Salesforce with an ERP (NetSuite preferred), HubSpot and a data warehouse or reverse ETL environment. A track record of data model design that supports reporting and finance. Strong written documentation skills and the ability to explain trade-offs to non-technical stakeholders. Practical experience using AI tools in Salesforce work, with a clear approach to permissions, audit trails and write-back rules. Nice to have: Additional Salesforce certifications, experience with Model Context Protocol (MCP) or agent integrations, Agentforce, Clari, Chili Piper or Ironclad. Benefits Fully remote, remote-first work environment. A global team representing more than 60 nationalities. Mentorship, meaningful responsibility and career growth. A high-trust culture with direct feedback and collaborative leadership.",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/abe2f27d-a3a6-4571-9be0-039badbd6881",
       "isLive": true
     },
     {
@@ -2896,35 +2839,6 @@
       "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Manager Accounting - ETM based in Saudi Arabia. We are looking for an experienced accounting leader to oversee financial operations supporting rebate programs, sales allowances, discounts, revenue accruals, and other business unit accounting activities. In this role, you will lead critical financial close processes while ensuring the accuracy, integrity, and compliance of accounting records and reporting. You will oversee complex calculations, journal entries, reconciliations, and financial models, working closely with Finance, Operations, FP&A, and Corporate Accounting stakeholders. You will also guide and develop accounting professionals while strengthening internal controls and audit readiness. This is an opportunity to drive process improvements, enhance reporting quality, and support reliable financial decision-making in a complex, multi-entity environment. Accountabilities: Lead month-end, quarter-end, and year-end close activities for assigned business unit accounting processes, ensuring accurate and timely completion in line with established policies and procedures. Oversee the preparation, review, approval, and posting of recurring and non-recurring journal entries, accruals, reclassifications, adjustments, allowances, and other accounting transactions. Manage accounting activities related to rebates, discounts, sales allowances, customer incentive programs, and project-level revenue and cost-of-services accruals, including unbilled revenue recognition for assigned contracts. Review and approve rebate accruals, accounting adjustments, and supporting calculations to ensure accurate representation in the general ledger. Coordinate pre-close readiness activities, manage close calendar execution, and proactively identify and address potential closing risks. Own and review financial models and supporting data used in rebate, allowance, and service-level agreement calculations, ensuring accuracy, completeness, and consistency. Oversee source-data validation, reconciliations, and reporting inputs supporting journal entries, accruals, rebate calculations, and financial reporting deliverables. Analyze rebate, allowance, accrual, and revenue-related reports to identify unusual activity, calculation variances, accounting issues, and process exceptions, coordinating corrective actions where needed. Perform final reviews and sign-offs for assigned accounting activities, journal entries, business performance reports, analyses, reconciliations, and supporting schedules. Monitor balance sheet and income statement accounts, investigating unusual balances, aged items, posting errors, and other discrepancies. Maintain effective internal controls and audit-ready documentation, supporting compliance requirements, management reviews, and internal and external audits. Partner with Finance, Operations, FP&A, P2P, Corporate Accounting, and other stakeholders to ensure consistent accounting practices and reliable financial reporting. Lead, mentor, and develop accounting professionals by allocating responsibilities, reviewing deliverables, providing coaching, and reinforcing quality, accountability, and compliance. Drive continuous improvement by enhancing rebate processes, strengthening controls, improving reporting quality, increasing automation, reducing manual work, and standardizing accounting activities. Requirements: Bachelor’s degree in Accounting, Finance, or Business Administration is required. Master of Business Administration (MBA) is preferred. Certified Public Accountant (CPA) qualification is required. At least 8 years of progressive experience in public and/or corporate accounting. At least 2 years of experience in a leadership role managing teams within a complex, multi-entity accounting or financial reporting environment. Advanced knowledge of U.S. Generally Accepted Accounting Principles (GAAP) and",
       "source": "Lever · Jobgether Partners",
       "externalUrl": "https://jobs.lever.co/jobgether/880db53d-ce27-4ee8-8e61-8f4ebab0ad83",
-      "isLive": true
-    },
-    {
-      "id": 1867919276,
-      "externalId": "7d06c9d5-dfa9-449d-b9a2-56ca4da93561",
-      "title": "ABM Manager, New Verticals",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 3,
-      "maxExp": 6,
-      "category": "general",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-12-14T08:38:38.695Z",
-      "skills": [
-        "Excel",
-        "Education",
-        "Sales",
-        "Marketing",
-        "Content"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an ABM Manager, New Verticals based in Romania. We are seeking an experienced Account-Based Marketing Manager to lead and expand targeted marketing initiatives across new industry verticals. In this role, you will own and develop 1:One and 1:Few ABM programs, engaging high-priority enterprise accounts through personalized, multi-channel campaigns. Working closely with demand generation, Business Development Representatives (BDRs), content, product marketing, and design teams, you will help turn strategic accounts into qualified pipeline opportunities. You will use data, experimentation, and audience insights to improve engagement and campaign performance. This is an opportunity to shape scalable ABM programs, test new approaches, and contribute to growth in a fast-moving SaaS environment. Accountabilities: Own and execute 1:One and 1:Few account-based marketing programs targeting high-priority accounts across new industry verticals. Plan and deliver multi-channel ABM campaigns, including paid advertising, direct mail, and coordinated sales outreach. Partner with the BDR team to align qualified account-triggered outreach and improve engagement with target accounts. Collaborate with content and product marketing teams to create relevant, high-quality assets that support ABM initiatives. Work with the design team to develop compelling creative and visual materials that communicate product benefits to specific buyer personas. Monitor ABM segment performance monthly, identify key success metrics, build dashboards, and prepare regular performance reports. Develop and run experiments to increase account engagement, qualified pipeline, and inbound lead submissions. Implement persona-based segmentation to improve engagement throughout the buyer journey. Build scalable, industry-specific gifting initiatives and personalized landing pages or microsites for each vertical. Optimize campaign performance through A/B testing and conversion rate optimization across landing pages, advertising creative, and copy. Requirements: 3–6 years of experience in demand generation or account-based marketing within a SaaS organization, ideally targeting large enterprise accounts. Proven experience planning and managing multi-stage ABM campaigns and large-scale paid advertising programs across LinkedIn, Facebook, and Instagram. Ability to work closely with BDR teams, providing guidance and support to strengthen outreach and engagement with qualified accounts. Strong understanding of data-driven experimentation, A/B testing, and performance measurement. Experience with conversion rate optimization for landing pages, advertising creative, and marketing copy. Excellent copywriting skills, with a demonstrated ability to create persuasive, audience-specific messaging. Ability to define ABM success metrics, develop performance dashboards, analyze results, and communicate insights through regular reporting. Basic understanding of API-based products, device intelligence, and the fraud prevention industry. Entrepreneurial mindset, strong ownership, and motivation to expand and improve ABM programs. Familiarity with product-led growth strategies is an advantage. Experience with product-qualified ABM is preferred but not required. Familiarity with Vector, Userled, Framer, and HubSpot is strongly preferred. Strong collaboration, communication, analytical, and organizational skills. Benefits: For US-based employees, the annual cash compensation range is $92,000–$125,000 USD. Compensation for other locations may differ according to local market conditions, role requirements, and applicable benchmarks. Compensation offers take into account relevant experience, education, certifications, skills, training, and market conditions. The role is part of a globally distributed, fully remote working environment. The organization is committed to an inclusi",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/7d06c9d5-dfa9-449d-b9a2-56ca4da93561",
       "isLive": true
     },
     {
@@ -3871,7 +3785,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 75 أيام",
+      "age": "منذ 76 أيام",
       "publishedAt": "2026-10-04T20:56:32.354Z",
       "skills": [
         "Finance",
@@ -4079,7 +3993,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 95 أيام",
+      "age": "منذ 96 أيام",
       "publishedAt": "2026-09-14T20:16:03.084Z",
       "skills": [
         "Excel",
@@ -4518,7 +4432,7 @@
       "minExp": 4,
       "maxExp": 5,
       "category": "operations",
-      "age": "منذ 156 أيام",
+      "age": "منذ 157 أيام",
       "publishedAt": "2026-07-15T20:43:54.041Z",
       "skills": [
         "Operations",
@@ -4625,7 +4539,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "منذ 185 أيام",
+      "age": "منذ 186 أيام",
       "publishedAt": "2026-06-16T19:39:01.027Z",
       "skills": [
         "Research",
@@ -4740,7 +4654,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 297 أيام",
+      "age": "منذ 298 أيام",
       "publishedAt": "2026-02-24T21:59:01.795Z",
       "skills": [
         "Excel",
@@ -4878,7 +4792,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 639 أيام",
+      "age": "منذ 640 أيام",
       "publishedAt": "2025-03-19T20:33:36.186Z",
       "skills": [
         "Excel",
@@ -4965,7 +4879,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "translation",
-      "age": "منذ 2481 أيام",
+      "age": "منذ 2482 أيام",
       "publishedAt": "2020-03-03T19:47:29.279Z",
       "skills": [
         "Excel",
