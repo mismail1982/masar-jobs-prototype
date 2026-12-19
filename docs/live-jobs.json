@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:43:17.985Z",
+  "generatedAt": "2026-12-19T02:42:44.452Z",
   "total": 176,
   "feeds": 13,
   "jobs": [
@@ -137,7 +137,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-18T02:21:52.708Z",
       "skills": [
         "Insurance",
@@ -164,7 +164,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-18T02:17:53.684Z",
       "skills": [
         "Excel",
@@ -191,7 +191,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-18T02:12:32.550Z",
       "skills": [
         "JavaScript",
@@ -222,7 +222,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-18T02:08:22.049Z",
       "skills": [
         "Excel",
@@ -252,7 +252,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "media",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-18T02:04:56.885Z",
       "skills": [
         "Research",
@@ -280,7 +280,7 @@
       "minExp": 1,
       "maxExp": 9,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-18T01:32:28.995Z",
       "skills": [
         "Excel",
