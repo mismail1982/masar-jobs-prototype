@@ -1,8 +1,39 @@
 {
-  "generatedAt": "2026-12-19T14:41:31.518Z",
-  "total": 176,
+  "generatedAt": "2026-12-19T18:52:19.205Z",
+  "total": 177,
   "feeds": 13,
   "jobs": [
+    {
+      "id": 3772915042,
+      "externalId": "0389193d-2f49-45d2-8c02-186911688e78",
+      "title": "HR Operations Associate",
+      "company": "SOUM",
+      "country": "السعودية",
+      "region": "Riyadh",
+      "location": "الرياض",
+      "mode": "حضوري",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 2,
+      "category": "hr",
+      "age": "اليوم",
+      "publishedAt": "2026-12-19T18:12:55.978Z",
+      "skills": [
+        "Excel",
+        "Finance",
+        "Insurance",
+        "Human Resources",
+        "Recruitment",
+        "Compliance",
+        "Operations"
+      ],
+      "description": "About Us Soum is on a mission to revolutionise e-commerce in the MENA region and beyond by building the most convenient and trustworthy re-commerce marketplace in the region. We're reshaping how C2C marketplaces operate, making buying and selling second-hand products seamless and reliable. Since our launch in July 2021, Soum has become one of the fastest-growing startups in the region, achieving rapid expansion in both our team and product offerings. In recognition of our impact and growth, we were proudly named one of the Top 10 LinkedIn Startups in Saudi Arabia for 2024. Job Summary The HR Operations Associate manages the day-to-day HR operations of the company, including attendance, employee custody, contracts, payroll, government platforms and medical insurance, all administered through the company HR system. The role serves as the first point of contact for employee matters and ensures that every HR transaction complies with the Saudi Labour Law. It is well suited to a recent HR graduate with an internship or up to two years of relevant experience. This is a hands-on role within a growing team. We are looking for a candidate who is adaptable and willing to support the wider business as needs arise, with a genuine interest in learning and developing experience across different areas. Key Responsibilities: Attendance & Leave Monitor daily attendance, absence, lateness and overtime through the HR system. Follow up on attendance matters with employees and managers, and ensure they are handled in line with company policy and the Labor Law. Process leave requests and maintain accurate leave balances. Apply reduced Ramadan working hours and official public holidays (Eid, National Day and Founding Day) on the HR system, and coordinate coverage arrangements with managers. Employee Custody Register company assets issued to employees — laptops, phones, vehicles, keys and access cards — as custody on the HR system. Ensure custody handover forms are signed and properly filed. Conduct regular custody reviews and ensure all items are returned prior to an employee's final settlement. Employment Contracts Prepare, issue and renew all contract types, including full-time, part-time, fixed-term, temporary, flexible work and training contracts. Document and authenticate contracts on Qiwa, and maintain the signed copy on the HR system. Monitor probation end dates and contract expiry, and process renewals, amendments and terminations within the required timelines. Payroll & Salary Transfer Close monthly attendance, overtime, allowances and deductions on the HR system ahead of the payroll cut-off. Prepare and reconcile the monthly payroll schedule, and obtain approval from Finance. Process salary transfers through the bank and upload the payroll file to Mudad (Wage Protection System). Calculate end-of-service benefits and final settlements. Government Platforms & Medical Insurance GOSI (Social Insurance): register new joiners, update wages and process exclusions for leavers. Qiwa: manage contracts and transfers, and monitor the Nitaqat (Saudization) status. Muqeem: process Iqama renewals and exit or re-entry visas for non-Saudi employees, where applicable. Medical insurance: add and remove employees and dependents, amend classes, issue cards, and follow up on approvals and claims with the insurer in line with CCHI requirements. Saudization & Government Relations Monitor the Saudization ratio and Nitaqat band on a monthly basis, and provide early notification of any anticipated change in band. Assess the impact of planned hires and resignations on the ratio, and share the outcome with the Recruitment team and management. Register for and administer Human Resources Development Fund (HRDF / Hadaf) support programmes, including Tamheer, and follow up on subsidies due for Saudi employees. Coordinate with the government relations officer on transactions requiring in-person attendance, and follow these through to completion. Employee Relations & Experi",
+      "source": "Lever · SOUM",
+      "externalUrl": "https://jobs.lever.co/soum/0389193d-2f49-45d2-8c02-186911688e78",
+      "isLive": true
+    },
     {
       "id": 1528006889,
       "externalId": "1bab2914-6f4b-49f5-bba7-a405786be912",
@@ -392,7 +423,7 @@
       "minExp": 7,
       "maxExp": 15,
       "category": "general",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-17T17:26:35.365Z",
       "skills": [
         "Excel",
@@ -420,7 +451,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-17T15:31:42.577Z",
       "skills": [
         "Excel",
@@ -655,7 +686,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-16T18:23:04.576Z",
       "skills": [
         "Python",
@@ -681,7 +712,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "general",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-16T18:20:26.313Z",
       "skills": [
         "Finance",
@@ -710,7 +741,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "technology",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-16T18:15:17.826Z",
       "skills": [
         "Python",
@@ -737,7 +768,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-16T18:09:31.567Z",
       "skills": [
         "Excel",
@@ -765,7 +796,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "security",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-16T18:05:35.908Z",
       "skills": [
         "Insurance",
@@ -791,7 +822,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-16T17:38:32.055Z",
       "skills": [
         "Python",
@@ -875,7 +906,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-16T10:47:32-05:00",
       "skills": [
         "Excel"
@@ -900,7 +931,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-16T10:47:32-05:00",
       "skills": [
         "Excel"
@@ -2091,7 +2122,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T17:34:41.211Z",
       "skills": [
         "SAP",
@@ -2122,7 +2153,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T17:31:11.171Z",
       "skills": [
         "Education",
@@ -2151,7 +2182,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T17:28:31.131Z",
       "skills": [
         "MEP",
@@ -2177,7 +2208,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T17:24:27.531Z",
       "skills": [
         "Python",
@@ -2205,7 +2236,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T17:22:52.828Z",
       "skills": [
         "Python",
@@ -2233,7 +2264,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T17:21:23.107Z",
       "skills": [
         "Python",
@@ -2261,7 +2292,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T17:16:17.425Z",
       "skills": [
         "SQL",
@@ -2289,7 +2320,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T17:15:15.451Z",
       "skills": [
         "SQL",
@@ -2317,7 +2348,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T17:13:53.011Z",
       "skills": [
         "SQL",
@@ -2345,7 +2376,7 @@
       "minExp": 1,
       "maxExp": 3,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T17:05:59.714Z",
       "skills": [
         "Marketing",
@@ -2371,7 +2402,7 @@
       "minExp": 1,
       "maxExp": 3,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T17:05:22.979Z",
       "skills": [
         "Marketing",
@@ -2397,7 +2428,7 @@
       "minExp": 1,
       "maxExp": 3,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-14T17:01:23.951Z",
       "skills": [
         "Marketing",
@@ -3139,7 +3170,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "legal",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-13T17:10:37.450Z",
       "skills": [
         "Accounting",
@@ -3168,7 +3199,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 10 أيام",
+      "age": "منذ 11 أيام",
       "publishedAt": "2026-12-08T16:06:24.455Z",
       "skills": [
         "Education",
@@ -3196,7 +3227,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 10 أيام",
+      "age": "منذ 11 أيام",
       "publishedAt": "2026-12-08T15:44:36.807Z",
       "skills": [
         "Education",
@@ -3224,7 +3255,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 17 أيام",
+      "age": "منذ 18 أيام",
       "publishedAt": "2026-12-01T15:26:35.724Z",
       "skills": [
         "Excel",
@@ -3250,7 +3281,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 17 أيام",
+      "age": "منذ 18 أيام",
       "publishedAt": "2026-12-01T15:26:20.558Z",
       "skills": [
         "Sales"
@@ -3275,7 +3306,7 @@
       "minExp": 4,
       "maxExp": 6,
       "category": "marketing",
-      "age": "منذ 19 أيام",
+      "age": "منذ 20 أيام",
       "publishedAt": "2026-11-29T15:26:15.556Z",
       "skills": [
         "Excel",
@@ -3304,7 +3335,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 24 أيام",
+      "age": "منذ 25 أيام",
       "publishedAt": "2026-11-24T16:16:36.784Z",
       "skills": [
         "Excel",
@@ -3330,7 +3361,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 29 أيام",
+      "age": "منذ 30 أيام",
       "publishedAt": "2026-11-19T17:22:11.306Z",
       "skills": [
         "Excel",
@@ -3358,7 +3389,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 30 أيام",
+      "age": "منذ 31 أيام",
       "publishedAt": "2026-11-18T16:10:01.940Z",
       "skills": [
         "SAP",
@@ -3389,7 +3420,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "technology",
-      "age": "منذ 32 أيام",
+      "age": "منذ 33 أيام",
       "publishedAt": "2026-11-16T14:55:16.967Z",
       "skills": [
         "Excel"
@@ -3545,7 +3576,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "legal",
-      "age": "منذ 50 أيام",
+      "age": "منذ 51 أيام",
       "publishedAt": "2026-10-29T18:19:21.691Z",
       "skills": [
         "Excel",
@@ -3574,7 +3605,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 50 أيام",
+      "age": "منذ 51 أيام",
       "publishedAt": "2026-10-29T15:45:59.006Z",
       "skills": [
         "SAP",
@@ -3945,7 +3976,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 86 أيام",
+      "age": "منذ 87 أيام",
       "publishedAt": "2026-09-23T17:48:28.416Z",
       "skills": [
         "Content"
@@ -4514,7 +4545,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 157 أيام",
+      "age": "منذ 158 أيام",
       "publishedAt": "2026-07-14T17:21:56.371Z",
       "skills": [
         "Research",
@@ -4621,7 +4652,7 @@
       "minExp": 0,
       "maxExp": 2,
       "category": "sales",
-      "age": "منذ 193 أيام",
+      "age": "منذ 194 أيام",
       "publishedAt": "2026-06-08T18:45:32.064Z",
       "skills": [
         "Customer Service",
@@ -4737,7 +4768,7 @@
       "minExp": 3,
       "maxExp": 4,
       "category": "security",
-      "age": "منذ 516 أيام",
+      "age": "منذ 517 أيام",
       "publishedAt": "2025-07-20T16:56:05.026Z",
       "skills": [
         "Audit",
