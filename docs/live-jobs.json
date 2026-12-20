@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T17:47:14.329Z",
-  "total": 173,
+  "generatedAt": "2026-12-20T20:48:31.217Z",
+  "total": 164,
   "feeds": 13,
   "jobs": [
     {
@@ -18,7 +18,7 @@
       "minExp": 0,
       "maxExp": 2,
       "category": "hr",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-19T18:12:55.978Z",
       "skills": [
         "Excel",
@@ -337,7 +337,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "legal",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-17T19:39:10.964Z",
       "skills": [
         "SAP",
@@ -366,7 +366,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "healthcare",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-17T19:34:05.926Z",
       "skills": [
         "Excel",
@@ -397,7 +397,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-17T19:05:10.607Z",
       "skills": [
         "Excel",
@@ -686,7 +686,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-16T18:23:04.576Z",
       "skills": [
         "Python",
@@ -712,7 +712,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-16T18:20:26.313Z",
       "skills": [
         "Finance",
@@ -741,7 +741,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "technology",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-16T18:15:17.826Z",
       "skills": [
         "Python",
@@ -768,7 +768,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-16T18:09:31.567Z",
       "skills": [
         "Excel",
@@ -796,7 +796,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "security",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-16T18:05:35.908Z",
       "skills": [
         "Insurance",
@@ -1082,36 +1082,6 @@
       "isLive": true
     },
     {
-      "id": 3349929435,
-      "externalId": "d105d1df-4f78-49f8-863a-f30507a9b6c1",
-      "title": "Global Payroll Operations Manager",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 2,
-      "maxExp": 10,
-      "category": "finance",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-12-15T13:54:42.069Z",
-      "skills": [
-        "React",
-        "SQL",
-        "Excel",
-        "Recruitment",
-        "Operations",
-        "Leadership"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Global Payroll Operations Manager based in Romania. Join a fast-growing, international HR technology environment transforming how businesses hire and manage global teams. As Global Payroll Operations Manager, you will have the opportunity to build and lead a new Asia-Pacific (APAC) Payroll Operations team from the ground up. You will play a strategic role in expanding payroll operations across the region, overseeing the payroll workstream for more than 20 new entity launches over the next two years. Working closely with senior payroll leadership, you will shape team structures, establish operational standards, and ensure accurate, compliant, and seamless payroll delivery across multiple countries. You will also manage external payroll partners, drive process improvements, and maintain high service standards for international clients and their employees. This is an exciting opportunity for an experienced regional payroll leader who enjoys building teams, managing complex expansion projects, and driving operational excellence in a remote-first, globally distributed environment. Accountabilities: Build, recruit, and onboard a high-performing engineering squad, supporting engineers' professional growth and development. Lead the delivery of enterprise client commitments, collaborating closely with Product and client-facing teams to ensure alignment between technical execution and business priorities. Establish and manage the team's engineering and delivery processes, including sprint planning, reviews, retrospectives, and on-call rotations. Provide hands-on technical leadership through architecture and design reviews, code reviews, and continuous improvements to engineering quality. Ensure solutions are reliable, scalable, maintainable, and meet enterprise-level requirements. Act as the primary engineering point of contact for enterprise clients, addressing technical questions and helping resolve complex challenges. Provide regular feedback, manage performance, and create an environment that encourages accountability, collaboration, and continuous learning. Work closely with senior technical leadership to ensure consistency across engineering initiatives and alignment with broader company objectives. Requirements: At least 6 years of professional software engineering experience, with a strong hands-on background in backend or full-stack development. At least 2 years of experience managing engineering teams of approximately 4–8 engineers. Proven experience building and leading engineering teams, including recruitment, onboarding, performance management, and employee development. Demonstrated experience delivering B2B SaaS products and managing technical commitments to external enterprise clients. Familiarity with modern software development technologies and cloud environments, including Java/Spring Boot, React/TypeScript, SQL and NoSQL databases, AWS, Docker, and Terraform. Strong technical judgment and the ability to balance architectural quality, delivery speed, scalability, and business priorities. Excellent communication and stakeholder management skills, with the ability to engage effectively with both technical and non-technical audiences. Fluency in written and spoken English. Nice to have: Experience with Java/Spring or React, as well as exposure to HR, payroll, or fintech domains. Additional advantages: Experience managing post-acquisition integrations and leading geographically distributed, international engineering teams. Benefits: Competitive compensation: Starting salary of €75,000 gross per year, depending on location, experience, and skills. Full-time employment: A stable, full-time opportunity within an international technology environment. Work from anywhere: A remote-first culture supported by a flexible WorkFlex program, allowing you to work from different locations. Work-life balance: ",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/d105d1df-4f78-49f8-863a-f30507a9b6c1",
-      "isLive": true
-    },
-    {
       "id": 2997606299,
       "externalId": "c2c3b312-255b-46d9-bd40-b9ec0361f5d8",
       "title": "Global Payroll Operations Manager",
@@ -1169,35 +1139,6 @@
       "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Global Payroll Operations Manager based in Saudi Arabia. Join a fast-growing, international HR technology environment transforming how businesses hire and manage global teams. As Global Payroll Operations Manager, you will have the opportunity to build and lead a new Asia-Pacific (APAC) Payroll Operations team from the ground up. You will play a strategic role in expanding payroll operations across the region, overseeing the payroll workstream for more than 20 new entity launches over the next two years. Working closely with senior payroll leadership, you will shape team structures, establish operational standards, and ensure accurate, compliant, and seamless payroll delivery across multiple countries. You will also manage external payroll partners, drive process improvements, and maintain high service standards for international clients and their employees. This is an exciting opportunity for an experienced regional payroll leader who enjoys building teams, managing complex expansion projects, and driving operational excellence in a remote-first, globally distributed environment. Accountabilities: Build, recruit, and onboard a high-performing engineering squad, supporting engineers' professional growth and development. Lead the delivery of enterprise client commitments, collaborating closely with Product and client-facing teams to ensure alignment between technical execution and business priorities. Establish and manage the team's engineering and delivery processes, including sprint planning, reviews, retrospectives, and on-call rotations. Provide hands-on technical leadership through architecture and design reviews, code reviews, and continuous improvements to engineering quality. Ensure solutions are reliable, scalable, maintainable, and meet enterprise-level requirements. Act as the primary engineering point of contact for enterprise clients, addressing technical questions and helping resolve complex challenges. Provide regular feedback, manage performance, and create an environment that encourages accountability, collaboration, and continuous learning. Work closely with senior technical leadership to ensure consistency across engineering initiatives and alignment with broader company objectives. Requirements: At least 6 years of professional software engineering experience, with a strong hands-on background in backend or full-stack development. At least 2 years of experience managing engineering teams of approximately 4–8 engineers. Proven experience building and leading engineering teams, including recruitment, onboarding, performance management, and employee development. Demonstrated experience delivering B2B SaaS products and managing technical commitments to external enterprise clients. Familiarity with modern software development technologies and cloud environments, including Java/Spring Boot, React/TypeScript, SQL and NoSQL databases, AWS, Docker, and Terraform. Strong technical judgment and the ability to balance architectural quality, delivery speed, scalability, and business priorities. Excellent communication and stakeholder management skills, with the ability to engage effectively with both technical and non-technical audiences. Fluency in written and spoken English. Nice to have: Experience with Java/Spring or React, as well as exposure to HR, payroll, or fintech domains. Additional advantages: Experience managing post-acquisition integrations and leading geographically distributed, international engineering teams. Benefits: Competitive compensation: Starting salary of €75,000 gross per year, depending on location, experience, and skills. Full-time employment: A stable, full-time opportunity within an international technology environment. Work from anywhere: A remote-first culture supported by a flexible WorkFlex program, allowing you to work from different locations. Work-life bala",
       "source": "Lever · Jobgether Partners",
       "externalUrl": "https://jobs.lever.co/jobgether/f65d81cf-fd8a-4c5d-83bb-ce3b8dc9fd81",
-      "isLive": true
-    },
-    {
-      "id": 2877497831,
-      "externalId": "82a98d4a-6ff5-4bf7-9f55-efa4d6b19800",
-      "title": "Engineering Manager, Enterprise Delivery",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 2,
-      "maxExp": 10,
-      "category": "operations",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-12-15T13:24:10.727Z",
-      "skills": [
-        "React",
-        "SQL",
-        "Excel",
-        "Recruitment",
-        "Leadership"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Engineering Manager, Enterprise Delivery based in Romania. Join a globally distributed, remote-first engineering environment building innovative workforce solutions for businesses worldwide. In this role, you will establish and lead a new Enterprise Delivery engineering squad, driving the development of HR integrations and tailored enterprise capabilities. You will combine technical leadership with people management, taking ownership of recruitment, team development, engineering quality, and delivery performance. Working closely with Product, client-facing teams, senior technical leadership, and enterprise customers, you will turn complex business needs into reliable technical solutions. You will play a key role in ensuring enterprise commitments are delivered efficiently, while maintaining scalable architecture and high engineering standards. This is an opportunity to shape a growing team, influence technical strategy, and make a measurable impact in a fast-paced, international SaaS environment. Accountabilities: Build, recruit, and onboard a high-performing engineering squad, supporting engineers' professional growth and development. Lead the delivery of enterprise client commitments, collaborating closely with Product and client-facing teams to ensure alignment between technical execution and business priorities. Establish and manage the team's engineering and delivery processes, including sprint planning, reviews, retrospectives, and on-call rotations. Provide hands-on technical leadership through architecture and design reviews, code reviews, and continuous improvements to engineering quality. Ensure solutions are reliable, scalable, maintainable, and meet enterprise-level requirements. Act as the primary engineering point of contact for enterprise clients, addressing technical questions and helping resolve complex challenges. Provide regular feedback, manage performance, and create an environment that encourages accountability, collaboration, and continuous learning. Work closely with senior technical leadership to ensure consistency across engineering initiatives and alignment with broader company objectives. Requirements: At least 6 years of professional software engineering experience, with a strong hands-on background in backend or full-stack development. At least 2 years of experience managing engineering teams of approximately 4–8 engineers. Proven experience building and leading engineering teams, including recruitment, onboarding, performance management, and employee development. Demonstrated experience delivering B2B SaaS products and managing technical commitments to external enterprise clients. Familiarity with modern software development technologies and cloud environments, including Java/Spring Boot, React/TypeScript, SQL and NoSQL databases, AWS, Docker, and Terraform. Strong technical judgment and the ability to balance architectural quality, delivery speed, scalability, and business priorities. Excellent communication and stakeholder management skills, with the ability to engage effectively with both technical and non-technical audiences. Fluency in written and spoken English. Nice to have: Experience with Java/Spring or React, as well as exposure to HR, payroll, or fintech domains. Additional advantages: Experience managing post-acquisition integrations and leading geographically distributed, international engineering teams. Benefits: Competitive compensation: Starting salary of €75,000 gross per year, depending on location, experience, and skills. Full-time employment: A stable, full-time opportunity within an international technology environment. Work from anywhere: A remote-first culture supported by a flexible WorkFlex program, allowing you to work from different locations. Work-life balance: A dedicated Well-Being Day to take time off and recharge. Health and fitness: Su",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/82a98d4a-6ff5-4bf7-9f55-efa4d6b19800",
       "isLive": true
     },
     {
@@ -1392,87 +1333,6 @@
       "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Diagnostic Lab Administrative Virtual Assistant based in Romania. Join a healthcare-focused administrative team supporting the daily operations of an established diagnostic testing provider. In this role, you will help coordinate essential back-office processes, ensuring physician orders, patient records, diagnostic results, and invoices are handled accurately and efficiently. You will work with electronic medical records, laboratory portals, and administrative tools to support a variety of diagnostic services. Your attention to detail will play an important role in maintaining accurate documentation, meeting deadlines, and ensuring healthcare providers receive timely results. This position is primarily administrative, with occasional phone communication involving patients, providers, and business partners. It is an excellent opportunity for a dependable healthcare administrative professional who enjoys working independently in a structured, remote environment. Accountabilities:: As a Diagnostic Lab Administrative Virtual Assistant, you will support medical administrative workflows, coordinate diagnostic orders, maintain patient documentation, and assist with billing and scheduling activities. Review physician orders received through email and fax, checking documentation for completeness and accuracy. Enter physician orders into the Electronic Medical Records (EMR) system and schedule patients for the appropriate diagnostic services. Create laboratory requisitions based on authorized physician orders. Process orders for X-rays and other diagnostic testing services. Support administrative workflows involving VES and QTC/Leidos referrals. Identify missing, inconsistent, or incorrect information and coordinate follow-ups to resolve discrepancies. Upload physician orders, supporting documents, and diagnostic results into patient records. Retrieve laboratory and diagnostic results from designated vendor portals. Monitor outstanding test results and follow up with relevant providers or laboratories when necessary. Send and fax diagnostic results to ordering healthcare providers within established deadlines. Verify successful fax transmissions and resend documents when delivery fails. Maintain complete, accurate, and organized patient records, tracking spreadsheets, and administrative logs. Prepare, review, and submit invoices accurately and on time. Monitor invoice statuses and identify billing discrepancies requiring attention. Schedule and confirm patient appointments. Make occasional phone calls to patients, healthcare providers, or business partners as needed. Take responsibility for identifying and communicating errors promptly while following established procedures. Support additional administrative responsibilities as operational needs evolve. Requirements : The ideal candidate has previous healthcare administrative experience, excellent written English, and the ability to manage sensitive medical information with accuracy, discretion, and professionalism. Previous experience in medical or healthcare administration is required. Exceptional attention to detail and strong organizational skills. Strong written English and effective verbal communication abilities. Experience using electronic medical records (EMR) or electronic health records (EHR) systems, particularly for order entry and appointment scheduling, is strongly preferred. Previous experience with Tebra EMR is highly desirable; training will be provided. Familiarity with physician orders, laboratory testing, and diagnostic imaging workflows is strongly preferred. Experience with medical billing, invoicing, or administrative financial processes is an advantage. Knowledge of HIPAA requirements and experience handling protected health information (PHI) are preferred. Familiarity with VES or QTC/Leidos referral workflows is an additional advant",
       "source": "Lever · Jobgether Partners",
       "externalUrl": "https://jobs.lever.co/jobgether/2d62bd22-4738-452b-95c2-e23e73942acc",
-      "isLive": true
-    },
-    {
-      "id": 3328449141,
-      "externalId": "5d0065ef-87ab-4db3-b74a-04829301f094",
-      "title": "Brazilian Subject Matter Expert in Visual Arts / Architecture & Crafts / Performing arts / Music & Audio",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "creative",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-12-15T11:03:54.882Z",
-      "skills": [
-        "Excel",
-        "Research",
-        "Content"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Brazilian Subject Matter Expert in Visual Arts / Architecture & Crafts / Performing Arts / Music & Audio based in Romania. We are looking for Brazilian specialists with strong expertise in visual arts, architecture and crafts, performing arts, or music and audio to contribute to the development of high-quality training data for AI systems. In this remote freelance role, you will use your professional knowledge to create challenging, expert-level questions and comprehensive answers about Brazilian topics. Your work will help AI systems better understand the country's cultural heritage, artistic practices, and creative industries. You will also provide individually cited facts, supported by reliable sources and clear explanations of their relevance. All content must be original and written in Brazilian Portuguese, with AI tools used only for research support. This flexible, project-based opportunity allows you to contribute your expertise while working independently on your own schedule. Accountabilities:: You will apply your specialist knowledge to develop original, accurate, and well-supported content that challenges AI systems and helps improve their understanding of Brazilian culture and creative disciplines. Create challenging, expert-level questions about Brazilian topics within your chosen area of expertise. Develop comprehensive and accurate answers in Brazilian Portuguese. Ensure questions address topics that require genuine specialist knowledge and cannot be fully answered by general AI tools. Break down each answer into individual factual statements. Provide reliable citations and sources for each fact, explaining their relevance to the response. Use consumer-grade large language models with search capabilities, such as Gemini Pro, exclusively to support research and calibrate prompt difficulty. Ensure all questions, answers, and factual breakdowns are original and independently produced. Maintain high standards of accuracy, clarity, and subject-matter relevance throughout each assignment. Requirements: The ideal candidate is a Brazilian subject matter expert with substantial knowledge and practical or academic experience in at least one of the specified creative disciplines. Strong research, writing, and analytical skills are essential. Demonstrated expertise in at least one of the following areas: Visual arts. Architecture and crafts. Performing arts. Music and audio. Professional or academic experience in the selected specialty. Excellent written Brazilian Portuguese. Ability to develop complex, original questions and detailed expert-level answers. Strong research skills and the ability to identify reliable sources and verify factual information. Ability to break down complex responses into individually cited facts. Good analytical skills and attention to detail. Ability to work independently and follow project guidelines. Familiarity with consumer-grade AI tools with search capabilities is beneficial for research support and prompt difficulty calibration. Commitment to producing original work without relying on AI-generated questions, answers, or factual breakdowns. Project Details: Remote freelance / independent contractor engagement. Brazilian Portuguese as the required working language. AI data annotation focused on visual arts, architecture and crafts, performing arts, or music and audio. Approximately 60 hours of work over two months. Flexible working hours, with the ability to organize your own schedule. Project-specific assignments and deliverables. Benefits: Flexible schedule and the ability to work independently. Fully remote working arrangement. Opportunity to contribute specialist knowledge to the development of AI systems. Opportunity to work on culturally relevant topics connected to Brazilian arts and creative disciplines. Short-term freelance engagement with a defined est",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/5d0065ef-87ab-4db3-b74a-04829301f094",
-      "isLive": true
-    },
-    {
-      "id": 594154438,
-      "externalId": "7e0061c1-35cc-48b7-8d6d-2a66fd68df99",
-      "title": "Brazilian Subject Matter Expert in Visual Arts / Architecture & Crafts / Performing arts / Music & Audio",
-      "company": "Jobgether Partners",
-      "country": "الإمارات",
-      "region": "United Arab Emirates",
-      "location": "United Arab Emirates",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "creative",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-12-15T11:02:17.122Z",
-      "skills": [
-        "Excel",
-        "Research",
-        "Content"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Brazilian Subject Matter Expert in Visual Arts / Architecture & Crafts / Performing Arts / Music & Audio based in United Arab Emirates. We are looking for Brazilian specialists with strong expertise in visual arts, architecture and crafts, performing arts, or music and audio to contribute to the development of high-quality training data for AI systems. In this remote freelance role, you will use your professional knowledge to create challenging, expert-level questions and comprehensive answers about Brazilian topics. Your work will help AI systems better understand the country's cultural heritage, artistic practices, and creative industries. You will also provide individually cited facts, supported by reliable sources and clear explanations of their relevance. All content must be original and written in Brazilian Portuguese, with AI tools used only for research support. This flexible, project-based opportunity allows you to contribute your expertise while working independently on your own schedule. Accountabilities:: You will apply your specialist knowledge to develop original, accurate, and well-supported content that challenges AI systems and helps improve their understanding of Brazilian culture and creative disciplines. Create challenging, expert-level questions about Brazilian topics within your chosen area of expertise. Develop comprehensive and accurate answers in Brazilian Portuguese. Ensure questions address topics that require genuine specialist knowledge and cannot be fully answered by general AI tools. Break down each answer into individual factual statements. Provide reliable citations and sources for each fact, explaining their relevance to the response. Use consumer-grade large language models with search capabilities, such as Gemini Pro, exclusively to support research and calibrate prompt difficulty. Ensure all questions, answers, and factual breakdowns are original and independently produced. Maintain high standards of accuracy, clarity, and subject-matter relevance throughout each assignment. Requirements: The ideal candidate is a Brazilian subject matter expert with substantial knowledge and practical or academic experience in at least one of the specified creative disciplines. Strong research, writing, and analytical skills are essential. Demonstrated expertise in at least one of the following areas: Visual arts. Architecture and crafts. Performing arts. Music and audio. Professional or academic experience in the selected specialty. Excellent written Brazilian Portuguese. Ability to develop complex, original questions and detailed expert-level answers. Strong research skills and the ability to identify reliable sources and verify factual information. Ability to break down complex responses into individually cited facts. Good analytical skills and attention to detail. Ability to work independently and follow project guidelines. Familiarity with consumer-grade AI tools with search capabilities is beneficial for research support and prompt difficulty calibration. Commitment to producing original work without relying on AI-generated questions, answers, or factual breakdowns. Project Details: Remote freelance / independent contractor engagement. Brazilian Portuguese as the required working language. AI data annotation focused on visual arts, architecture and crafts, performing arts, or music and audio. Approximately 60 hours of work over two months. Flexible working hours, with the ability to organize your own schedule. Project-specific assignments and deliverables. Benefits: Flexible schedule and the ability to work independently. Fully remote working arrangement. Opportunity to contribute specialist knowledge to the development of AI systems. Opportunity to work on culturally relevant topics connected to Brazilian arts and creative disciplines. Short-term freelance engagement with ",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/7e0061c1-35cc-48b7-8d6d-2a66fd68df99",
-      "isLive": true
-    },
-    {
-      "id": 4078370929,
-      "externalId": "e3ad452e-f3e0-4788-b19a-752ba7cc5b31",
-      "title": "Brazilian Subject Matter Expert in Visual Arts / Architecture & Crafts / Performing arts / Music & Audio",
-      "company": "Jobgether Partners",
-      "country": "السعودية",
-      "region": "Saudi Arabia",
-      "location": "Saudi Arabia",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "creative",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-12-15T11:01:33.085Z",
-      "skills": [
-        "Excel",
-        "Research",
-        "Content"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Brazilian Subject Matter Expert in Visual Arts / Architecture & Crafts / Performing Arts / Music & Audio based in Saudi Arabia. We are looking for Brazilian specialists with strong expertise in visual arts, architecture and crafts, performing arts, or music and audio to contribute to the development of high-quality training data for AI systems. In this remote freelance role, you will use your professional knowledge to create challenging, expert-level questions and comprehensive answers about Brazilian topics. Your work will help AI systems better understand the country's cultural heritage, artistic practices, and creative industries. You will also provide individually cited facts, supported by reliable sources and clear explanations of their relevance. All content must be original and written in Brazilian Portuguese, with AI tools used only for research support. This flexible, project-based opportunity allows you to contribute your expertise while working independently on your own schedule. Accountabilities:: You will apply your specialist knowledge to develop original, accurate, and well-supported content that challenges AI systems and helps improve their understanding of Brazilian culture and creative disciplines. Create challenging, expert-level questions about Brazilian topics within your chosen area of expertise. Develop comprehensive and accurate answers in Brazilian Portuguese. Ensure questions address topics that require genuine specialist knowledge and cannot be fully answered by general AI tools. Break down each answer into individual factual statements. Provide reliable citations and sources for each fact, explaining their relevance to the response. Use consumer-grade large language models with search capabilities, such as Gemini Pro, exclusively to support research and calibrate prompt difficulty. Ensure all questions, answers, and factual breakdowns are original and independently produced. Maintain high standards of accuracy, clarity, and subject-matter relevance throughout each assignment. Requirements: The ideal candidate is a Brazilian subject matter expert with substantial knowledge and practical or academic experience in at least one of the specified creative disciplines. Strong research, writing, and analytical skills are essential. Demonstrated expertise in at least one of the following areas: Visual arts. Architecture and crafts. Performing arts. Music and audio. Professional or academic experience in the selected specialty. Excellent written Brazilian Portuguese. Ability to develop complex, original questions and detailed expert-level answers. Strong research skills and the ability to identify reliable sources and verify factual information. Ability to break down complex responses into individually cited facts. Good analytical skills and attention to detail. Ability to work independently and follow project guidelines. Familiarity with consumer-grade AI tools with search capabilities is beneficial for research support and prompt difficulty calibration. Commitment to producing original work without relying on AI-generated questions, answers, or factual breakdowns. Project Details: Remote freelance / independent contractor engagement. Brazilian Portuguese as the required working language. AI data annotation focused on visual arts, architecture and crafts, performing arts, or music and audio. Approximately 60 hours of work over two months. Flexible working hours, with the ability to organize your own schedule. Project-specific assignments and deliverables. Benefits: Flexible schedule and the ability to work independently. Fully remote working arrangement. Opportunity to contribute specialist knowledge to the development of AI systems. Opportunity to work on culturally relevant topics connected to Brazilian arts and creative disciplines. Short-term freelance engagement with a define",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/e3ad452e-f3e0-4788-b19a-752ba7cc5b31",
       "isLive": true
     },
     {
@@ -1700,63 +1560,6 @@
       "isLive": true
     },
     {
-      "id": 4043137612,
-      "externalId": "42f434e2-7c39-43d2-adcd-f6f41106ebd5",
-      "title": "Lead Engineer, Growth",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 7,
-      "maxExp": 15,
-      "category": "marketing",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-12-15T06:24:16.259Z",
-      "skills": [
-        "React",
-        "SQL",
-        "Excel",
-        "Recruitment",
-        "Leadership"
-      ],
-      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Lead Engineer, Growth based in Romania. In this senior engineering leadership role, you will drive the development of critical product capabilities that help digital businesses understand their performance and accelerate community growth. You will lead engineering initiatives across analytics and member growth, combining hands-on software development with technical strategy and team leadership. You will oversee data infrastructure, interactive analytics experiences, and AI-powered tools while improving onboarding, activation, and member engagement journeys. Working closely with product, design, data, and business stakeholders, you will translate complex challenges into scalable solutions and measurable results. You will also champion AI-first engineering practices, experimentation, and continuous improvement across your team. Joining a fully remote, international environment, you will have the autonomy to shape technical direction and make a meaningful impact on millions of users. Accountabilities: Lead and develop engineering teams: Manage, mentor, and coach a team of engineers across analytics and member growth. Provide technical guidance, review architecture and code, support career development, and contribute directly to production code. Own analytics engineering and architecture: Define the technical strategy for the analytics ecosystem, including interactive data visualizations, ClickHouse infrastructure, data architecture, and AI-powered analytics experiences that allow customers to explore their business performance through natural-language queries. Drive member growth initiatives: Own the technical roadmap for onboarding, activation, and engagement, identifying and removing friction throughout the member journey to improve participation and community growth. Shape product and growth strategy: Collaborate with product, design, data, and leadership teams to transform complex and ambiguous business challenges into clear, data-driven engineering priorities and measurable outcomes. Champion AI-first engineering practices: Integrate AI agents into planning, development, code reviews, and issue triage. Evaluate AI-generated outputs critically and develop shared tools and workflows that improve team productivity. Lead experimentation and optimization: Design and oversee A/B testing initiatives to validate product improvements and optimize activation, retention, and overall community health. Build a high-performing engineering team: Participate in recruitment, onboarding, performance management, mentoring, and career development while fostering a collaborative and technically excellent engineering culture. Ensure technical quality and scalability: Make key architectural decisions, establish engineering best practices, and ensure the reliability, maintainability, and performance of complex web applications. Requirements: Engineering leadership experience: Previous experience leading or managing engineering teams and delivering complex technical initiatives. Ability to establish direction, provide constructive feedback, review technical work, and support engineers' professional development while remaining hands-on. Strong software engineering background: At least 7 years of experience developing and shipping production software for complex web applications. Technical expertise: Strong experience with Ruby on Rails, MySQL or PostgreSQL, ReactJS, and TypeScript, with the ability to make sound architectural and technical decisions. Analytics or growth engineering expertise: Demonstrated experience in at least one of the following areas: data and analytics infrastructure, data warehousing, business intelligence, ClickHouse, or growth-focused product engineering involving onboarding, activation, and retention. Experience across both areas is a strong advantage. Product-oriented mindset: Ability to unders",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/42f434e2-7c39-43d2-adcd-f6f41106ebd5",
-      "isLive": true
-    },
-    {
-      "id": 3874530096,
-      "externalId": "8011b637-4b0e-4bd2-b6e7-b93f2dc9b1ad",
-      "title": "Customer Growth Advisory Lead",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "marketing",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-12-15T06:13:27.477Z",
-      "skills": [
-        "Excel",
-        "Marketing",
-        "Content",
-        "Leadership"
-      ],
-      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Customer Growth Advisory Lead based in Romania. In this leadership role, you will build and lead a team of growth specialists dedicated to helping ambitious mobile app businesses accelerate their growth and maximize revenue. You will work closely with customers across different industries, identifying opportunities to improve monetization, user acquisition, conversion, and retention. Combining strategic thinking with hands-on execution, you will guide customer engagements from initial analysis through experimentation and measurable results. You will also develop scalable processes, strengthen team capabilities, and establish best practices for delivering high-impact growth advisory services. Working in a remote-first, international environment, you will collaborate with talented professionals and influence the future of app growth. This is an exciting opportunity for an experienced growth leader who enjoys building teams, solving complex business challenges, and turning insights into tangible outcomes. Accountabilities: Drive customer growth and revenue: Understand customers' business models, analyze performance data and user journeys, identify growth opportunities, and develop strategies that improve monetization, acquisition, conversion, and retention. Lead and develop a team of specialists: Manage, mentor, and support professionals working across conversion rate optimization (CRO), design, lifecycle marketing, CRM, and user acquisition. Identify capability gaps and contribute to future team development. Identify and prioritize strategic opportunities: Collaborate with customer success managers and customer teams to assess business needs, prioritize high-impact initiatives, allocate the right expertise, and ensure projects progress effectively. Remain involved in customer engagements: Participate in customer meetings, challenge assumptions, shape growth strategies, design experiments, and support implementation. Build trusted relationships with founders, executives, and operational teams. Develop scalable processes and frameworks: Establish tools, workflows, playbooks, and performance-tracking methods that improve service delivery, measure business impact, and strengthen collaboration across teams. Promote thought leadership and industry visibility: Encourage specialists to share their expertise through articles, presentations, videos, workshops, and other industry initiatives. Collaborate with marketing and growth advocacy teams while contributing personal insights to the wider app community. Deliver measurable long-term impact: Translate customer insights and project outcomes into repeatable growth strategies, actionable recommendations, and improvements that benefit both individual customers and the broader app ecosystem. Requirements: Hands-on experience in app growth: Proven experience in mobile app monetization, user acquisition, retention, conversion optimization, or a combination of these areas, with demonstrable results and practical examples. Strong commercial and strategic judgment: Excellent understanding of acquisition, conversion, retention, customer lifetime value (LTV), and revenue optimization, with the ability to identify and prioritize meaningful business opportunities. Leadership and project management experience: Previous experience managing or mentoring people, coordinating multidisciplinary teams, providing constructive feedback, and successfully delivering complex projects. Customer relationship and communication skills: Ability to build credibility and establish trusted relationships with founders, senior executives, growth managers, and cross-functional stakeholders. Strong presentation, communication, and consulting skills are essential. Analytical and problem-solving capabilities: Confidence working with business data, analyzing customer journeys, identifying performa",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/8011b637-4b0e-4bd2-b6e7-b93f2dc9b1ad",
-      "isLive": true
-    },
-    {
       "id": 4090661765,
       "externalId": "55edfe0d-c4be-412c-b783-e61ccf0dc3c7",
       "title": "Compliance Case Management and Quality Control Virtual Assistant",
@@ -1907,36 +1710,6 @@
       "isLive": true
     },
     {
-      "id": 3645341441,
-      "externalId": "d666aa19-e243-4ebc-90cc-64731fa5f7d5",
-      "title": "Machine Learning Engineer",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "education",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-12-15T04:33:05.667Z",
-      "skills": [
-        "Python",
-        "JavaScript",
-        "React",
-        "SQL",
-        "Excel",
-        "Research"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Machine Learning Engineer based in Romania. We are looking for an experienced Machine Learning Engineer to design, develop, and deploy advanced AI solutions for real-world applications. In this fully remote role, you will build production-ready machine learning systems, LLM-powered applications, intelligent agents, and custom deep learning models. You will work extensively with Python, TypeScript, and modern AI frameworks while leveraging cloud infrastructure to deliver scalable and reliable solutions. From retrieval-augmented generation and multimodal AI to model fine-tuning and automated evaluations, you will contribute to a diverse range of innovative projects. You will also collaborate with international teams and clients, translating business needs into effective technical solutions. This opportunity offers an environment focused on innovation, continuous learning, technical ownership, and professional growth. Accountabilities:: The ideal candidate will combine strong software engineering expertise with hands-on machine learning experience and practical knowledge of modern generative AI technologies. Candidates should demonstrate: At least 4 years of professional experience developing production software using Python and TypeScript/JavaScript (Node.js), with strong proficiency in both languages. At least 3 years of hands-on experience in machine learning and deep learning, preferably using PyTorch, including training, validating, and deploying models in production environments. Proven experience building applications powered by large language models, including prompt engineering, context engineering, RAG, vector or hybrid search, intelligent agents, tool calling, and model evaluation. Experience with at least one AI agent framework or SDK, such as Claude Agent SDK, LangGraph, or Strands Agents. Practical experience developing, integrating, or using Model Context Protocol (MCP) servers. Experience deploying AI workloads on at least one cloud or GPU platform, such as AWS, Azure, Google Cloud, Vultr, or Runpod. Familiarity with Docker, PostgreSQL, CI/CD pipelines, and the ability to work across different cloud providers. Experience building data pipelines for data preparation, curation, annotation, and AI-assisted labeling, with secure and scalable storage and retrieval solutions. Regular practical experience using AI coding agents, with the technical judgment to review their output and identify potential issues. Strong written and spoken English communication skills. Ability to work independently, manage priorities, and collaborate effectively with distributed international teams. Excellent analytical thinking, problem-solving abilities, and attention to detail. Preferred Qualifications: Experience developing real-time voice AI applications using LiveKit or similar WebRTC technologies, including streaming speech-to-text and text-to-speech solutions. Familiarity with speech technologies such as Deepgram, Cartesia, ElevenLabs, OpenAI Realtime, or Gemini Live. Experience with document AI, including OCR tools such as PaddleOCR and Tesseract, PDF parsing, and structured data extraction from complex documents. Knowledge of computer vision, including segmentation and detection models, OpenCV, and ONNX model exports. Experience with vector databases such as Qdrant or pgvector and AI monitoring and evaluation tools such as Langfuse and OpenTelemetry. Familiarity with experiment tracking and data versioning tools, including Weights & Biases and DVC. Experience with GPU-based model training and inference using cloud or serverless GPU infrastructure. Knowledge of infrastructure as code tools such as AWS CDK or Terraform, Kubernetes, GitOps with Flux, and LLM gateways such as LiteLLM. Experience with open-weight model serving and deployment. Back-end development experience using frameworks such as FastAPI, Ne",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/d666aa19-e243-4ebc-90cc-64731fa5f7d5",
-      "isLive": true
-    },
-    {
       "id": 1566654808,
       "externalId": "3a409e74-b518-487a-ba48-4640f51e38f9",
       "title": "Regional Operational Excellence Manager",
@@ -1962,36 +1735,6 @@
       "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Regional Operational Excellence Manager based in Romania. In this role, you will drive operational excellence across data center facilities throughout the EMEA region by establishing consistent standards, technical documentation practices, and governance frameworks. You will work closely with engineering, safety, and site operations teams to ensure that operational procedures are accurate, reliable, and aligned with infrastructure requirements. Your responsibilities will include improving documentation quality, strengthening change management processes, and supporting safe and efficient facility operations. You will also oversee operational readiness, technical handovers, and compliance with regional standards across multiple locations. Through audits, technical reviews, and continuous improvement initiatives, you will help minimize operational risks and enhance consistency across sites. This position offers an opportunity to contribute to the development of large-scale AI infrastructure within an international and technically advanced environment. Accountabilities:: In this role, you will establish and maintain regional operational standards, oversee technical documentation, and ensure consistent implementation of operational best practices across EMEA. Key responsibilities include: Develop, implement, and maintain facility operations standards, documentation requirements, and standardized templates across regional data center sites. Coordinate technical reviews and approval processes with engineering, safety, and site operations specialists, ensuring alignment with local regulations and site-specific requirements. Manage documented exceptions through established governance and approval procedures. Incorporate lessons learned from incidents, audits, equipment failures, and operational reviews into updated standards and procedures. Develop, review, and maintain Standard Operating Procedures (SOPs), Methods of Procedure (MOPs), and Emergency Operating Procedures (EOPs). Ensure operational procedures clearly define prerequisites, responsibilities, potential hazards, execution steps, verification requirements, stop criteria, and recovery arrangements. Validate documentation through technical reviews, site walkthroughs, and operational exercises to ensure accuracy and practical usability. Support and coach technical authors and site teams in preparing, reviewing, and implementing operational documentation. Establish document ownership, review schedules, approval workflows, and version-control processes. Maintain a centralized and authoritative documentation library, ensuring appropriate access and the withdrawal of outdated versions. Ensure approved infrastructure changes are reflected in operational procedures, technical drawings, asset records, and maintenance documentation. Maintain traceability between operational procedures and relevant technical records, ensuring critical documents remain accessible during incidents. Define documentation requirements for project handovers, including as-built drawings, equipment manuals, commissioning evidence, and maintenance information. Verify documentation completeness, technical approval, and site applicability before operational handover. Monitor compliance with operational standards, identify documentation gaps, and coordinate corrective actions through closure. Report on critical-document coverage, overdue reviews, and outstanding corrective actions. Travel across EMEA to conduct site assessments, facilitate technical workshops, and support operational handovers. Requirements: The ideal candidate brings substantial engineering or critical-facilities experience, with strong expertise in data center operations, technical documentation, and operational governance. You should demonstrate the ability to translate complex engineering requirements into clear, prac",
       "source": "Lever · Jobgether Partners",
       "externalUrl": "https://jobs.lever.co/jobgether/3a409e74-b518-487a-ba48-4640f51e38f9",
-      "isLive": true
-    },
-    {
-      "id": 2587567402,
-      "externalId": "0db0f6fc-fa88-48fe-af5d-3fe520f9750b",
-      "title": "HSO International - Finance Senior Consultant",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 7,
-      "maxExp": 15,
-      "category": "finance",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-12-15T04:26:43.439Z",
-      "skills": [
-        "Power BI",
-        "Excel",
-        "Finance",
-        "Sales",
-        "Operations",
-        "Leadership"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a D365 Finance Senior Consultant (Continuous Improvement) based in Romania. We are seeking an experienced D365 Finance Senior Consultant to join an international Managed Services team focused on delivering high-quality business and application support. In this role, you will serve as a key functional point of contact, working closely with technical specialists and service delivery leadership to ensure reliable and efficient financial operations. You will take ownership of complex incidents, lead root cause investigations, and drive continuous improvement initiatives across Microsoft Dynamics 365 Finance environments. Working with international clients, you will contribute to system enhancements, integration changes, and the optimization of financial processes. This position offers the opportunity to influence service quality, provide functional expertise, and progressively develop into a functional leadership role within a collaborative, multicultural environment. Accountabilities:: As a D365 Finance Senior Consultant, you will be responsible for maintaining and improving the performance, reliability, and value of financial applications while supporting clients across their business operations. Your main responsibilities will include: Delivering high-quality business and application support services, with a focus on financial processes within Microsoft Dynamics 365. Managing and resolving complex second- and third-line functional incidents, including high-priority escalations. Conducting root cause analyses and implementing sustainable solutions to prevent recurring issues. Designing, testing, documenting, and deploying functional enhancements and integration changes through formal change requests. Supporting project transitions to Managed Services during User Acceptance Testing (UAT) and Hypercare phases. Monitoring customer feedback and identifying opportunities to improve service delivery, operational efficiency, and customer satisfaction. Communicating progress, technical findings, and proposed solutions effectively to internal teams and external stakeholders. Participating in pre-sales activities and advising clients on functional solutions, industry standards, and best practices. Requirements: The ideal candidate combines extensive Microsoft Dynamics 365 Finance expertise with strong analytical abilities, customer-focused communication, and a proactive approach to problem-solving. You should demonstrate the ability to work independently while taking ownership of complex functional challenges. The following qualifications and skills are expected: At least 7 years of experience implementing and supporting Microsoft Dynamics 365 Finance, preferably within global or intercontinental projects. Strong expertise in Dynamics 365 Finance and Operations (D365 F&O) modules, financial process mapping, and functional solution design. Experience with financial reporting solutions such as Power BI or Management Reporter. Proven ability to troubleshoot complex functional issues, perform root cause analysis, and implement effective resolutions. Familiarity with data migration and integration technologies, including Data Management Framework (DMF), OData, and Azure Logic Apps. Excellent communication, analytical, and problem-solving skills. A proactive, customer-oriented mindset, with the ability to manage priorities and work independently. Motivation and potential to grow into a functional lead position within a continuous improvement team. Fluency in English; knowledge of additional languages is considered an advantage. Microsoft certifications such as MB-300, MB-310, and MB-700 are preferred. Benefits: Opportunities for professional development and long-term career progression. Exposure to international projects and collaboration with professionals from diverse cultural and professional backgrounds. A collabor",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/0db0f6fc-fa88-48fe-af5d-3fe520f9750b",
       "isLive": true
     },
     {
@@ -3490,7 +3233,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "legal",
-      "age": "منذ 51 أيام",
+      "age": "منذ 52 أيام",
       "publishedAt": "2026-10-29T18:19:21.691Z",
       "skills": [
         "Excel",
@@ -3890,7 +3633,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 87 أيام",
+      "age": "منذ 88 أيام",
       "publishedAt": "2026-09-23T17:48:28.416Z",
       "skills": [
         "Content"
@@ -3993,7 +3736,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 96 أيام",
+      "age": "منذ 97 أيام",
       "publishedAt": "2026-09-14T20:16:03.084Z",
       "skills": [
         "Excel",
@@ -4406,7 +4149,7 @@
       "minExp": 4,
       "maxExp": 5,
       "category": "operations",
-      "age": "منذ 157 أيام",
+      "age": "منذ 158 أيام",
       "publishedAt": "2026-07-15T20:43:54.041Z",
       "skills": [
         "Operations",
@@ -4513,7 +4256,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "منذ 186 أيام",
+      "age": "منذ 187 أيام",
       "publishedAt": "2026-06-16T19:39:01.027Z",
       "skills": [
         "Research",
@@ -4540,7 +4283,7 @@
       "minExp": 0,
       "maxExp": 2,
       "category": "sales",
-      "age": "منذ 194 أيام",
+      "age": "منذ 195 أيام",
       "publishedAt": "2026-06-08T18:45:32.064Z",
       "skills": [
         "Customer Service",
@@ -4766,7 +4509,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 640 أيام",
+      "age": "منذ 641 أيام",
       "publishedAt": "2025-03-19T20:33:36.186Z",
       "skills": [
         "Excel",
@@ -4853,7 +4596,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "translation",
-      "age": "منذ 2482 أيام",
+      "age": "منذ 2483 أيام",
       "publishedAt": "2020-03-03T19:47:29.279Z",
       "skills": [
         "Excel",
