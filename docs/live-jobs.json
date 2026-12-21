@@ -1,8 +1,156 @@
 {
-  "generatedAt": "2026-12-21T06:23:06.327Z",
-  "total": 164,
+  "generatedAt": "2026-12-21T16:17:10.417Z",
+  "total": 167,
   "feeds": 13,
   "jobs": [
+    {
+      "id": 2653745759,
+      "externalId": "f6602792-23b0-4917-9c94-7ff851bfe5c9",
+      "title": "English to Romanian Automotive Linguist",
+      "company": "Welo Data",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "translation",
+      "age": "اليوم",
+      "publishedAt": "2026-12-21T13:51:05.930Z",
+      "skills": [
+        "SAP",
+        "Excel",
+        "Research",
+        "Marketing",
+        "Content",
+        "Recruitment",
+        "Compliance"
+      ],
+      "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over 500,000 linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by seven ISO certifications. Welo Global’s five brands—Welocalize (multilingual content and localization services for global enterprises), Park IP (intellectual property and patent translation services for law firms and corporate legal teams), Welo Life Sciences (regulated language and compliance-aligned content solutions for pharmaceutical, biotech, and medical device organizations), Adapt (multilingual performance-led digital marketing agency), and Welo Data (multilingual data generation, evaluation, and human data infrastructure for AI systems)—serve distinct customer segments with purpose-built expertise, fit-for-purpose solutions, and supporting technology. weloglobal.com About the Role We are looking for experienced native Romanian linguists to join our team as freelance translators and copy editors for an ongoing automotive terminology project. The role involves translating and copy-editing technical automotive content, focusing on terminology related to parts, engines, motors and technologies used in modern trucks and buses. The English (GB) source content and concept-level information will serve as the basis for developing accurate, technically appropriate Romanian translations, ensuring linguistic quality, terminology consistency and technical accuracy. The ideal candidates will have proven experience in automotive translation and copy-editing, strong knowledge of Romanian technical terminology and the ability to handle specialized automotive documentation. Candidates must be familiar with terminology management tools, particularly XTM, as the project is currently managed in this environment. Candidates without previous XTM experience must demonstrate a strong commitment and willingness to learn the tool. We are looking for reliable, responsive and committed professionals who can manage assignments independently, communicate proactively and consistently meet agreed deadlines. Key Responsibilities Translation: Translate automotive-related technical content from English (GB) into Romanian, ensuring linguistic accuracy and technical appropriateness. Copy-Editing: Review and improve existing Spanish translations to ensure fluency, accuracy, terminology consistency and adherence to the required style. Technical Accuracy: Ensure that translations accurately reflect the meaning of the English (GB) source content and relevant technical specifications. Terminology Management: Maintain consistent use of automotive terminology across assigned content. Terminology Research: Research and validate technical terminology using reliable industry-specific resources. Quality Assurance: Identify and correct issues related to grammar, spelling, punctuation, terminology, consistency and style. Tool Management: Work with XTM/Phrase to manage translation assignments and maintain accurate terminology and project records. Collaboration: Communicate effectively with project stakeholders and raise terminology or linguistic queries whenever necessary. Deadline Management: Manage assigned workloads, remain responsive to project communications and deliver all tasks within the agreed deadlines. Field of Expertise Automotive Industry: Trucks and buses. Automotive parts and components. Engines and motors. Vehicle technologies and systems. Technical specifications. Driving assistance technologies. HIM (Human-Machine Interface) and related automotive terminology. Must-Have Criteria Language and Translation Experience Native-level proficiency in Romanian. Excellent command of English (GB), as this is the source language. Minimum 3 years of professional experience in translation and copy-editing. Proven ex",
+      "source": "Lever · Welo Data",
+      "externalUrl": "https://jobs.lever.co/weloglobal/f6602792-23b0-4917-9c94-7ff851bfe5c9",
+      "isLive": true
+    },
+    {
+      "id": 2537722891,
+      "externalId": "ddd9eab0-8fba-4fef-be1e-c66cbb362627",
+      "title": "Staff Security Engineer",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 7,
+      "maxExp": 15,
+      "category": "security",
+      "age": "اليوم",
+      "publishedAt": "2026-12-21T09:38:16.885Z",
+      "skills": [
+        "Audit",
+        "Compliance",
+        "Operations",
+        "Leadership"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Staff Security Engineer based in Romania. As a Staff Security Engineer, you will take ownership of the organization's information security strategy, architecture, and technical execution within a globally distributed, remote-first environment. You will build and lead a dedicated security function, ensuring that sensitive personal and financial data remains protected across cloud infrastructure and applications. Combining strategic leadership with hands-on engineering, you will strengthen security practices across AWS, GCP, and application environments. You will oversee compliance programs, manage security risks, and lead incident response initiatives. Working closely with engineering teams, leadership, auditors, and customers, you will embed security into everyday operations and product development. This is an opportunity to shape a security function from the ground up while making a measurable impact on organizational resilience and trust. Accountabilities:: Define and lead the overall information security strategy, including the security roadmap, risk register, performance metrics, and priorities for the security and governance teams. Manage ISO 27001, ISO 42001, and SOC 2 Type II compliance programs, ensuring controls are implemented effectively and audit evidence is automated wherever possible. Own and continuously improve AWS security architecture, covering identity and access management, service control policies, account structures, network security, encryption, logging, and threat detection. Lead application security across Java-based services through threat modeling, secure code reviews, SAST, software composition analysis, secrets scanning, and security champion initiatives within CI/CD pipelines. Establish and manage vulnerability management policies, remediation SLAs, bug bounty initiatives, and external penetration testing activities. Strengthen software supply chain security through dependency provenance, Software Bills of Materials (SBOM), and open-source license reviews. Extend security standards across GCP environments and enforce least-privilege access throughout cloud infrastructure, identity platforms, and internal systems. Develop effective security monitoring and detection capabilities, lead incident response activities, and participate in shared on-call responsibilities with platform engineering. Collaborate with platform engineering teams to define security requirements, validate infrastructure controls, and ensure secure implementation practices. Establish security standards for corporate IT, SaaS applications, and AI-powered product features. Translate regulatory requirements, including GDPR, NIS2, and the EU AI Act, into practical engineering controls and provide technical support for audits, customer due diligence, and security questionnaires. Guide and support security and GRC specialists, fostering collaboration and continuous improvement across the information security function. Requirements: At least 7 years of experience in security engineering within SaaS, cloud-native, or similarly complex technology environments. Strong hands-on expertise in both application security and AWS cloud security, with additional GCP experience considered an advantage. Proven ability to write and review production code and integrate security practices into CI/CD pipelines and infrastructure-as-code workflows. Solid knowledge of identity and access management, cloud security architecture, access governance, and detection engineering. Demonstrated experience leading security incident response and coordinating remediation efforts. Practical experience implementing and maintaining ISO 27001 or SOC 2 controls, including independently preparing and managing audit evidence. Experience securing platforms that process sensitive personal or financial information, together with a strong working know",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/ddd9eab0-8fba-4fef-be1e-c66cbb362627",
+      "isLive": true
+    },
+    {
+      "id": 2394732177,
+      "externalId": "45f2f00f-29e4-4c7f-bcd9-425c1e4a91f8",
+      "title": "EMEA Commercial Account Executive",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 2,
+      "maxExp": 4,
+      "category": "sales",
+      "age": "اليوم",
+      "publishedAt": "2026-12-21T09:14:08.344Z",
+      "skills": [
+        "Excel",
+        "Audit",
+        "Sales",
+        "Marketing",
+        "Administration",
+        "Compliance",
+        "Procurement"
+      ],
+      "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for an EMEA Commercial Account Executive based in Romania. In this role, you will drive commercial growth across Europe, the Middle East, and Africa, focusing primarily on acquiring new customers and expanding existing accounts. You will manage the entire sales cycle, from prospecting and initial discovery to negotiation and closing, while building strong relationships with key decision-makers. Working closely with Sales Development, Sales Engineering, Customer Success, and regional channel partners, you will identify opportunities and deliver tailored solutions to business needs. You will engage with organizations across multiple industries, helping them address software security, compliance, and end-of-life technology challenges. This is an opportunity to contribute directly to regional revenue growth in a fast-paced, remote-first environment. Accountabilities: Build, develop, and manage a pipeline of new commercial accounts across EMEA, with a primary focus on new customer acquisition. Identify and engage prospects using relevant buying signals, including software end-of-life deadlines, security vulnerabilities, and upcoming audit or compliance requirements. Execute multi-channel prospecting strategies through email, phone, and LinkedIn, collaborating with regional Sales Development Representatives on inbound and outbound opportunities. Manage the full sales cycle, including discovery calls, technical demonstrations, business case development, proposals, negotiations, and contract closures. Develop existing commercial accounts through renewals, upselling, and cross-selling additional products and services, in collaboration with Customer Success. Navigate European procurement processes, security questionnaires, and data protection requirements. Collaborate with EMEA channel partners to develop partner-sourced opportunities and drive joint sales initiatives. Maintain accurate customer and pipeline records in Salesforce, ensuring reliable weekly forecasting and sales reporting. Share market insights and customer feedback with Sales, Marketing, and Product teams to improve positioning, messaging, and commercial offerings. Requirements: 2–4 years of experience as a quota-carrying Account Executive in B2B software sales, with experience selling across the EMEA region. Demonstrated ability to meet or exceed sales targets, with a proven track record of independently sourcing and closing new business. Experience managing a relatively high volume of mid-market or commercial deals with shorter sales cycles. Confidence selling technical solutions to engineering, IT, and cybersecurity decision-makers. Strong hands-on experience with Salesforce, particularly pipeline management, CRM administration, and sales forecasting. Working knowledge of structured sales qualification methodologies such as MEDDICC, BANT, or similar frameworks. Fluent English, with excellent verbal and written communication, negotiation, and relationship-building skills. Professional fluency in German or French is preferred; Dutch or Spanish is considered an additional advantage. Previous experience in software security, open-source technologies, or developer tools is a plus. Familiarity with European cybersecurity and compliance regulations, including NIS2, DORA, the Cyber Resilience Act, and GDPR, is advantageous. Experience using Gong is strongly preferred, while familiarity with Clay, LinkedIn Sales Navigator, and Claude AI is also beneficial. Experience working in a fast-growing, remote-first organization is an advantage. Benefits: Fully remote working environment within the EMEA region. Opportunity to take ownership of commercial sales activities across a diverse international market. Exposure to innovative software security, open-source technologies, and developer-focused solutions. Close collaboration with cross-functional teams and reg",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/45f2f00f-29e4-4c7f-bcd9-425c1e4a91f8",
+      "isLive": true
+    },
+    {
+      "id": 4292452159,
+      "externalId": "2d0b5541-043b-4efd-ba73-b82008be4c7e",
+      "title": "Site Team Lead- GCC",
+      "company": "Jobgether Partners",
+      "country": "الخليج / الشرق الأوسط",
+      "region": "Estonia",
+      "location": "Estonia",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "general",
+      "age": "اليوم",
+      "publishedAt": "2026-12-21T06:59:57.500Z",
+      "skills": [
+        "Excel",
+        "Clinical",
+        "Research",
+        "Compliance",
+        "Operations"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Site Team Lead – GCC based in Estonia. The Site Team Lead will support the successful delivery of a new clinical research study spanning multiple European locations. You will coordinate site-level operations, guide research teams, and ensure study activities are conducted in line with approved protocols and regulatory standards. Working closely with Central Study Coordinators, Research Assistants, Sponsors, and other stakeholders, you will help maintain consistent execution across participating sites. The role combines operational oversight, quality assurance, stakeholder coordination, and study performance monitoring. You will proactively identify risks, address delivery challenges, and support teams in meeting critical milestones and timelines. This is an opportunity to contribute to an international research project while helping advance clinical study quality and operational excellence. Accountabilities:: As Site Team Lead, you will provide day-to-day coordination and oversight of clinical research activities, ensuring that participating sites have the guidance, resources, and communication needed to deliver study requirements effectively. You will work across research teams and external stakeholders to maintain quality, compliance, and progress throughout the project lifecycle. Provide daily guidance and operational support to research teams, ensuring they understand study responsibilities, protocols, and procedures. Support Central Study Coordinators and Research Assistants in planning, coordinating, and completing protocol-related activities. Oversee site-level study execution to ensure compliance with study requirements, timelines, and quality standards. Monitor study progress, identify potential risks, delays, and protocol deviations, and coordinate appropriate preventive or corrective actions. Support the timely completion of study milestones, deliverables, and operational objectives. Ensure clinical research activities comply with ICH-GCP guidelines, applicable regulatory requirements, and internal Standard Operating Procedures (SOPs). Provide guidance and training to research staff on study processes, research databases, and regulatory expectations. Identify gaps or deficiencies in study conduct and escalate concerns to the appropriate stakeholders. Support the preparation, maintenance, and organization of study documentation, training materials, and operational guidance. Serve as a key point of contact for assigned study activities, maintaining effective communication between research sites, Sponsors, CROs, and internal teams. Participate in study kick-off meetings, internal handovers, vendor meetings, and Sponsor teleconferences. Prepare accurate meeting minutes, document decisions, track action items, and ensure timely follow-up. Facilitate collaboration across European research sites to promote consistent study delivery and operational alignment. Support the implementation and maintenance of study tracking tools, operational metrics, and key performance indicators (KPIs). Monitor site performance, study progress, and completion of assigned activities. Identify opportunities to improve study processes, operational efficiency, and overall project delivery. Requirements: The ideal candidate is an experienced clinical research professional with a strong understanding of clinical trial operations, regulatory standards, and multi-site coordination. You should be highly organized, comfortable managing competing priorities, and able to communicate effectively with research teams and external stakeholders in an international environment. Previous experience in clinical research, clinical trial coordination, or site management, preferably within a multi-site or international study environment. Strong working knowledge of ICH-GCP guidelines, clinical research regulations, and applicable Standar",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/2d0b5541-043b-4efd-ba73-b82008be4c7e",
+      "isLive": true
+    },
+    {
+      "id": 1792190323,
+      "externalId": "637874f6-fe25-4171-ba5e-2ca0feffedcf",
+      "title": "Site Team Lead- GCC",
+      "company": "Jobgether Partners",
+      "country": "الخليج / الشرق الأوسط",
+      "region": "Sweden",
+      "location": "Sweden",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "general",
+      "age": "اليوم",
+      "publishedAt": "2026-12-21T06:59:21.105Z",
+      "skills": [
+        "Excel",
+        "Clinical",
+        "Research",
+        "Compliance",
+        "Operations"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Site Team Lead – GCC based in Sweden. The Site Team Lead will support the successful delivery of a new clinical research study spanning multiple European locations. You will coordinate site-level operations, guide research teams, and ensure study activities are conducted in line with approved protocols and regulatory standards. Working closely with Central Study Coordinators, Research Assistants, Sponsors, and other stakeholders, you will help maintain consistent execution across participating sites. The role combines operational oversight, quality assurance, stakeholder coordination, and study performance monitoring. You will proactively identify risks, address delivery challenges, and support teams in meeting critical milestones and timelines. This is an opportunity to contribute to an international research project while helping advance clinical study quality and operational excellence. Accountabilities:: As Site Team Lead, you will provide day-to-day coordination and oversight of clinical research activities, ensuring that participating sites have the guidance, resources, and communication needed to deliver study requirements effectively. You will work across research teams and external stakeholders to maintain quality, compliance, and progress throughout the project lifecycle. Provide daily guidance and operational support to research teams, ensuring they understand study responsibilities, protocols, and procedures. Support Central Study Coordinators and Research Assistants in planning, coordinating, and completing protocol-related activities. Oversee site-level study execution to ensure compliance with study requirements, timelines, and quality standards. Monitor study progress, identify potential risks, delays, and protocol deviations, and coordinate appropriate preventive or corrective actions. Support the timely completion of study milestones, deliverables, and operational objectives. Ensure clinical research activities comply with ICH-GCP guidelines, applicable regulatory requirements, and internal Standard Operating Procedures (SOPs). Provide guidance and training to research staff on study processes, research databases, and regulatory expectations. Identify gaps or deficiencies in study conduct and escalate concerns to the appropriate stakeholders. Support the preparation, maintenance, and organization of study documentation, training materials, and operational guidance. Serve as a key point of contact for assigned study activities, maintaining effective communication between research sites, Sponsors, CROs, and internal teams. Participate in study kick-off meetings, internal handovers, vendor meetings, and Sponsor teleconferences. Prepare accurate meeting minutes, document decisions, track action items, and ensure timely follow-up. Facilitate collaboration across European research sites to promote consistent study delivery and operational alignment. Support the implementation and maintenance of study tracking tools, operational metrics, and key performance indicators (KPIs). Monitor site performance, study progress, and completion of assigned activities. Identify opportunities to improve study processes, operational efficiency, and overall project delivery. Requirements: The ideal candidate is an experienced clinical research professional with a strong understanding of clinical trial operations, regulatory standards, and multi-site coordination. You should be highly organized, comfortable managing competing priorities, and able to communicate effectively with research teams and external stakeholders in an international environment. Previous experience in clinical research, clinical trial coordination, or site management, preferably within a multi-site or international study environment. Strong working knowledge of ICH-GCP guidelines, clinical research regulations, and applicable Standard",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/637874f6-fe25-4171-ba5e-2ca0feffedcf",
+      "isLive": true
+    },
     {
       "id": 3772915042,
       "externalId": "0389193d-2f49-45d2-8c02-186911688e78",
@@ -49,7 +197,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-18T14:30:13.171Z",
       "skills": [
         "Excel",
@@ -79,7 +227,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "healthcare",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-18T12:31:58.791Z",
       "skills": [
         "Excel",
@@ -108,7 +256,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-18T07:13:39.673Z",
       "skills": [
         "Finance",
@@ -137,7 +285,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-18T06:48:22.071Z",
       "skills": [
         "SAP",
@@ -451,7 +599,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-17T15:31:42.577Z",
       "skills": [
         "Excel",
@@ -480,7 +628,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-17T12:48:21.644Z",
       "skills": [
         "Excel",
@@ -510,7 +658,7 @@
       "minExp": 12,
       "maxExp": 15,
       "category": "legal",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-17T09:48:45.464Z",
       "skills": [
         "Audit",
@@ -539,7 +687,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-17T09:32:17.325Z",
       "skills": [
         "Excel",
@@ -569,7 +717,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-17T09:29:09.044Z",
       "skills": [
         "Excel",
@@ -599,7 +747,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "projects",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-17T09:24:15.448Z",
       "skills": [
         "Power BI",
@@ -628,7 +776,7 @@
       "minExp": 15,
       "maxExp": 23,
       "category": "operations",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-17T06:58:21.733Z",
       "skills": [
         "Excel",
@@ -656,7 +804,7 @@
       "minExp": 15,
       "maxExp": 23,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-17T06:51:20.210Z",
       "skills": [
         "Excel",
@@ -848,7 +996,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "sales",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-16T12:35:02.630Z",
       "skills": [
         "Excel",
@@ -879,7 +1027,7 @@
       "minExp": 15,
       "maxExp": 23,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-16T11:32:27.896Z",
       "skills": [
         "Sales",
@@ -906,7 +1054,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-16T10:47:32-05:00",
       "skills": [
         "Excel"
@@ -931,7 +1079,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-16T10:47:32-05:00",
       "skills": [
         "Excel"
@@ -956,7 +1104,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "security",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-16T10:46:56.839Z",
       "skills": [
         "Insurance",
@@ -982,7 +1130,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-16T10:00:28.709Z",
       "skills": [
         "Excel",
@@ -1011,7 +1159,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-16T06:57:30.579Z",
       "skills": [
         "Python",
@@ -1096,7 +1244,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "finance",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-15T13:47:58.614Z",
       "skills": [
         "React",
@@ -1126,7 +1274,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "finance",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-15T13:45:44.452Z",
       "skills": [
         "React",
@@ -1156,7 +1304,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "operations",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-15T13:21:28.910Z",
       "skills": [
         "React",
@@ -1185,7 +1333,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "operations",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-15T13:19:56.031Z",
       "skills": [
         "React",
@@ -1214,7 +1362,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-15T12:58:40.365Z",
       "skills": [
         "React",
@@ -1240,7 +1388,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-15T12:54:43.094Z",
       "skills": [
         "React",
@@ -1266,7 +1414,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-15T12:50:53.854Z",
       "skills": [
         "React",
@@ -1292,7 +1440,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-15T11:58:09.399Z",
       "skills": [
         "Accounting",
@@ -1323,7 +1471,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "administration",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-15T11:13:56.616Z",
       "skills": [
         "Excel",
@@ -1350,7 +1498,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "education",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-15T11:00:06.027Z",
       "skills": [
         "Insurance",
@@ -1378,7 +1526,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "education",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-15T10:59:31.601Z",
       "skills": [
         "Insurance",
@@ -1406,7 +1554,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "education",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-15T10:58:08.618Z",
       "skills": [
         "Insurance",
@@ -1434,7 +1582,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-15T10:47:07.269Z",
       "skills": [
         "Excel",
@@ -1461,7 +1609,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-15T10:46:22.081Z",
       "skills": [
         "Excel",
@@ -1488,7 +1636,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-15T10:44:55.459Z",
       "skills": [
         "Excel",
@@ -1515,7 +1663,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-15T10:17:38.363Z",
       "skills": [
         "Power BI",
@@ -1546,7 +1694,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-15T07:48:56.590Z",
       "skills": [
         "Excel",
@@ -2197,7 +2345,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T12:44:15.008Z",
       "skills": [
         "Excel",
@@ -2225,7 +2373,7 @@
       "minExp": 2,
       "maxExp": 3,
       "category": "sales",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T12:38:30.766Z",
       "skills": [
         "JavaScript",
@@ -2256,7 +2404,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T12:24:19.993Z",
       "skills": [
         "Excel",
@@ -2283,7 +2431,7 @@
       "minExp": 1,
       "maxExp": 2,
       "category": "administration",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T11:48:37.045Z",
       "skills": [
         "Excel",
@@ -2314,7 +2462,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T11:39:30.077Z",
       "skills": [
         "Teaching",
@@ -2340,7 +2488,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T11:38:03.792Z",
       "skills": [
         "Teaching",
@@ -2366,7 +2514,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T11:37:17.802Z",
       "skills": [
         "Teaching",
@@ -2392,7 +2540,7 @@
       "minExp": 2,
       "maxExp": 3,
       "category": "sales",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T11:36:03.001Z",
       "skills": [
         "Sales",
@@ -2418,7 +2566,7 @@
       "minExp": 2,
       "maxExp": 3,
       "category": "sales",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T11:35:27.284Z",
       "skills": [
         "Sales",
@@ -2444,7 +2592,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T11:23:22.400Z",
       "skills": [
         "Audit",
@@ -2475,7 +2623,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T11:22:44.009Z",
       "skills": [
         "Audit",
@@ -2506,7 +2654,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "finance",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T08:56:02.363Z",
       "skills": [
         "Power BI",
@@ -2537,7 +2685,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "finance",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T08:53:39.409Z",
       "skills": [
         "Power BI",
@@ -2568,7 +2716,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "finance",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T08:52:48.832Z",
       "skills": [
         "Power BI",
@@ -2599,7 +2747,7 @@
       "minExp": 3,
       "maxExp": 6,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T08:35:38.644Z",
       "skills": [
         "Excel",
@@ -2628,7 +2776,7 @@
       "minExp": 3,
       "maxExp": 6,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T08:34:53.240Z",
       "skills": [
         "Excel",
@@ -2657,7 +2805,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "sales",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T08:21:36.683Z",
       "skills": [
         "Excel",
@@ -2687,7 +2835,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "sales",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T08:18:34.351Z",
       "skills": [
         "Excel",
@@ -2717,7 +2865,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "sales",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T08:17:51.974Z",
       "skills": [
         "Excel",
@@ -2747,7 +2895,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-14T07:46:30.427Z",
       "skills": [
         "Excel",
@@ -2856,7 +3004,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 12 أيام",
+      "age": "منذ 13 أيام",
       "publishedAt": "2026-12-08T16:06:24.455Z",
       "skills": [
         "Education",
@@ -2884,7 +3032,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 12 أيام",
+      "age": "منذ 13 أيام",
       "publishedAt": "2026-12-08T15:44:36.807Z",
       "skills": [
         "Education",
@@ -2912,7 +3060,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 19 أيام",
+      "age": "منذ 20 أيام",
       "publishedAt": "2026-12-01T15:26:35.724Z",
       "skills": [
         "Excel",
@@ -2938,7 +3086,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 19 أيام",
+      "age": "منذ 20 أيام",
       "publishedAt": "2026-12-01T15:26:20.558Z",
       "skills": [
         "Sales"
@@ -2963,7 +3111,7 @@
       "minExp": 4,
       "maxExp": 6,
       "category": "marketing",
-      "age": "منذ 21 أيام",
+      "age": "منذ 22 أيام",
       "publishedAt": "2026-11-29T15:26:15.556Z",
       "skills": [
         "Excel",
@@ -2992,7 +3140,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 26 أيام",
+      "age": "منذ 27 أيام",
       "publishedAt": "2026-11-24T16:16:36.784Z",
       "skills": [
         "Excel",
@@ -3001,6 +3149,33 @@
       "description": "At Kpler, we are dedicated to helping our clients navigate complex markets with ease. By simplifying global trade information and providing valuable insights, we empower organisations to make informed decisions in commodities, energy, and maritime sectors. Since our founding in 2014, we have focused on delivering top-tier intelligence through user-friendly platforms. Our team of over 850 experts from 69 countries works tirelessly to transform intricate data into actionable strategies, ensuring our clients stay ahead in a dynamic market landscape. Join us to leverage cutting-edge innovation for impactful results and experience unparalleled support on your journey to success. About the role Join Kpler in Athens as an Account Manager for our SME maritime customers, owning a portfolio of 100 accounts, mostly in Greece with some across Europe and the UAE/Middle East, and growing it through renewals, upsell and targeted outreach. You will sell Kpler maritime solution to shipowners, operators, brokers, agents and service providers. Your territory is mostly Greek accounts, plus some European and UAE/Middle East accounts. All of your accounts are existing customers. Your growth comes from deepening usage and reaching out to their subsidiaries and new teams, which involves some cold calling. You will work with colleagues in global Sales, Product and our Market Analysts, and you will have direct access to decision-makers across the maritime industry. What you will do All of your accounts are existing customers, so your work is renewing and growing them, including reaching out to subsidiaries and new teams. Grow your accounts Own renewals, respond quickly and thoroughly to client requests, and make sure customers get real value from Kpler. Spot upsell and cross-sell opportunities, and take them through demo and negotiation to close. Run regular account reviews and track usage so you can see risk and untapped potential early. Expand around your accounts Reach sister companies, subsidiaries and adjacent businesses of your existing clients. Follow up on highly qualified SME opportunities and make targeted outbound calls to subsidiaries and new teams within your accounts. Run your territory Deliver against an annual growth quota, and close at or above it consistently. Keep forecasts accurate for any given month or year, and keep your accounts up to date in Salesforce. Partner with global Sales, Product and Market Analysts, and bring client feedback back into the product. What we are looking for We are looking for someone with 3 years plus in account management or sales who enjoys growing existing relationships and is comfortable opening new ones. You do not need to have worked in maritime already. You will have Experience in account management or B2B sales. Maritime or shipping experience is a plus; experience selling SaaS, workflow or other subscription-based products is also relevant. A track record of growing accounts through successful upsell or cross-sell, with clear examples of your impact. Fluency in English and Greek, as most accounts in the territory are Greek. Confidence initiating conversations and making outbound calls, including to customers’ subsidiaries and adjacent companies. Strong negotiation skills and the confidence to reach commercially sound outcomes. Excellent organisation and follow-through, with the ability to manage a high-volume account portfolio and renewals in a fast-changing environment. Flexibility to travel for customer visits, team meetings and occasional events.",
       "source": "Lever · Kpler",
       "externalUrl": "https://jobs.lever.co/kpler/9db34ae0-d835-4654-8f41-6ec5f6ea3e19",
+      "isLive": true
+    },
+    {
+      "id": 582306764,
+      "externalId": "992f65ba-ac91-44c1-b28e-5c4b25aa8813",
+      "title": "Inventory Management Specialist",
+      "company": "SOUM",
+      "country": "السعودية",
+      "region": "Riyadh",
+      "location": "الرياض",
+      "mode": "حضوري",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "operations",
+      "age": "منذ 29 أيام",
+      "publishedAt": "2026-11-22T11:45:42.017Z",
+      "skills": [
+        "Excel",
+        "Finance",
+        "Logistics"
+      ],
+      "description": "Job Responsibilities : Warehouse & Inventory Ownership Own the warehouse end to end: inbound receiving, put-away, storage, picking, packing, dispatch, and returns. Own inventory accuracy across a catalogue in the range of 5,000 to 10,000 SKUs, at item level. Design and maintain the bin, location, and labelling system so any unit can be found without searching for it. Maintain serial-level traceability where devices require it, so an individual unit can be traced through its full lifecycle. Segregate stock correctly by status and grade: sellable, awaiting refurbishment, in refurbishment, quarantined, and written off. Run cycle counts on a defined schedule, plus full physical counts, and reconcile against the system. Investigate every discrepancy to root cause and fix the process that caused it, rather than adjusting the record. Inbound & Outbound Flow Own receiving: verify quantities, condition, and documentation on every inbound shipment before it is accepted into stock. Ensure items move from receiving to sellable status within agreed timelines, and chase down anything that stalls. Own outbound accuracy and dispatch timelines, including picking accuracy and packing standards. Manage returns and reverse logistics: inspect, classify, restock, or route onward to refurbishment. Stock Health & Reporting Monitor stock aging and flag slow-moving and at-risk inventory early, with the data behind it. Track stock levels against demand so the business can see where it is short and where it is long. Produce regular inventory reporting: stock on hand, by status, by location, by age, and by category. Reconcile inventory with Finance, including cost and carrying value, and support the month-end close. Process, Systems & Controls Build and enforce warehouse SOPs, and make sure the team actually follows them every day. Own inventory controls: access, stock security, damage and shrinkage tracking, and write-off procedures. Drive improvements in the WMS or inventory system, and replace manual tracking with system-driven process. Identify bottlenecks in warehouse layout and workflow, and act on them. Team & Cross-Functional Work Supervise and develop the warehouse team, setting clear daily targets and holding the standard. Set the shift and coverage plan, and manage attendance and discipline on the floor. Work with Supply on intake, with Refurbishment on devices moving in and out of the facility, with Commercial on availability, and with Finance on valuation. Requirements & Experience: 4+ years in warehouse and inventory management, with full end-to-end ownership of a warehouse operation. Direct experience managing a catalogue of roughly 5,000 to 10,000 SKUs. This band matters: the discipline at this scale is different from a 1,000-SKU operation and different again from 100,000. Experience with non-perishable goods such as electronics, consumer goods, retail, or general merchandise. Proven ownership of inventory accuracy, with a track record of improving it and the numbers to show it. Hands-on experience with a WMS, ERP, or inventory management system, and strong Excel or Google Sheets skills. Experience supervising a warehouse team, including shift planning, attendance, and performance discipline. Methodical and reliable: this is an on-site operational role where consistent attendance and daily discipline are part of the job. Able to investigate a discrepancy properly and explain what caused it. Strong working English. Preferred Experience in e-commerce, marketplace, 3PL, fulfilment, or retail distribution. Experience with serialised inventory such as IMEI or serial-number tracking. Experience setting up a warehouse or implementing a WMS. Experience supporting Finance with inventory reconciliation and month-end close. Arabic language ability. KPIs: Inventory record accuracy against physical count. Cycle count completion against schedule. Inbound processing time: receipt to sellable status. Picking and dispatch accuracy. Stock shrinkage and dama",
+      "source": "Lever · SOUM",
+      "externalUrl": "https://jobs.lever.co/soum/992f65ba-ac91-44c1-b28e-5c4b25aa8813",
       "isLive": true
     },
     {
@@ -3046,7 +3221,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 32 أيام",
+      "age": "منذ 33 أيام",
       "publishedAt": "2026-11-18T16:10:01.940Z",
       "skills": [
         "SAP",
@@ -3077,7 +3252,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "technology",
-      "age": "منذ 34 أيام",
+      "age": "منذ 35 أيام",
       "publishedAt": "2026-11-16T14:55:16.967Z",
       "skills": [
         "Excel"
@@ -3102,7 +3277,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 38 أيام",
+      "age": "منذ 39 أيام",
       "publishedAt": "2026-11-12T11:01:45.581Z",
       "skills": [
         "Sales",
@@ -3130,7 +3305,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 40 أيام",
+      "age": "منذ 41 أيام",
       "publishedAt": "2026-11-10T09:37:49-05:00",
       "skills": [
         "Excel",
@@ -3156,7 +3331,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 40 أيام",
+      "age": "منذ 41 أيام",
       "publishedAt": "2026-11-10T09:37:49-05:00",
       "skills": [
         "Excel",
@@ -3182,7 +3357,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 44 أيام",
+      "age": "منذ 45 أيام",
       "publishedAt": "2026-11-06T11:47:12.630Z",
       "skills": [
         "Sales"
@@ -3262,7 +3437,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 52 أيام",
+      "age": "منذ 53 أيام",
       "publishedAt": "2026-10-29T15:45:59.006Z",
       "skills": [
         "SAP",
@@ -3292,7 +3467,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 52 أيام",
+      "age": "منذ 53 أيام",
       "publishedAt": "2026-10-29T10:50:46.515Z",
       "skills": [
         "Sales",
@@ -3318,7 +3493,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 53 أيام",
+      "age": "منذ 54 أيام",
       "publishedAt": "2026-10-28T10:00:42.776Z",
       "skills": [
         "Finance",
@@ -3346,7 +3521,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "technology",
-      "age": "منذ 67 أيام",
+      "age": "منذ 68 أيام",
       "publishedAt": "2026-10-14T06:30:36.925Z",
       "skills": [
         "SQL",
@@ -3377,7 +3552,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 69 أيام",
+      "age": "منذ 70 أيام",
       "publishedAt": "2026-10-12T12:22:58.148Z",
       "skills": [
         "Excel",
@@ -3406,7 +3581,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 73 أيام",
+      "age": "منذ 74 أيام",
       "publishedAt": "2026-10-08T13:58:08.204Z",
       "skills": [
         "SAP",
@@ -3437,7 +3612,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 73 أيام",
+      "age": "منذ 74 أيام",
       "publishedAt": "2026-10-08T13:52:32.927Z",
       "skills": [
         "SAP",
@@ -3468,7 +3643,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 73 أيام",
+      "age": "منذ 74 أيام",
       "publishedAt": "2026-10-08T13:36:09.377Z",
       "skills": [
         "Audit",
@@ -3497,7 +3672,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 73 أيام",
+      "age": "منذ 74 أيام",
       "publishedAt": "2026-10-08T11:51:46.180Z",
       "skills": [
         "SAP",
@@ -3511,35 +3686,6 @@
       "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over 500,000 linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by seven ISO certifications. Welo Global’s five brands—Welocalize (multilingual content and localization services for global enterprises), Park IP (intellectual property and patent translation services for law firms and corporate legal teams), Welo Life Sciences (regulated language and compliance-aligned content solutions for pharmaceutical, biotech, and medical device organizations), Adapt (multilingual performance-led digital marketing agency), and Welo Data (multilingual data generation, evaluation, and human data infrastructure for AI systems)—serve distinct customer segments with purpose-built expertise, fit-for-purpose solutions, and supporting technology. weloglobal.com The Role We are seeking an experienced English into Armenian Review Lead to serve as the language quality owner and primary client-facing linguistic expert for a leading global technology client. You will own the locale’s interpretation of the client’s quality standards and make sure that the Post-Editing Lead, Post Editors, and Reviewers all work to the same shared understanding of “good”. You will be the main point of contact for the client’s Language Manager on quality discussions, arbitration, and escalations, and you will drive consistency, quality governance, and continuous improvement across UI, marketing, product, informational, legal, and support content. Project Details - Location: Remote (based in one of the approved countries below) - Expected volume: Approximately 24 hours per month - Employment type: Freelance / Independent Contract - Task type: Language Lead Support - Content types: UI, Marketing, Informational, Legal, Product, Support - Language pair: English into Armenian What You Will Do -Analyse requirements: Review every style guide and glossary update, assess which quality categories and content types it affects, and record the changes. Track what the client’s Language Manager actually corrects and says in calibration and quality calls, not only what is written down. -Relay expectations: Run regular alignment roundtables with the language community and publish a structured monthly quality digest covering performance, priority improvement areas, style guide updates, and notable errors and arbitration outcomes. -Manage review quality actively: Coach Reviewers one-to-one using specific examples, run shadowing sessions, and deliver training built from real alignment data. -Improve the standard: Turn recurring justification patterns into well-reasoned style guide proposals, and share cross-locale patterns with the Welocalize Quality Manager. -Maintain alignment with the client: Treat Language Manager decisions as the standard, raise concerns with evidence at the right forum, and aim for fewer surprises over time. What You Will Own -The locale’s review service score, including RQE audit and alignment performance -The community’s shared understanding of quality -The integrity of the arbitration record, ensuring that every arbitration sent to the client is valid and well-evidenced -The working relationship with the client’s Language Manager, including clarifications, escalations, and expectation tracking Requirements - Experience: 3 to 5+ years in Localization Quality Assurance (LQA), Senior Language Lead, or Quality Governance roles - Client and stakeholder management: Direct experience as the primary point of contact for client Language Managers, managing formal arbitration or escalation processes, and facilitating conflict resolution - Quality audit frameworks: Deep, practical experience with localization evaluation frameworks, including RQE, LQE, error rubrics, and severity mapping - Style",
       "source": "Lever · Welo Data",
       "externalUrl": "https://jobs.lever.co/weloglobal/16eff280-4586-4767-aedc-235217abf2d8",
-      "isLive": true
-    },
-    {
-      "id": 2139688616,
-      "externalId": "56d524be-3d3b-4d8c-8276-9fc91205a416",
-      "title": "Operations Manager – Cars",
-      "company": "SOUM",
-      "country": "السعودية",
-      "region": "Riyadh",
-      "location": "الرياض",
-      "mode": "حضوري",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "operations",
-      "age": "منذ 77 أيام",
-      "publishedAt": "2026-10-04T20:56:32.354Z",
-      "skills": [
-        "Finance",
-        "Sales",
-        "Operations",
-        "Logistics",
-        "Leadership"
-      ],
-      "description": "Role & Responsibilities:: Operational Ownership Own the end-to-end operational car journey and ensure smooth execution across all stages. Ensure clear ownership, processes, and escalation paths across the operation. Manage and resolve operational escalations and critical issues. Ensure operational capacity is aligned with business growth and demand. Team Leadership Lead and manage the Cars Operations team across different functions and locations. Develop the team, set clear expectations, and build capability across the operation. Performance & Process Improvement Set and monitor operational KPIs, SLAs, productivity, and quality standards. Identify operational bottlenecks and implement process improvements. Continuously improve efficiency, turnaround time, quality, and customer experience. Reporting & Cross-Functional Collaboration Monitor operational performance and provide regular reporting and insights. Coordinate closely with Sales, Supply, Data, Finance, and other relevant teams. Requirements & Experience:: Strong experience in operations management, preferably within automotive, marketplace, logistics, or a similar fast-paced environment. Proven experience managing and developing operational teams. Ability to build, improve, and scale operational processes. Strong problem-solving and decision-making skills. Data-driven, with a good understanding of operational KPIs and performance management. Strong stakeholder management and cross-functional collaboration skills. Fluent in Arabic and English. Preferred Automotive industry experience.",
-      "source": "Lever · SOUM",
-      "externalUrl": "https://jobs.lever.co/soum/56d524be-3d3b-4d8c-8276-9fc91205a416",
       "isLive": true
     },
     {
@@ -3557,7 +3703,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 79 أيام",
+      "age": "منذ 80 أيام",
       "publishedAt": "2026-10-02T11:45:47.851Z",
       "skills": [
         "Excel",
@@ -3583,7 +3729,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 87 أيام",
+      "age": "منذ 88 أيام",
       "publishedAt": "2026-09-24T09:23:39.128Z",
       "skills": [
         "Content"
@@ -3608,7 +3754,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 87 أيام",
+      "age": "منذ 88 أيام",
       "publishedAt": "2026-09-24T09:19:29.053Z",
       "skills": [
         "Content"
@@ -3709,7 +3855,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 90 أيام",
+      "age": "منذ 91 أيام",
       "publishedAt": "2026-09-21T12:10:38.082Z",
       "skills": [
         "Excel",
@@ -3719,6 +3865,35 @@
       "description": "We are looking for AI Business Conversation Analysts to support the development and improvement of AI models in Saudi Arabic (Najran ). Job Type: Freelance Location: Work from home Work Schedule: Part-time - 10+ hours per week. Flexible - work whenever you want. Start Date: Immediately Duration: TBC Rate: 15 USD/Hour Help Shape the Future of AI Are you a business professional, analyst, researcher, finance professional, or someone with a strong analytical background and excellent writing skills? Are you interested in helping shape the development of today’s AI models? What You’ll Do Review a scenario and identify the information or outcome to be explored. Have a written 10–15-turn conversation with AI, progressively developing the topic. Work on topics such as financial analysis, business reporting, research/policy evaluation, and data-driven decision support. Conduct conversations in English and Saudi Arabic (Najran) while maintaining logical flow and professional communication. What we’re looking for: Native-level speaker of Saudi Arabic (Najran ). Good command of English to understand project instructions and communicate effectively. Strong analytical and business mindset. Excellent written communication skills. Professional background in areas such as business/data analysis, finance, research, STEM, or technical writing is preferred. Ability to reason through scenarios and maintain logical, realistic conversations. Ability to work independently and follow detailed instructions. What We Offer Flexible schedule Opportunity to earn extra income Timely payments Remote work The opportunity to contribute to the development of AI",
       "source": "Lever · RWS",
       "externalUrl": "https://jobs.lever.co/rws/11d15836-0078-4acb-9ce5-fc0fe3f4809a",
+      "isLive": true
+    },
+    {
+      "id": 2759504580,
+      "externalId": "74c33a93-99f0-4df8-b6a1-2850c9391478",
+      "title": "Operations Manager – Cars",
+      "company": "SOUM",
+      "country": "السعودية",
+      "region": "Riyadh",
+      "location": "الرياض",
+      "mode": "حضوري",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "operations",
+      "age": "منذ 97 أيام",
+      "publishedAt": "2026-09-15T08:48:16.824Z",
+      "skills": [
+        "Finance",
+        "Sales",
+        "Operations",
+        "Logistics",
+        "Leadership"
+      ],
+      "description": "Role & Responsibilities:: Operational Ownership Own the end-to-end operational car journey and ensure smooth execution across all stages. Ensure clear ownership, processes, and escalation paths across the operation. Manage and resolve operational escalations and critical issues. Ensure operational capacity is aligned with business growth and demand. Team Leadership Lead and manage the Cars Operations team across different functions and locations. Develop the team, set clear expectations, and build capability across the operation. Performance & Process Improvement Set and monitor operational KPIs, SLAs, productivity, and quality standards. Identify operational bottlenecks and implement process improvements. Continuously improve efficiency, turnaround time, quality, and customer experience. Reporting & Cross-Functional Collaboration Monitor operational performance and provide regular reporting and insights. Coordinate closely with Sales, Supply, Data, Finance, and other relevant teams. Requirements & Experience:: Strong experience in operations management, preferably within automotive, marketplace, logistics, or a similar fast-paced environment. Proven experience managing and developing operational teams. Ability to build, improve, and scale operational processes. Strong problem-solving and decision-making skills. Data-driven, with a good understanding of operational KPIs and performance management. Strong stakeholder management and cross-functional collaboration skills. Fluent in Arabic and English. Preferred Automotive industry experience",
+      "source": "Lever · SOUM",
+      "externalUrl": "https://jobs.lever.co/soum/74c33a93-99f0-4df8-b6a1-2850c9391478",
       "isLive": true
     },
     {
@@ -3763,7 +3938,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "sales",
-      "age": "منذ 102 أيام",
+      "age": "منذ 103 أيام",
       "publishedAt": "2026-09-09T11:39:00.380Z",
       "skills": [
         "Excel",
@@ -3794,7 +3969,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 109 أيام",
+      "age": "منذ 110 أيام",
       "publishedAt": "2026-09-02T12:36:44.958Z",
       "skills": [
         "Excel",
@@ -3822,7 +3997,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 110 أيام",
+      "age": "منذ 111 أيام",
       "publishedAt": "2026-09-01T14:12:37.987Z",
       "skills": [
         "Research",
@@ -3850,7 +4025,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 110 أيام",
+      "age": "منذ 111 أيام",
       "publishedAt": "2026-09-01T14:08:50.668Z",
       "skills": [
         "Research",
@@ -3878,7 +4053,7 @@
       "minExp": 6,
       "maxExp": 14,
       "category": "finance",
-      "age": "منذ 110 أيام",
+      "age": "منذ 111 أيام",
       "publishedAt": "2026-09-01T07:45:14.868Z",
       "skills": [
         "Excel",
@@ -3908,7 +4083,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 117 أيام",
+      "age": "منذ 118 أيام",
       "publishedAt": "2026-08-25T11:15:50.932Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -3933,7 +4108,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 123 أيام",
+      "age": "منذ 124 أيام",
       "publishedAt": "2026-08-19T09:20:20.297Z",
       "skills": [
         "Excel",
@@ -3963,7 +4138,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 124 أيام",
+      "age": "منذ 125 أيام",
       "publishedAt": "2026-08-18T08:10:56.768Z",
       "skills": [
         "SAP",
@@ -3990,7 +4165,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 129 أيام",
+      "age": "منذ 130 أيام",
       "publishedAt": "2026-08-13T12:01:07.661Z",
       "skills": [
         "Operations"
@@ -4015,7 +4190,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 139 أيام",
+      "age": "منذ 140 أيام",
       "publishedAt": "2026-08-03T11:28:28.426Z",
       "skills": [
         "Operations",
@@ -4041,7 +4216,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 139 أيام",
+      "age": "منذ 140 أيام",
       "publishedAt": "2026-08-03T11:24:13.619Z",
       "skills": [
         "React",
@@ -4081,34 +4256,6 @@
       "isLive": true
     },
     {
-      "id": 1507101770,
-      "externalId": "f4d4d711-de35-4c95-9bc3-02f787171a31",
-      "title": "Key Accounts Manager",
-      "company": "SOUM",
-      "country": "السعودية",
-      "region": "Riyadh",
-      "location": "الرياض",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 5,
-      "maxExp": 13,
-      "category": "general",
-      "age": "منذ 154 أيام",
-      "publishedAt": "2026-07-19T14:35:06.019Z",
-      "skills": [
-        "Finance",
-        "Operations",
-        "Procurement",
-        "Logistics"
-      ],
-      "description": "About Soum: Soum is a fast-growing B2C marketplace based in Riyadh, connecting buyers and sellers of used electronics and used cars across Saudi Arabia. Built on trust, speed, and a strong sense of ownership, our commercial team is central to how we grow revenue and deepen relationships with the buyers who purchase from us at scale. About the Role: We're hiring a Key Account Manager to own and grow relationships with our buyer accounts — including buyers purchasing products from Soum in bulk. You'll be the primary point of contact for these accounts, responsible for their satisfaction, retention, and growth, while coordinating closely with internal teams to deliver a seamless buying experience. This is a commercial, buyer-facing role. It is not a procurement, sourcing, vendor management, or operations position — you will be developing and managing the accounts that buy from us, not the vendors or supply chain that feed us. Key Responsibilities: • Develop and manage a portfolio of buyer/client accounts, acting as the primary point of contact for buyers purchasing products from Soum. • Build and maintain strong, long-term relationships with key accounts, understanding their needs and purchasing patterns. • Drive account growth by developing new accounts and identifying upsell and expansion opportunities within existing ones. • Own retention and customer satisfaction, proactively addressing account needs before they become issues. • Coordinate with internal teams (operations, logistics, finance, and product) to ensure a smooth, reliable experience for buyers from order to delivery. • Track account performance and health, reporting regularly on growth, retention, and satisfaction metrics. • Identify and onboard new bulk/large-scale buyers to expand Soum's commercial buyer base. Qualifications: Required: • 5 years of experience in Key Account Management, Account Management, or Client/Customer Success in a commercial, buyer-facing capacity. • A track record of developing and managing buyer/client relationships — not vendor, supplier, or procurement relationships. • Strong relationship-building and communication skills, with the ability to act as a trusted point of contact for clients. • Experience coordinating cross-functionally with internal teams to resolve issues and improve the customer experience. • Proven ability to drive account growth, retention, and customer satisfaction against clear targets. • Comfort working with data to track account health, growth, and retention. • Fluent in Arabic and English. Good to Have: • Existing relationships with large-scale, second-hand electronics buyers who purchase in bulk. • Experience managing accounts that purchase at scale (bulk/wholesale) rather than individual retail buyers. • Familiarity with the resale, refurbished electronics, or B2B wholesale/marketplace industry. • Experience using a CRM to manage pipeline, account health, and reporting.",
-      "source": "Lever · SOUM",
-      "externalUrl": "https://jobs.lever.co/soum/f4d4d711-de35-4c95-9bc3-02f787171a31",
-      "isLive": true
-    },
-    {
       "id": 331827458,
       "externalId": "9d5ee157-58e0-4f37-9fb6-fc35da420aee",
       "title": "Data Annotation Project Manager",
@@ -4123,7 +4270,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 157 أيام",
+      "age": "منذ 158 أيام",
       "publishedAt": "2026-07-16T12:44:59.788Z",
       "skills": [
         "Content",
@@ -4132,33 +4279,6 @@
       "description": "About Welocalize Welocalize, a Welo Global brand, serves localization teams through AI-enabled multilingual content solutions that enable enterprises to operate and scale globally. Welocalize combines AI, automation, and human expertise to support enterprises in more than 300 languages, enabling accurate, culturally aligned, and compliant multilingual content at scale. Welocalize’s Opal Platform comprises patented technology designed to automate multilingual content and improve workflow performance for enterprises. Opal functions as an agentic system that orchestrates AI, automation, and human expertise to coordinate content workflows across the lifecycle, improving speed, scalability, and operational control for global enterprises. These solutions operate within a secure and compliant environment supported by seven ISO certifications. Welocalize is headquartered in New York with offices worldwide. welocalize.com 6 months contract ROLE OVERVIEW Welocalize is seeking a Multilingual Data Annotation Project Manager for an initial 6-months contract to join our global localization delivery team. In this role, you will lead the execution, validation, and delivery of high-volume multilingual localization and quality assurance (LQA) projects for our enterprise clients. You will act as the key operational bridge between client-side teams, in-country linguistic reviewers, translation vendors, and internal talent communities to ensure multilingual assets are culturally aligned, linguistically flawless, and delivered on schedule. MAIN RESPONSIBILITIES Manage end-to-end AI data & localization projects, including scope planning, resource allocation, schedule tracking, and final delivery of multilingual content. Prepare comprehensive project briefs, handoff packages, linguistic quality guidelines, and progress trackers for global teams. Coordinate and onboard in-country reviewers, freelance linguists, subject matter experts (SMEs), and translation/AI Data vendors. Partner with Quality Specialists to operationalize Linguistic Quality Assurance (LQA) frameworks, scorecards, error typologies, and evaluation rubrics. Monitor project financials, budgets, and operational margins to ensure service delivery aligns with established KPIs. Run quality checks, facilitate reviewer calibration sessions, and manage feedback loops to resolve linguistic differences and improve output consistency. Support client relationship management by serving as a primary operational contact, proactively managing project risks, and quickly addressing delivery blockers. JOB REQUIREMENTS Proven project management experience in a fast-paced, client-centric environment within the localization or AI Data industry. Deep understanding of localization & data annotation lifecycles, internationalization (i18n) readiness, and translation quality evaluation (TQE) processes. Practical experience working with Translation Management Systems (TMS), Computer-Assisted Translation (CAT) tools (such as Smartling, Phrase, XTM, or Crowdin) and Data Annotation platforms. Strong capability in coordinating virtual, diverse teams of linguists and localization vendors across multiple global time zones. Solid experience managing project budgets, scope-of-work changes, and financial tracking systems. Experience utilizing bug-tracking and project management systems (such as Jira and Confluence) to track linguistic errors, validation feedback, and project tasks. OTHER SKILLS",
       "source": "Lever · Welo Data",
       "externalUrl": "https://jobs.lever.co/weloglobal/9d5ee157-58e0-4f37-9fb6-fc35da420aee",
-      "isLive": true
-    },
-    {
-      "id": 4141976437,
-      "externalId": "233186f4-6c05-4071-9021-0e4eb309481a",
-      "title": "Operations Manager — Electronics Vertical",
-      "company": "SOUM",
-      "country": "السعودية",
-      "region": "Riyadh",
-      "location": "الرياض",
-      "mode": "حضوري",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 4,
-      "maxExp": 5,
-      "category": "operations",
-      "age": "منذ 158 أيام",
-      "publishedAt": "2026-07-15T20:43:54.041Z",
-      "skills": [
-        "Operations",
-        "Logistics",
-        "Leadership"
-      ],
-      "description": "About Soum Soum is Saudi Arabia's leading B2C marketplace for used electronics and used cars. In five years, we have grown into a trusted platform for buyers and sellers across the Kingdom, combining rigorous quality standards with a technology-first approach. We are now scaling our electronics vertical significantly, and we are looking for an exceptional Operations Manager to lead that growth. Job Overview This is a high-ownership, high-impact role at the heart of Soum's electronics business. You will be responsible for building, scaling, and continuously improving end-to-end operations — from inbound inventory and quality control through to last-mile delivery and customer fulfilment. You will set the operational tempo, define the standards, and hold the line on execution. We are looking for someone who approaches operations with the same precision, discipline, and conviction that defines world-class execution. You are the kind of person who knows exactly what is happening in your domain at any given moment — not because you micromanage, but because you build systems and teams that give you full visibility and control. You take ownership completely, act decisively, and drive results without needing to be pushed. What You Will Do: Build and Scale Operations Design, launch, and scale operational processes for the electronics vertical from the ground up or take existing operations to a significantly higher level of performance. Establish standard operating procedures, performance benchmarks, and quality frameworks that can sustain rapid growth. Oversee the full operational lifecycle — inventory management, warehousing, quality inspection, dispatch, and last-mile delivery. Drive Performance Through Data Own the analytics layer of operations: define the KPIs that matter, build dashboards, and use data daily to diagnose problems and make decisions. Apply quantitative thinking to identify bottlenecks, forecast demand, optimise capacity, and allocate resources effectively. Build a culture where decisions are evidence-based and gut feelings are validated with numbers. Lead with Technology and AI Actively identify and integrate AI tools and automation into operational workflows to increase speed, accuracy, and team output. Stay at the frontier of how technology is changing operations and bring that knowledge into Soum before it becomes standard practice. Champion the use of modern tooling across your team — from warehouse management systems to AI-assisted process design. Project Management and Execution Manage multiple operational projects simultaneously with complete discipline — clear plans, defined milestones, tracked progress, and zero tolerance for ambiguity. Anticipate risks before they become problems and have contingency plans ready. Drive cross-functional alignment with Product, Tech, Commercial, and Customer Experience teams to deliver on shared goals. Team Leadership Build, develop, and lead an operations team — setting high standards, providing clear direction, and holding people accountable. Create an environment where the team understands exactly what is expected, has the tools to deliver, and is developed continuously. What We Are Looking For: Experience and Background 4–5+ years of progressive operations experience, ideally in e-commerce, last-mile delivery, logistics, or a related high-throughput environment. Demonstrated track record of building large-scale operations from scratch or scaling them significantly — not just maintaining them. Fluency in Arabic is mandatory. Strong English is required for cross-functional and technical work. Familiarity with the Saudi market and its operational dynamics is strongly preferred. Analytical and Technical Skills Deeply quantitative — you are comfortable with data, use it to guide every major decision, and can build or interpret analytical models. Genuinely excited about AI — you follow developments in the space, experiment with new tools proactively, and find ways to apply them",
-      "source": "Lever · SOUM",
-      "externalUrl": "https://jobs.lever.co/soum/233186f4-6c05-4071-9021-0e4eb309481a",
       "isLive": true
     },
     {
@@ -4202,7 +4322,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "translation",
-      "age": "منذ 165 أيام",
+      "age": "منذ 166 أيام",
       "publishedAt": "2026-07-08T12:41:35.292Z",
       "skills": [
         "Excel",
@@ -4230,7 +4350,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 166 أيام",
+      "age": "منذ 167 أيام",
       "publishedAt": "2026-07-07T09:06:51.302Z",
       "skills": [
         "Content",
@@ -4312,7 +4432,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 258 أيام",
+      "age": "منذ 259 أيام",
       "publishedAt": "2026-04-06T09:05:43.236Z",
       "skills": [
         "Audit",
@@ -4343,7 +4463,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 263 أيام",
+      "age": "منذ 264 أيام",
       "publishedAt": "2026-04-01T13:34:53.536Z",
       "skills": [
         "Research",
@@ -4385,33 +4505,6 @@
       "isLive": true
     },
     {
-      "id": 475318728,
-      "externalId": "c10a07f5-dac9-441d-8e23-2baae0b3f858",
-      "title": "Information Security Officer",
-      "company": "SOUM",
-      "country": "السعودية",
-      "region": "Riyadh",
-      "location": "الرياض",
-      "mode": "حضوري",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 3,
-      "maxExp": 4,
-      "category": "security",
-      "age": "منذ 518 أيام",
-      "publishedAt": "2025-07-20T16:56:05.026Z",
-      "skills": [
-        "Audit",
-        "Compliance",
-        "Operations"
-      ],
-      "description": "Work Week: Sunday - Thursday Work Timings: 9 AM - 6 PM (Saudi Arabian Time Zone) About Us: Soum is on a mission to revolutionize e-commerce in the MENA region and beyond by building the most convenient and trustworthy re-commerce marketplace in the region. We're reshaping how C2C marketplaces operate, making buying and selling second-hand products seamless and reliable. Since our launch in July 2021, Soum has become one of the fastest-growing startups in the region, achieving rapid expansion in both our team and product offerings. In recognition of our impact and growth, we were proudly named one of the Top 10 LinkedIn Startups in Saudi Arabia for 2024. Job Summary: We are looking for a virtual cybersecurity or compliance expert to guide our security posture, particularly as we move into regulated spaces like auto-financing. The role is ideal for someone with extensive regulatory familiarity and previous experience operating in a strategic advisory capacity. Key Responsibilities : Lead compliance audits aligned with KSA regulations , especially SAMA frameworks Review and implement data security strategies across departments Support regulatory submissions and responses for fintech operations Oversee documentation and data protection practices Coordinate with product and legal teams to maintain standards Ideal Profile: Saudi national 3-4 years experience Deep understanding of SAMA regulatory requirements and KSA cybersecurity law Experience operating through or with an agency setup (ideal) Familiarity with ISO 27001, NIST, SOC 2 compliance standards Ability to lead cross-functional audit and compliance efforts across departments",
-      "source": "Lever · SOUM",
-      "externalUrl": "https://jobs.lever.co/soum/c10a07f5-dac9-441d-8e23-2baae0b3f858",
-      "isLive": true
-    },
-    {
       "id": 2399148081,
       "externalId": "79e7ba24-048a-4b7e-ba0c-91f42906ec89",
       "title": "AI Trainers Network - Romanian",
@@ -4426,7 +4519,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "education",
-      "age": "منذ 569 أيام",
+      "age": "منذ 570 أيام",
       "publishedAt": "2025-05-30T14:36:01.234Z",
       "skills": [
         "Content"
@@ -4451,7 +4544,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 580 أيام",
+      "age": "منذ 581 أيام",
       "publishedAt": "2025-05-19T10:42:08.469Z",
       "skills": [
         "Excel",
@@ -4481,7 +4574,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 586 أيام",
+      "age": "منذ 587 أيام",
       "publishedAt": "2025-05-13T10:50:29.522Z",
       "skills": [
         "Customer Service",
@@ -4535,7 +4628,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 906 أيام",
+      "age": "منذ 907 أيام",
       "publishedAt": "2024-06-27T12:18:56.852Z",
       "skills": [
         "Finance",
@@ -4565,7 +4658,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 942 أيام",
+      "age": "منذ 943 أيام",
       "publishedAt": "2024-05-22T12:17:49.028Z",
       "skills": [
         "Excel",
