@@ -1,8 +1,152 @@
 {
-  "generatedAt": "2026-12-22T03:56:26.423Z",
-  "total": 134,
+  "generatedAt": "2026-12-22T11:38:47.072Z",
+  "total": 138,
   "feeds": 13,
   "jobs": [
+    {
+      "id": 1614071034,
+      "externalId": "728a9192-7cdf-4538-9172-ed4a5c64d4dc",
+      "title": "English to Romanian Automotive Linguist",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "translation",
+      "age": "اليوم",
+      "publishedAt": "2026-12-22T10:02:09.545Z",
+      "skills": [
+        "Excel",
+        "Research",
+        "Content",
+        "Compliance",
+        "Translation"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an English to Romanian Automotive Linguist based in Romania. We are seeking an experienced Romanian linguist to support an ongoing automotive translation and copy-editing project. This freelance opportunity focuses on translating specialized technical content from British English into Romanian, covering trucks, buses, automotive components, engines, and modern vehicle technologies. You will play a key role in ensuring linguistic precision, technical accuracy, and terminology consistency across specialized documentation. Working independently in a remote international environment, you will collaborate with project stakeholders and manage regular translation assignments. The role offers the opportunity to contribute to technically challenging automotive content while building a potentially long-term professional partnership. Accountabilities: Translate technical automotive content from British English into Romanian, ensuring linguistic accuracy, clarity, and technical relevance. Review and copy-edit existing Romanian translations to improve fluency, grammar, terminology consistency, and compliance with project-specific style guidelines. Ensure translations accurately reflect the meaning of source materials, technical specifications, and automotive concepts. Maintain consistent terminology across all assigned documents, particularly regarding trucks, buses, components, engines, motors, and vehicle technologies. Research and validate specialized terminology using reliable automotive and technical resources. Perform linguistic quality assurance, identifying and correcting spelling, punctuation, grammatical, stylistic, and terminology-related issues. Use XTM/Phrase and other computer-assisted translation tools to manage assignments, terminology databases, and project records. Collaborate with project stakeholders, communicate proactively, and raise linguistic or technical queries whenever clarification is needed. Organize workloads independently, remain responsive to project communications, and consistently deliver assignments within agreed deadlines. Requirements Native-level proficiency in Romanian and excellent command of British English. At least 3 years of professional experience in translation and copy-editing. Demonstrated experience translating and reviewing technical or automotive-related documentation. Strong knowledge of Romanian technical terminology, language conventions, and translation standards. Specialized understanding of automotive terminology, particularly trucks, buses, vehicle components, engines, motors, and related technologies. Ability to interpret and accurately translate technical specifications, vehicle systems, driving assistance technologies, and Human-Machine Interface (HMI) content. Experience with terminology management tools and databases, with knowledge of XTM strongly preferred. Familiarity with Phrase and other CAT tools; candidates without previous XTM experience should demonstrate willingness and ability to learn the platform quickly. Good knowledge of database management, data entry, and file organization. Familiarity with Track Changes and Jira is an advantage. Exceptional attention to detail, analytical thinking, and a strong commitment to linguistic and technical quality. Ability to work independently, manage priorities, and maintain consistent availability. Excellent written and verbal communication skills, with a proactive and reliable approach to collaboration. A bachelor's degree in Linguistics, Translation Studies, Terminology Management, or a related discipline is preferred; a master's degree is an additional advantage. Previous experience working with automotive manufacturers, truck and bus manufacturers, automotive suppliers, or technical documentation providers is beneficial. Familiarity with automotive engineering concepts, technical specifications, and s",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/728a9192-7cdf-4538-9172-ed4a5c64d4dc",
+      "isLive": true
+    },
+    {
+      "id": 355391811,
+      "externalId": "23ac6bb4-90fb-4f94-91d5-ea92c44f2903",
+      "title": "Senior SQL Server Database Consultant",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "technology",
+      "age": "اليوم",
+      "publishedAt": "2026-12-22T09:12:40.145Z",
+      "skills": [
+        "SQL",
+        "Power BI",
+        "Excel",
+        "Administration"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior SQL Server Database Consultant based in Romania. As a Senior SQL Server Database Consultant, you will play a key role in delivering reliable, high-performing database solutions for a diverse portfolio of clients. You will work with Microsoft SQL Server technologies to design, implement, administer, and optimize complex database environments. Collaborating with experienced technical teams, you will help organizations strengthen their data infrastructure, improve operational efficiency, and maintain business continuity. The role combines hands-on database administration, troubleshooting, performance optimization, and cloud technology expertise. You will also advise clients on technical best practices while contributing to innovative projects and continuous service improvements. Accountabilities: Coordinate, analyze, design, implement, and administer IT solutions built on Microsoft's Data Platform, ensuring reliability, scalability, and performance. Configure, maintain, and optimize SQL Server database environments while recommending best practices to improve operational processes and service delivery. Manage database backup procedures, recovery strategies, disaster recovery plans, and high-availability solutions to ensure business continuity. Monitor database systems through proactive daily checks, respond to alerts, investigate incidents, and resolve operational and performance-related issues. Support SQL Server database services, including replication, log shipping, mirroring, clustering, and Always On Availability Groups. Communicate technical updates, project progress, and planned activities clearly to clients and internal stakeholders. Deliver technical training sessions and share knowledge with customers and colleagues through presentations and documentation. Participate in an on-call rotation to provide operational support and maintain service reliability. Contribute to technical project roadmaps, cloud initiatives, and continuous improvements across database and application infrastructure. Requirements Demonstrated experience installing, configuring, upgrading, and administering Microsoft SQL Server databases, including migrations from older versions such as SQL Server 2008 through newer releases. Strong expertise in SQL Server administration, including server and database storage management, database configuration, and third-party management tools. Proven experience in database performance tuning, query optimization, and advanced T-SQL scripting. Hands-on knowledge of backup and recovery strategies, replication, log shipping, database mirroring, clustering, and Always On Availability Groups. Experience with SQL Server Reporting Services (SSRS), SQL Server Integration Services (SSIS), Power BI, and business intelligence environments. Familiarity with SQL Server Analysis Services (SSAS), including cube support, ETL processes, and data warehouse environments. Ability to develop and maintain scripts, stored procedures, functions, and monitoring solutions for database systems. Experience with VS Code and GitHub integration; knowledge of PowerShell and automation tools is an advantage. Understanding of cloud platforms such as Microsoft Azure, AWS, and Google Cloud, including cloud administration, solution development, and database migration projects. Awareness of software development methodologies, including Agile and Waterfall, as well as project management fundamentals. Ability to lead and design technical project roadmaps in collaboration with clients and internal teams. Experience working directly with external customers, maintaining service quality, managing expectations, and prioritizing business needs. Strong written and verbal communication skills, with the ability to deliver technical presentations, write white papers, and contribute to professional publications. Excellent analytica",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/23ac6bb4-90fb-4f94-91d5-ea92c44f2903",
+      "isLive": true
+    },
+    {
+      "id": 1509259608,
+      "externalId": "63843da7-1bf0-48e1-9981-7a7391229ea4",
+      "title": "Senior Expert IT Process Consulting (SuccessFactors, SmartRecruiters & AI Solutions)",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "hr",
+      "age": "اليوم",
+      "publishedAt": "2026-12-22T08:09:20.902Z",
+      "skills": [
+        "SAP",
+        "Excel",
+        "Recruitment",
+        "Administration",
+        "Operations"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Expert IT Process Consulting (SuccessFactors, SmartRecruiters & AI Solutions) based in Romania. We are looking for a Senior Expert IT Process Consulting professional to drive the digital transformation of global HR processes through innovative technology solutions. In this role, you will work primarily with SAP SuccessFactors and SmartRecruiters while exploring the potential of Generative AI, AI agents, and automation. You will bridge the gap between HR business needs and technical capabilities, designing scalable solutions that enhance employee experiences and optimize the entire employee lifecycle. Working closely with international HR teams, IT specialists, and external partners, you will contribute to global implementations and technology initiatives. This position offers an opportunity to shape the future of digital HR by combining functional consulting expertise with emerging AI technologies. Accountabilities:: You will lead the consulting, design, implementation, and continuous improvement of digital HR solutions, ensuring alignment between business requirements and technology capabilities. You will also identify opportunities to leverage AI and automation to improve HR operations and employee experiences. Consult on, design, implement, and optimize digital HR solutions across the employee lifecycle, primarily using SAP SuccessFactors. Manage and enhance SAP SuccessFactors Talent modules, including Performance & Goals, Succession & Development, Compensation, Learning, and Talent Intelligence Hub. Support the development, configuration, and optimization of SmartRecruiters within the global recruitment technology landscape. Analyze HR business requirements and translate them into scalable, standardized, and user-friendly technical solutions. Configure HR applications and coordinate system implementations, integrations, testing, releases, and global rollouts. Identify and develop AI-driven solutions to improve recruitment, talent management, learning, internal mobility, and HR process automation. Explore and implement opportunities involving Generative AI, AI agents, and automation to enhance existing HR applications and workflows. Develop proofs of concept and pilot projects, helping transition successful AI initiatives into production environments. Collaborate with global HR teams, process owners, IT specialists, and external partners to deliver effective technology solutions. Assess emerging technologies based on business value, usability, scalability, security, data privacy, and responsible AI governance. Requirements: The ideal candidate combines strong HR technology consulting expertise with a solid understanding of talent management processes and emerging AI solutions. You should be comfortable translating complex business requirements into practical technical solutions while working independently and collaborating with international stakeholders. Degree in Business Informatics, Computer Science, Business Administration, HR Management, or a related field. Professional experience in HR IT consulting, SAP SuccessFactors consulting, application management, or a similar position. Solid knowledge of SAP SuccessFactors Talent modules, particularly Performance & Goals, Succession & Development, Compensation, Learning, or Talent Intelligence Hub. Good understanding of HR processes, including talent management, recruitment, performance management, learning, compensation, and employee development. Experience translating business requirements into functional and technical solutions. Knowledge of system integrations, APIs, testing processes, and release management. Strong interest in Generative AI, AI agents, and HR automation, ideally supported by practical experience with Microsoft Copilot, Copilot Studio, Power Platform, SAP Business AI, or similar technologies. Ability to identify valuable",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/63843da7-1bf0-48e1-9981-7a7391229ea4",
+      "isLive": true
+    },
+    {
+      "id": 302336270,
+      "externalId": "0d9474b5-2ba2-449d-850e-0f03e79c8d3d",
+      "title": "Full-Stack Software Engineer",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "technology",
+      "age": "اليوم",
+      "publishedAt": "2026-12-22T06:31:17.574Z",
+      "skills": [
+        "React",
+        "SQL",
+        "Compliance",
+        "Operations",
+        "Logistics"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Full-Stack Software Engineer based in Romania. We are looking for a skilled Full-Stack Software Engineer to develop and maintain reliable, high-quality software solutions supporting global pharmaceutical supply chains and connected logistics operations. In this role, you will take ownership of features from initial refinement through production, working across backend and frontend technologies. You will contribute to scalable applications, API integrations, and AI-powered capabilities within a highly regulated environment. Collaborating closely with Product Managers, QA specialists, and designers, you will help translate business needs into effective technical solutions. You will work with modern technologies, including Java, Quarkus, TypeScript, and React, while maintaining high standards of security, performance, and reliability. This is an opportunity to contribute to technology that supports the safe transportation of temperature-sensitive medicines worldwide. Accountabilities: Own the end-to-end development of software features, from requirements refinement to production, covering Java and Quarkus backend services, TypeScript and React frontend applications, and API contracts. Design, develop, and maintain REST APIs and event-driven integrations using Kafka, ensuring clear contracts, validation, consistent error handling, and backward compatibility. Collaborate with Product Owners and QA teams to clarify requirements, identify potential gaps and edge cases, and propose effective technical solutions. Build intuitive and accessible user interfaces that accurately reflect design specifications while supporting internationalisation and a positive user experience. Write secure, clean, scalable, and maintainable code, while participating in constructive and timely code reviews. Develop and maintain automated testing solutions, including unit, integration, Gherkin, and Playwright tests. Create and maintain technical documentation for existing systems and newly developed solutions. Build and maintain AI-powered features, including LLM integrations, model versioning, and evaluation processes within a regulated environment. Ensure software compliance with relevant regulatory standards, including FDA 21 CFR Part 11 and EU GMP Annex 11. Monitor production systems, troubleshoot technical issues, and continuously improve application performance, reliability, and supporting development processes. Requirements Professional experience developing, deploying, and maintaining production software across both backend and frontend environments. Strong proficiency in Java and TypeScript, with practical experience using Quarkus or Spring and React. Solid knowledge of PostgreSQL and SQL, including database migrations and query optimisation. Experience applying Domain-Driven Design or comparable software architecture principles. Practical understanding of secure coding practices, including authentication and authorisation mechanisms such as OAuth2, OIDC, and role-based access control. Good testing practices and experience working with CI/CD pipelines and development tools such as GitHub Actions and Docker. Familiarity with AI coding assistants and the ability to critically review, validate, and improve AI-generated code. Strong English communication skills and the ability to collaborate effectively with distributed, cross-functional teams. Additional experience in regulated GxP environments or developing LLM-based features is considered an advantage but is not mandatory. A proactive, analytical, and collaborative approach, with strong problem-solving skills and attention to software quality. Candidates should be based in Spain, Poland, or Romania, or be able to relocate to one of these countries without requiring visa sponsorship. Benefits Flexible working hours designed to support work-life balance. Fully remote working",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/0d9474b5-2ba2-449d-850e-0f03e79c8d3d",
+      "isLive": true
+    },
+    {
+      "id": 3001101819,
+      "externalId": "43ead2d8-bb8f-4431-b5e4-03bbdd802af5",
+      "title": "Junior Finance Manager",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "finance",
+      "age": "اليوم",
+      "publishedAt": "2026-12-22T06:22:10.350Z",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Finance",
+        "Compliance",
+        "Operations"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Junior Finance Manager based in Romania. Join a fast-growing, innovative technology environment as a Junior Finance Manager, taking ownership of essential day-to-day financial operations. In this hands-on role, you will work closely with the founder and an external tax advisor to ensure accurate and efficient financial management. You will oversee invoicing, expense tracking, accounts payable and receivable, and support monthly financial closing activities. The position also involves coordinating payroll information and maintaining clear cash flow and spending reports. You will contribute to cross-border financial operations, including customer invoicing across different European markets and currencies. This is an excellent opportunity to develop your accounting expertise, gain exposure to international finance operations, and grow within a dynamic startup environment. Accountabilities: Record invoices, expenses, and financial transactions, ensuring accounting records remain accurate, organized, and up to date. Manage accounts payable and receivable activities, including processing supplier payments, issuing customer invoices, and following up on outstanding payments. Prepare and manage customer invoicing across Germany and France, handling multiple currencies and ensuring accurate documentation. Support month-end closing processes by organizing financial records and preparing the necessary documentation for the external tax advisor. Collect and consolidate payroll information, coordinating with the external payroll provider to ensure timely and accurate processing. Maintain straightforward cash flow, expenditure, and financial performance reports to provide the founder with clear visibility into the company's financial position. Develop knowledge of German accounting standards and VAT regulations, working alongside the external tax advisor to support compliance and accurate financial reporting. Identify opportunities to improve administrative and financial processes as the business continues to grow. Requirements Two to five years of practical experience in finance or accounting, with exposure to bookkeeping, accounts payable and receivable, invoicing, reconciliations, payroll coordination, or month-end closing. Good working knowledge of spreadsheets and experience using at least one accounting software or ERP system. Familiarity with DATEV is considered an advantage. Strong written and verbal English communication skills, with the willingness and ability to quickly learn German accounting principles and VAT requirements. Good organizational skills and attention to detail, with the ability to maintain accurate financial records and manage recurring administrative tasks. A proactive, hands-on approach, with the ability to take ownership of responsibilities and work independently in a fast-paced environment. Strong problem-solving skills and the ability to prioritize competing tasks while maintaining accuracy and meeting deadlines. Previous experience in a startup or small-company environment, management reporting, international invoicing, or multi-currency transactions is an advantage. Knowledge of German or French is considered a plus. Benefits Fully remote working arrangement, with the flexibility to work from Romania. Full-time employment opportunity within a fast-growing technology company. Hands-on exposure to a broad range of finance and accounting operations. Direct collaboration with the founder, providing valuable insight into financial management and business operations. Opportunity to work alongside an external tax advisor and develop expertise in German accounting and VAT regulations. International experience through cross-border invoicing and multi-currency financial operations. Professional development opportunities within a growing startup environment.",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/43ead2d8-bb8f-4431-b5e4-03bbdd802af5",
+      "isLive": true
+    },
     {
       "id": 1999492341,
       "externalId": "118d1df4-1c55-45fe-a85b-4ad5e7ff2577",
@@ -105,7 +249,7 @@
       "minExp": 7,
       "maxExp": 15,
       "category": "security",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-21T09:38:16.885Z",
       "skills": [
         "Audit",
@@ -133,7 +277,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "sales",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-21T09:14:08.344Z",
       "skills": [
         "Excel",
@@ -164,7 +308,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-21T06:59:57.500Z",
       "skills": [
         "Excel",
@@ -193,7 +337,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-21T06:59:21.105Z",
       "skills": [
         "Excel",
@@ -312,7 +456,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-18T07:13:39.673Z",
       "skills": [
         "Finance",
@@ -341,7 +485,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-18T06:48:22.071Z",
       "skills": [
         "SAP",
@@ -714,7 +858,7 @@
       "minExp": 12,
       "maxExp": 15,
       "category": "legal",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-17T09:48:45.464Z",
       "skills": [
         "Audit",
@@ -743,7 +887,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-17T09:32:17.325Z",
       "skills": [
         "Excel",
@@ -773,7 +917,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-17T09:29:09.044Z",
       "skills": [
         "Excel",
@@ -803,7 +947,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "projects",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-17T09:24:15.448Z",
       "skills": [
         "Power BI",
@@ -832,7 +976,7 @@
       "minExp": 15,
       "maxExp": 23,
       "category": "operations",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-17T06:58:21.733Z",
       "skills": [
         "Excel",
@@ -860,7 +1004,7 @@
       "minExp": 15,
       "maxExp": 23,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-17T06:51:20.210Z",
       "skills": [
         "Excel",
@@ -1133,7 +1277,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "security",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-16T10:46:56.839Z",
       "skills": [
         "Insurance",
@@ -1159,7 +1303,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-16T06:57:30.579Z",
       "skills": [
         "Python",
@@ -1443,7 +1587,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "administration",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T11:13:56.616Z",
       "skills": [
         "Excel",
@@ -1470,7 +1614,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "education",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T11:00:06.027Z",
       "skills": [
         "Insurance",
@@ -1498,7 +1642,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "education",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T10:59:31.601Z",
       "skills": [
         "Insurance",
@@ -1526,7 +1670,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "education",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T10:58:08.618Z",
       "skills": [
         "Insurance",
@@ -1554,7 +1698,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T10:47:07.269Z",
       "skills": [
         "Excel",
@@ -1581,7 +1725,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T10:46:22.081Z",
       "skills": [
         "Excel",
@@ -1608,7 +1752,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T10:44:55.459Z",
       "skills": [
         "Excel",
@@ -1635,7 +1779,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T10:17:38.363Z",
       "skills": [
         "Power BI",
@@ -1666,7 +1810,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T07:48:56.590Z",
       "skills": [
         "Excel",
@@ -1694,7 +1838,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "legal",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T04:46:44.297Z",
       "skills": [
         "Excel",
@@ -1724,7 +1868,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "legal",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T04:46:41.855Z",
       "skills": [
         "Excel",
@@ -1754,7 +1898,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "legal",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T04:46:34.417Z",
       "skills": [
         "Excel",
@@ -1784,7 +1928,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "education",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T04:33:16.270Z",
       "skills": [
         "Python",
@@ -1814,7 +1958,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "education",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T04:33:13.036Z",
       "skills": [
         "Python",
@@ -1844,7 +1988,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T04:29:39.552Z",
       "skills": [
         "Excel",
@@ -1872,7 +2016,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T04:23:48.425Z",
       "skills": [
         "Python",
@@ -1901,7 +2045,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "finance",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T04:22:32.344Z",
       "skills": [
         "Excel",
@@ -1929,7 +2073,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "finance",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T04:22:28.808Z",
       "skills": [
         "Excel",
@@ -1957,7 +2101,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "finance",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T04:22:20.538Z",
       "skills": [
         "Excel",
@@ -2221,33 +2365,6 @@
       "isLive": true
     },
     {
-      "id": 582306764,
-      "externalId": "992f65ba-ac91-44c1-b28e-5c4b25aa8813",
-      "title": "Inventory Management Specialist",
-      "company": "SOUM",
-      "country": "السعودية",
-      "region": "Riyadh",
-      "location": "الرياض",
-      "mode": "حضوري",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "operations",
-      "age": "منذ 29 أيام",
-      "publishedAt": "2026-11-22T11:45:42.017Z",
-      "skills": [
-        "Excel",
-        "Finance",
-        "Logistics"
-      ],
-      "description": "Job Responsibilities : Warehouse & Inventory Ownership Own the warehouse end to end: inbound receiving, put-away, storage, picking, packing, dispatch, and returns. Own inventory accuracy across a catalogue in the range of 5,000 to 10,000 SKUs, at item level. Design and maintain the bin, location, and labelling system so any unit can be found without searching for it. Maintain serial-level traceability where devices require it, so an individual unit can be traced through its full lifecycle. Segregate stock correctly by status and grade: sellable, awaiting refurbishment, in refurbishment, quarantined, and written off. Run cycle counts on a defined schedule, plus full physical counts, and reconcile against the system. Investigate every discrepancy to root cause and fix the process that caused it, rather than adjusting the record. Inbound & Outbound Flow Own receiving: verify quantities, condition, and documentation on every inbound shipment before it is accepted into stock. Ensure items move from receiving to sellable status within agreed timelines, and chase down anything that stalls. Own outbound accuracy and dispatch timelines, including picking accuracy and packing standards. Manage returns and reverse logistics: inspect, classify, restock, or route onward to refurbishment. Stock Health & Reporting Monitor stock aging and flag slow-moving and at-risk inventory early, with the data behind it. Track stock levels against demand so the business can see where it is short and where it is long. Produce regular inventory reporting: stock on hand, by status, by location, by age, and by category. Reconcile inventory with Finance, including cost and carrying value, and support the month-end close. Process, Systems & Controls Build and enforce warehouse SOPs, and make sure the team actually follows them every day. Own inventory controls: access, stock security, damage and shrinkage tracking, and write-off procedures. Drive improvements in the WMS or inventory system, and replace manual tracking with system-driven process. Identify bottlenecks in warehouse layout and workflow, and act on them. Team & Cross-Functional Work Supervise and develop the warehouse team, setting clear daily targets and holding the standard. Set the shift and coverage plan, and manage attendance and discipline on the floor. Work with Supply on intake, with Refurbishment on devices moving in and out of the facility, with Commercial on availability, and with Finance on valuation. Requirements & Experience: 4+ years in warehouse and inventory management, with full end-to-end ownership of a warehouse operation. Direct experience managing a catalogue of roughly 5,000 to 10,000 SKUs. This band matters: the discipline at this scale is different from a 1,000-SKU operation and different again from 100,000. Experience with non-perishable goods such as electronics, consumer goods, retail, or general merchandise. Proven ownership of inventory accuracy, with a track record of improving it and the numbers to show it. Hands-on experience with a WMS, ERP, or inventory management system, and strong Excel or Google Sheets skills. Experience supervising a warehouse team, including shift planning, attendance, and performance discipline. Methodical and reliable: this is an on-site operational role where consistent attendance and daily discipline are part of the job. Able to investigate a discrepancy properly and explain what caused it. Strong working English. Preferred Experience in e-commerce, marketplace, 3PL, fulfilment, or retail distribution. Experience with serialised inventory such as IMEI or serial-number tracking. Experience setting up a warehouse or implementing a WMS. Experience supporting Finance with inventory reconciliation and month-end close. Arabic language ability. KPIs: Inventory record accuracy against physical count. Cycle count completion against schedule. Inbound processing time: receipt to sellable status. Picking and dispatch accuracy. Stock shrinkage and dama",
-      "source": "Lever · SOUM",
-      "externalUrl": "https://jobs.lever.co/soum/992f65ba-ac91-44c1-b28e-5c4b25aa8813",
-      "isLive": true
-    },
-    {
       "id": 1745640750,
       "externalId": "a1234349-670c-421f-94f6-4ebec36d8640",
       "title": "Senior German Patent Linguist",
@@ -2346,7 +2463,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 39 أيام",
+      "age": "منذ 40 أيام",
       "publishedAt": "2026-11-12T11:01:45.581Z",
       "skills": [
         "Sales",
@@ -2451,7 +2568,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 45 أيام",
+      "age": "منذ 46 أيام",
       "publishedAt": "2026-11-06T06:08:36.084Z",
       "skills": [
         "Excel",
@@ -2536,7 +2653,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 53 أيام",
+      "age": "منذ 54 أيام",
       "publishedAt": "2026-10-29T10:50:46.515Z",
       "skills": [
         "Sales",
@@ -2562,7 +2679,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 54 أيام",
+      "age": "منذ 55 أيام",
       "publishedAt": "2026-10-28T10:00:42.776Z",
       "skills": [
         "Finance",
@@ -2590,7 +2707,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "technology",
-      "age": "منذ 68 أيام",
+      "age": "منذ 69 أيام",
       "publishedAt": "2026-10-14T06:30:36.925Z",
       "skills": [
         "SQL",
@@ -2798,7 +2915,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 88 أيام",
+      "age": "منذ 89 أيام",
       "publishedAt": "2026-09-24T09:23:39.128Z",
       "skills": [
         "Content"
@@ -2823,7 +2940,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 88 أيام",
+      "age": "منذ 89 أيام",
       "publishedAt": "2026-09-24T09:19:29.053Z",
       "skills": [
         "Content"
@@ -2873,7 +2990,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 89 أيام",
+      "age": "منذ 90 أيام",
       "publishedAt": "2026-09-23T05:18:15.252Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -2898,7 +3015,7 @@
       "minExp": 10,
       "maxExp": 12,
       "category": "technology",
-      "age": "منذ 89 أيام",
+      "age": "منذ 90 أيام",
       "publishedAt": "2026-09-23T05:08:30.489Z",
       "skills": [
         "Operations",
@@ -2951,7 +3068,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 97 أيام",
+      "age": "منذ 98 أيام",
       "publishedAt": "2026-09-15T08:48:16.824Z",
       "skills": [
         "Finance",
@@ -3122,7 +3239,7 @@
       "minExp": 6,
       "maxExp": 14,
       "category": "finance",
-      "age": "منذ 111 أيام",
+      "age": "منذ 112 أيام",
       "publishedAt": "2026-09-01T07:45:14.868Z",
       "skills": [
         "Excel",
@@ -3152,7 +3269,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 118 أيام",
+      "age": "منذ 119 أيام",
       "publishedAt": "2026-08-25T11:15:50.932Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -3177,7 +3294,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 124 أيام",
+      "age": "منذ 125 أيام",
       "publishedAt": "2026-08-19T09:20:20.297Z",
       "skills": [
         "Excel",
@@ -3207,7 +3324,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 125 أيام",
+      "age": "منذ 126 أيام",
       "publishedAt": "2026-08-18T08:10:56.768Z",
       "skills": [
         "SAP",
@@ -3259,7 +3376,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 140 أيام",
+      "age": "منذ 141 أيام",
       "publishedAt": "2026-08-03T11:28:28.426Z",
       "skills": [
         "Operations",
@@ -3285,7 +3402,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 140 أيام",
+      "age": "منذ 141 أيام",
       "publishedAt": "2026-08-03T11:24:13.619Z",
       "skills": [
         "React",
@@ -3311,7 +3428,7 @@
       "minExp": 4,
       "maxExp": 6,
       "category": "sales",
-      "age": "منذ 143 أيام",
+      "age": "منذ 144 أيام",
       "publishedAt": "2026-07-31T05:49:03.529Z",
       "skills": [
         "Excel",
@@ -3419,7 +3536,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 167 أيام",
+      "age": "منذ 168 أيام",
       "publishedAt": "2026-07-07T09:06:51.302Z",
       "skills": [
         "Content",
@@ -3501,7 +3618,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 259 أيام",
+      "age": "منذ 260 أيام",
       "publishedAt": "2026-04-06T09:05:43.236Z",
       "skills": [
         "Audit",
@@ -3613,7 +3730,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 581 أيام",
+      "age": "منذ 582 أيام",
       "publishedAt": "2025-05-19T10:42:08.469Z",
       "skills": [
         "Excel",
@@ -3643,7 +3760,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 587 أيام",
+      "age": "منذ 588 أيام",
       "publishedAt": "2025-05-13T10:50:29.522Z",
       "skills": [
         "Customer Service",
