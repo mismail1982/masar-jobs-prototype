@@ -1,8 +1,89 @@
 {
-  "generatedAt": "2026-12-22T11:38:47.072Z",
-  "total": 138,
+  "generatedAt": "2026-12-22T18:18:16.425Z",
+  "total": 142,
   "feeds": 13,
   "jobs": [
+    {
+      "id": 3284747849,
+      "externalId": "2185d289-f378-443d-b955-397093f7d0b5",
+      "title": "Channel Sales Engineer - UAE",
+      "company": "Jobgether Partners",
+      "country": "الخليج / الشرق الأوسط",
+      "region": "Atlanta",
+      "location": "Atlanta",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 2,
+      "maxExp": 10,
+      "category": "sales",
+      "age": "اليوم",
+      "publishedAt": "2026-12-22T17:31:00.286Z",
+      "skills": [
+        "Insurance",
+        "Education",
+        "Sales"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Channel Sales Engineer - UAE based in Atlanta, GA. The Channel Sales Engineer will support the growth and success of a regional and national cybersecurity partner ecosystem. In this role, you will work closely with resellers, distributors, and channel partners to drive technical adoption and strengthen sales capabilities. You will serve as a trusted technical advisor, delivering product demonstrations, training sessions, and proof-of-concept engagements. By combining cybersecurity expertise with commercial insight, you will help partners position solutions and address complex customer requirements. You will also collaborate with sales, product, and engineering teams to identify opportunities and improve solution capabilities. This position offers the opportunity to contribute to cybersecurity initiatives while building strong relationships across a dynamic partner network. Accountabilities: Serve as the primary technical resource for channel partners, providing pre-sales consultation and delivering demonstrations of cybersecurity solutions. Conduct technical training sessions, workshops, and enablement activities to strengthen partners’ ability to sell and support solutions. Develop technical sales strategies and support proof-of-concept deployments that demonstrate product capabilities and business value. Collaborate with channel sales managers to identify, assess, and qualify partner opportunities. Work with resellers, distributors, and other partners to understand their technical needs, capabilities, and go-to-market strategies. Provide technical guidance and mentorship to partner sales engineers and technical teams. Support partners in responding to customer requirements, requests for proposals, and security assessments. Equip partners with the documentation, resources, and technical support needed to drive successful sales engagements. Monitor cybersecurity threats, industry developments, and competitive solutions to strengthen technical positioning. Gather feedback from partners and customers and communicate relevant insights to product management and engineering teams to support product improvements. Design and advise on network data visibility architectures, including traffic delivery from TAPs, SPAN sources, and network packet brokers to security and monitoring tools. Support network data feed planning across data center and cloud environments, including capacity considerations, decryption, and cloud traffic mirroring. Requirements At least 2 years of experience in cybersecurity, technical sales, or sales engineering. Strong understanding of networking and security technologies, including firewalls, EDR/XDR, SASE, SIEM, IAM, cloud security, and zero-trust architectures. Hands-on experience with security and networking solutions, including the ability to conduct live product demonstrations and proof-of-concept deployments. Strong communication and presentation skills, with the ability to explain complex technical concepts to both technical and non-technical audiences. Proven ability to build trusted relationships with partners and customers and influence technical and commercial decisions. Experience working with resellers, managed security service providers (MSSPs), or distributors within a channel or partner ecosystem. Strong problem-solving skills and the ability to approach technical challenges strategically. Familiarity with cloud platforms such as AWS, Azure, or Google Cloud and security frameworks such as NIST and MITRE ATT&CK. Knowledge of network data feed architecture, including packet-level networking, network TAPs, SPAN sources, and network packet brokers, is relevant to the role. Hands-on experience with network packet broker and TAP platforms such as Gigamon, Keysight, cPacket, or Arista is an advantage. Ability to plan network visibility capacity, decryption, and cloud mirrori",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/2185d289-f378-443d-b955-397093f7d0b5",
+      "isLive": true
+    },
+    {
+      "id": 1944669883,
+      "externalId": "9c326c1a-2bc9-4266-8649-94d5833a26c9",
+      "title": "Channel Sales Engineer - UAE",
+      "company": "Jobgether Partners",
+      "country": "الخليج / الشرق الأوسط",
+      "region": "San Francisco Bay Area",
+      "location": "San Francisco Bay Area",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 2,
+      "maxExp": 10,
+      "category": "sales",
+      "age": "اليوم",
+      "publishedAt": "2026-12-22T17:30:35.430Z",
+      "skills": [
+        "Insurance",
+        "Education",
+        "Sales"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Channel Sales Engineer - UAE based in San Francisco Bay Area, CA. The Channel Sales Engineer will support the growth and success of a regional and national cybersecurity partner ecosystem. In this role, you will work closely with resellers, distributors, and channel partners to drive technical adoption and strengthen sales capabilities. You will serve as a trusted technical advisor, delivering product demonstrations, training sessions, and proof-of-concept engagements. By combining cybersecurity expertise with commercial insight, you will help partners position solutions and address complex customer requirements. You will also collaborate with sales, product, and engineering teams to identify opportunities and improve solution capabilities. This position offers the opportunity to contribute to cybersecurity initiatives while building strong relationships across a dynamic partner network. Accountabilities: Serve as the primary technical resource for channel partners, providing pre-sales consultation and delivering demonstrations of cybersecurity solutions. Conduct technical training sessions, workshops, and enablement activities to strengthen partners’ ability to sell and support solutions. Develop technical sales strategies and support proof-of-concept deployments that demonstrate product capabilities and business value. Collaborate with channel sales managers to identify, assess, and qualify partner opportunities. Work with resellers, distributors, and other partners to understand their technical needs, capabilities, and go-to-market strategies. Provide technical guidance and mentorship to partner sales engineers and technical teams. Support partners in responding to customer requirements, requests for proposals, and security assessments. Equip partners with the documentation, resources, and technical support needed to drive successful sales engagements. Monitor cybersecurity threats, industry developments, and competitive solutions to strengthen technical positioning. Gather feedback from partners and customers and communicate relevant insights to product management and engineering teams to support product improvements. Design and advise on network data visibility architectures, including traffic delivery from TAPs, SPAN sources, and network packet brokers to security and monitoring tools. Support network data feed planning across data center and cloud environments, including capacity considerations, decryption, and cloud traffic mirroring. Requirements At least 2 years of experience in cybersecurity, technical sales, or sales engineering. Strong understanding of networking and security technologies, including firewalls, EDR/XDR, SASE, SIEM, IAM, cloud security, and zero-trust architectures. Hands-on experience with security and networking solutions, including the ability to conduct live product demonstrations and proof-of-concept deployments. Strong communication and presentation skills, with the ability to explain complex technical concepts to both technical and non-technical audiences. Proven ability to build trusted relationships with partners and customers and influence technical and commercial decisions. Experience working with resellers, managed security service providers (MSSPs), or distributors within a channel or partner ecosystem. Strong problem-solving skills and the ability to approach technical challenges strategically. Familiarity with cloud platforms such as AWS, Azure, or Google Cloud and security frameworks such as NIST and MITRE ATT&CK. Knowledge of network data feed architecture, including packet-level networking, network TAPs, SPAN sources, and network packet brokers, is relevant to the role. Hands-on experience with network packet broker and TAP platforms such as Gigamon, Keysight, cPacket, or Arista is an advantage. Ability to plan network visibility capacity, decryption, an",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/9c326c1a-2bc9-4266-8649-94d5833a26c9",
+      "isLive": true
+    },
+    {
+      "id": 4277650849,
+      "externalId": "19119117-1f72-48dd-a87a-5b747d49c7b9",
+      "title": "Channel Sales Engineer - UAE",
+      "company": "Jobgether Partners",
+      "country": "الخليج / الشرق الأوسط",
+      "region": "New York, NY",
+      "location": "New York, NY",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 2,
+      "maxExp": 10,
+      "category": "sales",
+      "age": "اليوم",
+      "publishedAt": "2026-12-22T17:30:10.104Z",
+      "skills": [
+        "Insurance",
+        "Education",
+        "Sales"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Channel Sales Engineer - UAE based in New York, NY. The Channel Sales Engineer will support the growth and success of a regional and national cybersecurity partner ecosystem. In this role, you will work closely with resellers, distributors, and channel partners to drive technical adoption and strengthen sales capabilities. You will serve as a trusted technical advisor, delivering product demonstrations, training sessions, and proof-of-concept engagements. By combining cybersecurity expertise with commercial insight, you will help partners position solutions and address complex customer requirements. You will also collaborate with sales, product, and engineering teams to identify opportunities and improve solution capabilities. This position offers the opportunity to contribute to cybersecurity initiatives while building strong relationships across a dynamic partner network. Accountabilities: Serve as the primary technical resource for channel partners, providing pre-sales consultation and delivering demonstrations of cybersecurity solutions. Conduct technical training sessions, workshops, and enablement activities to strengthen partners’ ability to sell and support solutions. Develop technical sales strategies and support proof-of-concept deployments that demonstrate product capabilities and business value. Collaborate with channel sales managers to identify, assess, and qualify partner opportunities. Work with resellers, distributors, and other partners to understand their technical needs, capabilities, and go-to-market strategies. Provide technical guidance and mentorship to partner sales engineers and technical teams. Support partners in responding to customer requirements, requests for proposals, and security assessments. Equip partners with the documentation, resources, and technical support needed to drive successful sales engagements. Monitor cybersecurity threats, industry developments, and competitive solutions to strengthen technical positioning. Gather feedback from partners and customers and communicate relevant insights to product management and engineering teams to support product improvements. Design and advise on network data visibility architectures, including traffic delivery from TAPs, SPAN sources, and network packet brokers to security and monitoring tools. Support network data feed planning across data center and cloud environments, including capacity considerations, decryption, and cloud traffic mirroring. Requirements At least 2 years of experience in cybersecurity, technical sales, or sales engineering. Strong understanding of networking and security technologies, including firewalls, EDR/XDR, SASE, SIEM, IAM, cloud security, and zero-trust architectures. Hands-on experience with security and networking solutions, including the ability to conduct live product demonstrations and proof-of-concept deployments. Strong communication and presentation skills, with the ability to explain complex technical concepts to both technical and non-technical audiences. Proven ability to build trusted relationships with partners and customers and influence technical and commercial decisions. Experience working with resellers, managed security service providers (MSSPs), or distributors within a channel or partner ecosystem. Strong problem-solving skills and the ability to approach technical challenges strategically. Familiarity with cloud platforms such as AWS, Azure, or Google Cloud and security frameworks such as NIST and MITRE ATT&CK. Knowledge of network data feed architecture, including packet-level networking, network TAPs, SPAN sources, and network packet brokers, is relevant to the role. Hands-on experience with network packet broker and TAP platforms such as Gigamon, Keysight, cPacket, or Arista is an advantage. Ability to plan network visibility capacity, decryption, and cloud mirror",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/19119117-1f72-48dd-a87a-5b747d49c7b9",
+      "isLive": true
+    },
     {
       "id": 1614071034,
       "externalId": "728a9192-7cdf-4538-9172-ed4a5c64d4dc",
@@ -162,7 +243,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-21T17:24:20.167Z",
       "skills": [
         "Python",
@@ -191,7 +272,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-21T17:00:16.854Z",
       "skills": [
         "SQL",
@@ -218,7 +299,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-21T13:51:05.930Z",
       "skills": [
         "SAP",
@@ -366,7 +447,7 @@
       "minExp": 0,
       "maxExp": 2,
       "category": "hr",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-19T18:12:55.978Z",
       "skills": [
         "Excel",
@@ -397,7 +478,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-18T14:30:13.171Z",
       "skills": [
         "Excel",
@@ -427,7 +508,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "healthcare",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-18T12:31:58.791Z",
       "skills": [
         "Excel",
@@ -771,7 +852,7 @@
       "minExp": 7,
       "maxExp": 15,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-17T17:26:35.365Z",
       "skills": [
         "Excel",
@@ -799,7 +880,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-17T15:31:42.577Z",
       "skills": [
         "Excel",
@@ -828,7 +909,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-17T12:48:21.644Z",
       "skills": [
         "Excel",
@@ -1089,7 +1170,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "technology",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-16T18:15:17.826Z",
       "skills": [
         "Python",
@@ -1116,7 +1197,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-16T18:09:31.567Z",
       "skills": [
         "Excel",
@@ -1144,7 +1225,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "security",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-16T18:05:35.908Z",
       "skills": [
         "Insurance",
@@ -1170,7 +1251,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-16T17:38:32.055Z",
       "skills": [
         "Python",
@@ -1196,7 +1277,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "sales",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-16T12:35:02.630Z",
       "skills": [
         "Excel",
@@ -1227,7 +1308,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-16T10:47:32-05:00",
       "skills": [
         "Excel"
@@ -1252,7 +1333,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-16T10:47:32-05:00",
       "skills": [
         "Excel"
@@ -1360,7 +1441,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "finance",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T13:47:58.614Z",
       "skills": [
         "React",
@@ -1390,7 +1471,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "finance",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T13:45:44.452Z",
       "skills": [
         "React",
@@ -1420,7 +1501,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "operations",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T13:21:28.910Z",
       "skills": [
         "React",
@@ -1449,7 +1530,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "operations",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T13:19:56.031Z",
       "skills": [
         "React",
@@ -1478,7 +1559,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T12:58:40.365Z",
       "skills": [
         "React",
@@ -1504,7 +1585,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T12:54:43.094Z",
       "skills": [
         "React",
@@ -1530,7 +1611,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "technology",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T12:50:53.854Z",
       "skills": [
         "React",
@@ -1556,7 +1637,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-15T11:58:09.399Z",
       "skills": [
         "Accounting",
@@ -2129,7 +2210,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "general",
-      "age": "منذ 7 أيام",
+      "age": "منذ 8 أيام",
       "publishedAt": "2026-12-14T12:44:15.008Z",
       "skills": [
         "Excel",
@@ -2157,7 +2238,7 @@
       "minExp": 2,
       "maxExp": 3,
       "category": "sales",
-      "age": "منذ 7 أيام",
+      "age": "منذ 8 أيام",
       "publishedAt": "2026-12-14T12:38:30.766Z",
       "skills": [
         "JavaScript",
@@ -2188,7 +2269,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "legal",
-      "age": "منذ 8 أيام",
+      "age": "منذ 9 أيام",
       "publishedAt": "2026-12-13T17:10:37.450Z",
       "skills": [
         "Accounting",
@@ -2217,7 +2298,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 13 أيام",
+      "age": "منذ 14 أيام",
       "publishedAt": "2026-12-08T16:06:24.455Z",
       "skills": [
         "Education",
@@ -2245,7 +2326,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 13 أيام",
+      "age": "منذ 14 أيام",
       "publishedAt": "2026-12-08T15:44:36.807Z",
       "skills": [
         "Education",
@@ -2273,7 +2354,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 20 أيام",
+      "age": "منذ 21 أيام",
       "publishedAt": "2026-12-01T15:26:35.724Z",
       "skills": [
         "Excel",
@@ -2299,7 +2380,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 20 أيام",
+      "age": "منذ 21 أيام",
       "publishedAt": "2026-12-01T15:26:20.558Z",
       "skills": [
         "Sales"
@@ -2324,7 +2405,7 @@
       "minExp": 4,
       "maxExp": 6,
       "category": "marketing",
-      "age": "منذ 22 أيام",
+      "age": "منذ 23 أيام",
       "publishedAt": "2026-11-29T15:26:15.556Z",
       "skills": [
         "Excel",
@@ -2353,7 +2434,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 27 أيام",
+      "age": "منذ 28 أيام",
       "publishedAt": "2026-11-24T16:16:36.784Z",
       "skills": [
         "Excel",
@@ -2379,7 +2460,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 32 أيام",
+      "age": "منذ 33 أيام",
       "publishedAt": "2026-11-19T17:22:11.306Z",
       "skills": [
         "Excel",
@@ -2407,7 +2488,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 33 أيام",
+      "age": "منذ 34 أيام",
       "publishedAt": "2026-11-18T16:10:01.940Z",
       "skills": [
         "SAP",
@@ -2438,7 +2519,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "technology",
-      "age": "منذ 35 أيام",
+      "age": "منذ 36 أيام",
       "publishedAt": "2026-11-16T14:55:16.967Z",
       "skills": [
         "Excel"
@@ -2491,7 +2572,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 41 أيام",
+      "age": "منذ 42 أيام",
       "publishedAt": "2026-11-10T09:37:49-05:00",
       "skills": [
         "Excel",
@@ -2517,7 +2598,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 41 أيام",
+      "age": "منذ 42 أيام",
       "publishedAt": "2026-11-10T09:37:49-05:00",
       "skills": [
         "Excel",
@@ -2543,7 +2624,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 45 أيام",
+      "age": "منذ 46 أيام",
       "publishedAt": "2026-11-06T11:47:12.630Z",
       "skills": [
         "Sales"
@@ -2623,7 +2704,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 53 أيام",
+      "age": "منذ 54 أيام",
       "publishedAt": "2026-10-29T15:45:59.006Z",
       "skills": [
         "SAP",
@@ -2738,7 +2819,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 70 أيام",
+      "age": "منذ 71 أيام",
       "publishedAt": "2026-10-12T12:22:58.148Z",
       "skills": [
         "Excel",
@@ -2767,7 +2848,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 74 أيام",
+      "age": "منذ 75 أيام",
       "publishedAt": "2026-10-08T13:58:08.204Z",
       "skills": [
         "SAP",
@@ -2798,7 +2879,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 74 أيام",
+      "age": "منذ 75 أيام",
       "publishedAt": "2026-10-08T13:52:32.927Z",
       "skills": [
         "SAP",
@@ -2829,7 +2910,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 74 أيام",
+      "age": "منذ 75 أيام",
       "publishedAt": "2026-10-08T13:36:09.377Z",
       "skills": [
         "Audit",
@@ -2858,7 +2939,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 74 أيام",
+      "age": "منذ 75 أيام",
       "publishedAt": "2026-10-08T11:51:46.180Z",
       "skills": [
         "SAP",
@@ -2889,7 +2970,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 80 أيام",
+      "age": "منذ 81 أيام",
       "publishedAt": "2026-10-02T11:45:47.851Z",
       "skills": [
         "Excel",
@@ -2965,7 +3046,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 89 أيام",
+      "age": "منذ 90 أيام",
       "publishedAt": "2026-09-23T17:48:28.416Z",
       "skills": [
         "Content"
@@ -3041,7 +3122,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 91 أيام",
+      "age": "منذ 92 أيام",
       "publishedAt": "2026-09-21T12:10:38.082Z",
       "skills": [
         "Excel",
@@ -3124,7 +3205,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "sales",
-      "age": "منذ 103 أيام",
+      "age": "منذ 104 أيام",
       "publishedAt": "2026-09-09T11:39:00.380Z",
       "skills": [
         "Excel",
@@ -3155,7 +3236,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 110 أيام",
+      "age": "منذ 111 أيام",
       "publishedAt": "2026-09-02T12:36:44.958Z",
       "skills": [
         "Excel",
@@ -3183,7 +3264,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 111 أيام",
+      "age": "منذ 112 أيام",
       "publishedAt": "2026-09-01T14:12:37.987Z",
       "skills": [
         "Research",
@@ -3211,7 +3292,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 111 أيام",
+      "age": "منذ 112 أيام",
       "publishedAt": "2026-09-01T14:08:50.668Z",
       "skills": [
         "Research",
@@ -3351,7 +3432,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 130 أيام",
+      "age": "منذ 131 أيام",
       "publishedAt": "2026-08-13T12:01:07.661Z",
       "skills": [
         "Operations"
@@ -3442,6 +3523,34 @@
       "isLive": true
     },
     {
+      "id": 2631028132,
+      "externalId": "1cd941aa-4a97-4fb1-98cb-5b8fbdc6b498",
+      "title": "Bulgarian Localization QA Tester / Proofreader",
+      "company": "Welo Data",
+      "country": "عُمان",
+      "region": "Spain / Romania / Greece / Italy / France",
+      "location": "Spain / Romania / Greece / Italy / France",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "translation",
+      "age": "منذ 155 أيام",
+      "publishedAt": "2026-07-20T11:17:12.203Z",
+      "skills": [
+        "Research",
+        "Marketing",
+        "Content",
+        "Translation"
+      ],
+      "description": "About Welocalize Welocalize, a Welo Global brand, serves localization teams through AI-enabled multilingual content solutions that enable enterprises to operate and scale globally. Welocalize combines AI, automation, and human expertise to support enterprises in more than 300 languages, enabling accurate, culturally aligned, and compliant multilingual content at scale. Welocalize’s Opal Platform comprises patented technology designed to automate multilingual content and improve workflow performance for enterprises. Opal functions as an agentic system that orchestrates AI, automation, and human expertise to coordinate content workflows across the lifecycle, improving speed, scalability, and operational control for global enterprises. These solutions operate within a secure and compliant environment supported by seven ISO certifications. Welocalize is headquartered in New York with offices worldwide. welocalize.com ROLE OVERVIEW We are looking for a Bulgarian Localization QA Tester / Proofreader to join a long-term. As a Linguistic Tester, you’ll help bring high-quality Bulgarian content to life and ensure it feels natural, accurate, and polished for end users. Your main focus will be reviewing and refining localized content, making sure it reads smoothly and is free from errors. This includes checking grammar, spelling, punctuation, consistency, formatting, and cultural or contextual accuracy. You’ll also work hands-on with products by executing test cases, identifying localization bugs, and reporting issues through internal bug-tracking systems. Once fixes are implemented, you’ll help verify that they’ve been resolved correctly. From time to time, you’ll also have the opportunity to translate content from English into Bulgarian. In addition, you’ll explore user interfaces to identify localization or functional issues, playing an important role in delivering a seamless and user-friendly experience. This role is ideal for someone with native-level Bulgarian fluency, strong attention to detail, and an interest in quality assurance within digital products. If you’re looking for a role where you can apply both your language expertise and technical skills, this is a great opportunity. MAIN DUTIES - Write and report relevant bugs and errors using best practices through the internal database system. - Ability to understand and prioritize tasks and issues quickly and efficiently. - Native language skills and cultural awareness of Bulgarian and Bulgaria. - Good oral and written communication. - Highly organized with attention to detail and a commitment to quality. - QA various products by accurately following testing instructions and test cases. - Discover and report defects (bugs) using client-specific bug-tracking tools. - Evaluate translations in the context of software, mobile apps, and documentation. - Be a subject matter expert for linguistic issues in Bulgarian; be able to research and resolve linguistic questions. - Adhere to project-specific quality standards, trademarks, style guides, and client-preferred checklists and glossaries. - Troubleshoot basic problems; be able to communicate effectively and escalate testing issues. - Complete assigned tasks in a quality and timely manner. IDEAL BACKGROUNDS: Marketing, Journalism, Copy Editing, Proofreading, Writing, Translation, and/or Localization Job Reference: #LI-JC1",
+      "source": "Lever · Welo Data",
+      "externalUrl": "https://jobs.lever.co/weloglobal/1cd941aa-4a97-4fb1-98cb-5b8fbdc6b498",
+      "isLive": true
+    },
+    {
       "id": 331827458,
       "externalId": "9d5ee157-58e0-4f37-9fb6-fc35da420aee",
       "title": "Data Annotation Project Manager",
@@ -3456,7 +3565,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 158 أيام",
+      "age": "منذ 159 أيام",
       "publishedAt": "2026-07-16T12:44:59.788Z",
       "skills": [
         "Content",
@@ -3482,7 +3591,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 160 أيام",
+      "age": "منذ 161 أيام",
       "publishedAt": "2026-07-14T17:21:56.371Z",
       "skills": [
         "Research",
@@ -3508,7 +3617,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "translation",
-      "age": "منذ 166 أيام",
+      "age": "منذ 167 أيام",
       "publishedAt": "2026-07-08T12:41:35.292Z",
       "skills": [
         "Excel",
@@ -3649,7 +3758,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 264 أيام",
+      "age": "منذ 265 أيام",
       "publishedAt": "2026-04-01T13:34:53.536Z",
       "skills": [
         "Research",
@@ -3705,7 +3814,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "education",
-      "age": "منذ 570 أيام",
+      "age": "منذ 571 أيام",
       "publishedAt": "2025-05-30T14:36:01.234Z",
       "skills": [
         "Content"
@@ -3814,7 +3923,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 907 أيام",
+      "age": "منذ 908 أيام",
       "publishedAt": "2024-06-27T12:18:56.852Z",
       "skills": [
         "Finance",
@@ -3844,7 +3953,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 943 أيام",
+      "age": "منذ 944 أيام",
       "publishedAt": "2024-05-22T12:17:49.028Z",
       "skills": [
         "Excel",
