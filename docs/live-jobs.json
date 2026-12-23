@@ -1,8 +1,94 @@
 {
-  "generatedAt": "2026-12-23T10:57:09.273Z",
-  "total": 131,
+  "generatedAt": "2026-12-23T17:54:48.632Z",
+  "total": 133,
   "feeds": 13,
   "jobs": [
+    {
+      "id": 447412657,
+      "externalId": "08cfd885-e771-4b64-ad31-b6353281f55e",
+      "title": "CRA II",
+      "company": "Jobgether Partners",
+      "country": "السعودية",
+      "region": "Saudi Arabia",
+      "location": "Saudi Arabia",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "general",
+      "age": "اليوم",
+      "publishedAt": "2026-12-23T12:47:19.178Z",
+      "skills": [
+        "Excel",
+        "Nursing",
+        "Clinical",
+        "Education",
+        "Research",
+        "Recruitment",
+        "Compliance"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a CRA II (Clinical Research Associate II) based in Saudi Arabia. The Clinical Research Associate II will oversee clinical trial monitoring activities across Phase I to Phase IV studies, as well as Real-World Evidence (RWE) projects. This role ensures that clinical research activities are conducted in compliance with regulatory requirements, study protocols, and Good Clinical Practice (GCP) standards. The successful candidate will manage relationships with assigned clinical trial sites, conduct monitoring visits, and support study start-up and ongoing site management activities. Working closely with investigators, sponsors, and cross-functional project teams, the CRA II will help maintain data quality, patient safety, and study integrity. This position offers an opportunity to contribute to the development of innovative treatments while expanding expertise in clinical research and drug development. Accountabilities: Act as the primary point of contact for assigned clinical study sites, maintaining effective communication and providing ongoing site management support. Conduct pre-study, site initiation, interim monitoring, and close-out visits, ensuring all activities and documentation meet quality standards, timelines, and applicable regulatory requirements. Support study start-up activities, including site feasibility assessments, site selection, and preparation of essential documentation. Collect, review, maintain, and track regulatory and essential study documents in accordance with applicable SOPs and monitoring plans. Develop and implement patient enrollment strategies to support recruitment targets at assigned study sites. Monitor the appropriate storage, dispensing, and accountability of investigational products and clinical trial materials. Perform remote monitoring activities and use study systems and reports to track patient status, case report forms, source data verification, regulatory documentation, and investigational products. Provide regular updates on site performance, progress, and potential issues to the Clinical Project Manager. Participate in investigator meetings, sponsor discussions, project team meetings, and required study-specific training. Contribute to the preparation and review of clinical research documents, including case report forms, monitoring plans, patient information sheets, informed consent forms, and protocol-related materials. Where applicable, support regulatory submissions to Ethics Committees, Institutional Review Boards, Regulatory Authorities, and other relevant organizations, following the approval process through completion. Assist with site contract negotiations, investigator payments, and payment tracking when required. Maintain Investigator Site Files (ISF) and Trial Master Files (TMF) in compliance with study requirements and established procedures. Identify site performance issues, implement corrective actions, and escalate concerns when necessary. Collaborate with Clinical Data Management teams to support data cleaning and ensure the accuracy and completeness of clinical trial information. Assist in coordinating investigator and client meetings and contribute to other project-specific activities as needed. Requirements At least 1 year of clinical trial monitoring experience or equivalent relevant professional experience. Bachelor's degree or higher in an allied health discipline, such as nursing, pharmacy, health sciences, or natural sciences. Alternatively, an RN qualification with an Associate's Degree, or a three-year Nursing Diploma combined with at least 2 years of clinical nursing experience, may be considered. Previous experience conducting clinical research studies in a hospital environment, pharmaceutical company, or Contract Research Organization (CRO) is preferred. Good understanding of clinical research processes, drug development, Intern",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/08cfd885-e771-4b64-ad31-b6353281f55e",
+      "isLive": true
+    },
+    {
+      "id": 1240120365,
+      "externalId": "bea5c250-407e-4e04-8ecd-c70dc3712ba7",
+      "title": "AI Engineer",
+      "company": "Jobgether Partners",
+      "country": "السعودية",
+      "region": "Saudi Arabia",
+      "location": "Saudi Arabia",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 2,
+      "maxExp": 4,
+      "category": "general",
+      "age": "اليوم",
+      "publishedAt": "2026-12-23T12:45:36.284Z",
+      "skills": [
+        "Python",
+        "Excel"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AI Engineer based in Saudi Arabia. We are looking for an AI Engineer to design, develop, and deploy intelligent solutions that address real-world business challenges. In this role, you will contribute to the development of advanced AI-powered products using Machine Learning, Generative AI, and Natural Language Processing. You will manage the full AI development lifecycle, from data preparation and model development to deployment, monitoring, and optimization. Working closely with product managers, software engineers, and data specialists, you will transform business requirements into scalable AI applications. This position offers the opportunity to work with cutting-edge technologies, including Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI automation. Your contributions will directly support innovative products and deliver measurable value to enterprise customers. Accountabilities: Design, develop, and optimize machine learning and deep learning models for production environments, ensuring accuracy, performance, and reliability. Build AI-powered features and services that address customer needs and business challenges. Manage the complete AI lifecycle, including data exploration, model development, evaluation, deployment, monitoring, and continuous improvement. Develop Generative AI applications using Large Language Models (LLMs), including RAG systems, semantic search solutions, and intelligent AI assistants. Work with embeddings, vector databases, and AI orchestration frameworks to enhance the relevance and quality of AI-generated outputs. Evaluate model performance, conduct error analysis, and optimize response quality, latency, and scalability. Deploy and maintain AI services in cloud-based and containerized environments. Build scalable APIs and inference pipelines supporting real-time and batch-processing workloads. Monitor production systems, troubleshoot technical issues, and improve AI service reliability. Collaborate with Product, Engineering, Data, and Customer Success teams to translate business requirements into effective AI solutions. Participate in technical discussions, architecture reviews, and knowledge-sharing activities while identifying opportunities to adopt emerging AI technologies. Requirements 2–4 years of professional experience in Artificial Intelligence, Machine Learning, Data Science, or a related engineering discipline. Proven experience developing and deploying AI or machine learning solutions in production environments. Strong proficiency in Python and practical experience with machine learning and deep learning frameworks such as PyTorch or TensorFlow. Solid understanding of machine learning fundamentals, model evaluation techniques, and performance optimization. Hands-on experience building AI applications powered by Large Language Models (LLMs). Familiarity with Retrieval-Augmented Generation (RAG), embeddings, semantic search, and vector search concepts. Experience developing APIs using FastAPI, Flask, or similar frameworks. Understanding of software engineering best practices, version control, testing methodologies, and maintainable code development. Experience deploying AI models into production environments and familiarity with Docker and cloud platforms such as AWS, Azure, or GCP. Understanding of monitoring, observability, and AI system reliability. Strong analytical, critical-thinking, and problem-solving abilities. Excellent communication and collaboration skills, with the ability to work effectively in a fast-paced, cross-functional environment. Experience with LangChain, LangGraph, LlamaIndex, or comparable AI orchestration frameworks is an advantage. Familiarity with vector databases such as Pinecone, Qdrant, ChromaDB, Weaviate, or FAISS is preferred. Exposure to agent-based AI systems, workflow automation, MLOps practices, C",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/bea5c250-407e-4e04-8ecd-c70dc3712ba7",
+      "isLive": true
+    },
+    {
+      "id": 1134255115,
+      "externalId": "8b68b8b5-dba4-477e-bd5d-dfd8f992fdfd",
+      "title": "Key Account Manager",
+      "company": "Jobgether Partners",
+      "country": "الإمارات",
+      "region": "United Arab Emirates",
+      "location": "United Arab Emirates",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 2,
+      "maxExp": 10,
+      "category": "sales",
+      "age": "اليوم",
+      "publishedAt": "2026-12-23T12:22:05.193Z",
+      "skills": [
+        "Excel",
+        "Nursing",
+        "Clinical",
+        "Sales",
+        "Procurement"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Key Account Manager based in United Arab Emirates. The Key Account Manager will be responsible for managing a portfolio of strategic healthcare and medical device accounts, driving revenue growth and strengthening long-term customer relationships. This role covers the entire commercial process, from account planning and stakeholder engagement to product evaluations, negotiations, and order management. Working closely with clinical specialists and internal commercial teams, the successful candidate will support the adoption and effective utilization of innovative medical technologies. The position also involves maintaining a strong sales pipeline, delivering accurate forecasts, and identifying new business opportunities. The role offers the opportunity to contribute to improved patient care while working in a dynamic, internationally connected healthcare environment. This is a fully remote position based in the United Arab Emirates, with regular travel within the assigned territory. Accountabilities: Account Portfolio Management: Own and manage an assigned portfolio of healthcare accounts, taking responsibility for account coverage, sales performance, customer relationships, contracts, installations, and recurring consumable revenue. Revenue Growth: Achieve assigned revenue targets by developing account opportunities, strengthening existing partnerships, and identifying opportunities to expand product adoption. Customer Engagement: Build and maintain relationships with key hospital stakeholders, including clinical professionals, procurement teams, decision-makers, and other relevant contacts. Sales Pipeline Management: Maintain planned customer visit coverage and ensure the sales pipeline remains accurate, regularly updated, and sufficiently developed to support revenue objectives. Account Planning: Execute agreed account strategies and commercial plans, ensuring activities are aligned with regional priorities and business objectives. Product Evaluations and Deal Management: Coordinate product evaluations in collaboration with clinical support teams, manage commercial opportunities, and drive sales negotiations through to successful closure. Cross-Functional Collaboration: For senior-level responsibilities, lead complex, multi-departmental sales opportunities while coordinating the contributions of relevant internal teams. Sales Forecasting: Prepare and submit accurate monthly account-level forecasts, identify potential risks, and communicate changes that could affect commercial performance. Product Utilization: Partner with clinical specialists to support user certification, encourage appropriate product utilization, and optimize consumable stock management across the installed customer base. Tender Support: Identify relevant public and private sector tender opportunities, provide account intelligence, and support tender teams with the information required for successful submissions. Requirements Bachelor's degree in Life Sciences, Biomedical Engineering, Nursing, Pharmacy, Business, or a related discipline. At least 2 years of experience in medical device sales, healthcare sales, or a similar commercial role. Strong understanding of hospital environments, healthcare procurement processes, and medical technology sales cycles. Proven ability to manage strategic customer accounts, develop sales opportunities, and achieve revenue targets. Good knowledge of hospital stakeholder structures and decision-making processes, including public healthcare cluster committees where applicable. Ability to successfully complete the required product certifications within the first six months of employment. Fluency in both Arabic and English, with strong verbal and written communication skills. Excellent relationship-building, negotiation, presentation, and account management abilities. Strong organizational skills, c",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/8b68b8b5-dba4-477e-bd5d-dfd8f992fdfd",
+      "isLive": true
+    },
     {
       "id": 950612923,
       "externalId": "652f2b61-63ac-4b4b-a428-3e5ac6b02fa6",
@@ -585,7 +671,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "sales",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-22T17:31:00.286Z",
       "skills": [
         "Insurance",
@@ -612,7 +698,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "sales",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-22T17:30:35.430Z",
       "skills": [
         "Insurance",
@@ -639,7 +725,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "sales",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-22T17:30:10.104Z",
       "skills": [
         "Insurance",
@@ -810,7 +896,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-21T17:24:20.167Z",
       "skills": [
         "Python",
@@ -839,7 +925,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-21T17:00:16.854Z",
       "skills": [
         "SQL",
@@ -866,7 +952,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-21T13:51:05.930Z",
       "skills": [
         "SAP",
@@ -1045,7 +1131,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-18T14:30:13.171Z",
       "skills": [
         "Excel",
@@ -1075,7 +1161,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "healthcare",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-18T12:31:58.791Z",
       "skills": [
         "Excel",
@@ -1419,7 +1505,7 @@
       "minExp": 7,
       "maxExp": 15,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-17T17:26:35.365Z",
       "skills": [
         "Excel",
@@ -1447,7 +1533,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-17T12:48:21.644Z",
       "skills": [
         "Excel",
@@ -1729,7 +1815,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-16T17:38:32.055Z",
       "skills": [
         "Python",
@@ -1755,7 +1841,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "sales",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-16T12:35:02.630Z",
       "skills": [
         "Excel",
@@ -1786,7 +1872,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-16T10:47:32-05:00",
       "skills": [
         "Excel"
@@ -1811,7 +1897,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-16T10:47:32-05:00",
       "skills": [
         "Excel"
@@ -1950,7 +2036,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "general",
-      "age": "منذ 8 أيام",
+      "age": "منذ 9 أيام",
       "publishedAt": "2026-12-14T12:44:15.008Z",
       "skills": [
         "Excel",
@@ -1978,7 +2064,7 @@
       "minExp": 2,
       "maxExp": 3,
       "category": "sales",
-      "age": "منذ 8 أيام",
+      "age": "منذ 9 أيام",
       "publishedAt": "2026-12-14T12:38:30.766Z",
       "skills": [
         "JavaScript",
@@ -2009,7 +2095,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "legal",
-      "age": "منذ 9 أيام",
+      "age": "منذ 10 أيام",
       "publishedAt": "2026-12-13T17:10:37.450Z",
       "skills": [
         "Accounting",
@@ -2038,7 +2124,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 14 أيام",
+      "age": "منذ 15 أيام",
       "publishedAt": "2026-12-08T16:06:24.455Z",
       "skills": [
         "Education",
@@ -2066,7 +2152,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 14 أيام",
+      "age": "منذ 15 أيام",
       "publishedAt": "2026-12-08T15:44:36.807Z",
       "skills": [
         "Education",
@@ -2094,7 +2180,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 21 أيام",
+      "age": "منذ 22 أيام",
       "publishedAt": "2026-12-01T15:26:35.724Z",
       "skills": [
         "Excel",
@@ -2120,7 +2206,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 21 أيام",
+      "age": "منذ 22 أيام",
       "publishedAt": "2026-12-01T15:26:20.558Z",
       "skills": [
         "Sales"
@@ -2145,7 +2231,7 @@
       "minExp": 4,
       "maxExp": 6,
       "category": "marketing",
-      "age": "منذ 23 أيام",
+      "age": "منذ 24 أيام",
       "publishedAt": "2026-11-29T15:26:15.556Z",
       "skills": [
         "Excel",
@@ -2174,7 +2260,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 28 أيام",
+      "age": "منذ 29 أيام",
       "publishedAt": "2026-11-24T16:16:36.784Z",
       "skills": [
         "Excel",
@@ -2200,7 +2286,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 33 أيام",
+      "age": "منذ 34 أيام",
       "publishedAt": "2026-11-19T17:22:11.306Z",
       "skills": [
         "Excel",
@@ -2228,7 +2314,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 34 أيام",
+      "age": "منذ 35 أيام",
       "publishedAt": "2026-11-18T16:10:01.940Z",
       "skills": [
         "SAP",
@@ -2259,7 +2345,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "technology",
-      "age": "منذ 36 أيام",
+      "age": "منذ 37 أيام",
       "publishedAt": "2026-11-16T14:55:16.967Z",
       "skills": [
         "Excel"
@@ -2284,7 +2370,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 40 أيام",
+      "age": "منذ 41 أيام",
       "publishedAt": "2026-11-12T11:01:45.581Z",
       "skills": [
         "Sales",
@@ -2312,7 +2398,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 42 أيام",
+      "age": "منذ 43 أيام",
       "publishedAt": "2026-11-10T09:37:49-05:00",
       "skills": [
         "Excel",
@@ -2338,7 +2424,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 42 أيام",
+      "age": "منذ 43 أيام",
       "publishedAt": "2026-11-10T09:37:49-05:00",
       "skills": [
         "Excel",
@@ -2364,7 +2450,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 46 أيام",
+      "age": "منذ 47 أيام",
       "publishedAt": "2026-11-06T11:47:12.630Z",
       "skills": [
         "Sales"
@@ -2401,35 +2487,6 @@
       "isLive": true
     },
     {
-      "id": 3849922362,
-      "externalId": "5905d439-7c46-47a0-94f2-0c681210d9ab",
-      "title": "Senior Russian Legal Linguist",
-      "company": "Welo Data",
-      "country": "عُمان",
-      "region": "Spain / Italy / France / Greece / Romania / Ireland / United Kingdom / Portugal / Argentina / Germany",
-      "location": "Spain / Italy / France / Greece / Romania / Ireland / United Kingdom / Portugal / Argentina / Germany",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 5,
-      "maxExp": 13,
-      "category": "legal",
-      "age": "منذ 54 أيام",
-      "publishedAt": "2026-10-29T18:19:21.691Z",
-      "skills": [
-        "Excel",
-        "Education",
-        "Content",
-        "Compliance",
-        "Translation"
-      ],
-      "description": "Park IP, a Welo Global brand, is a global IP solutions partner built for modern intellectual property work. The company enables legal teams to protect intellectual assets with accuracy, clarity, and confidence across jurisdictions. Trusted by Am Law 200 firms and Fortune 500 corporate legal departments, Park IP combines deep IP expertise with AI-powered workflows that reduce risk, improve predictability, and deliver greater visibility and control across the IP lifecycle, from prosecution to litigation and compliance. Its Legal Studio platform strengthens portfolio management through jurisdiction-specific coordination and real-time oversight, while experienced IP professionals remain accountable for quality and judgment. Operating under ISO-aligned quality and security standards, Park IP advances a disciplined and transparent approach to managing intellectual property worldwide. parkip.com Role Overview The Senior Russian Legal Linguist ensures high-quality Russian-language deliverables by managing translation and copy-editing tasks, coordinating with freelancers and agencies, and maintaining key language resources. They handle terminology and style queries, collaborate with clients and internal teams to improve workflows, and support overall quality efforts through editing and error arbitration. Main Responsibilities - Performing copy-editing tasks on assigned projects or accounts - Performing on-demand translation tasks - Performing lead linguist role on assigned accounts - Taking ownership of deliveries that were translated internally or by external partners for one or more accounts into their target language - Preparing, managing, and maintaining language materials—such as glossaries, style guides, and work instructions—to ensure they remain high-quality, accurate, and up to date for each account or project - Managing project-related queries - Ensuring good interaction among team members and resolving questions on terminology and language matters - Coordinating with freelancers, agencies and internal linguists on assigned projects or accounts - Testing and qualifying new freelancers and vendors as required - Developing and training internal linguists, as well as new and existing freelancers, in alignment with account requirements and Welo Global's standards - Interacting with clients on linguistic matters as required - Participating in the development of new and improved working processes. -Propose process improvements. - Meeting or exceeding key performance metrics related to productivity, on-time delivery, and quality - Achieving the goals set by the Team Manager Requirements - Education Level: University degree in Translation, Applied Languages, Linguistics, or a related field — or an equivalent combination of education and experience - Native-level proficiency in Russian - Fluent in English, both written and spoken - 8+ years of relevant experience in translation, localization, editing, or content writing - 5+ years of experience in linguistic review and copy-editing - Thorough understanding of the localization process - Excellent knowledge of terminology used in legal materials (intellectual property, patents, agreements, trademarks, copyright, IP litigation, among others) - Experience serving as a subject-matter expert for assigned content specialties, service lines, and processes - Excellent user experience with standard CAT tools (e.g., XTM, SDL Trados Studio) and with issue-tracking and query-management tools (e.g., JIRA) - Excellent user experience of standard software, such as Windows and Office applications - Ability to learn new localization tools and applications quickly - Ability to give clear, concise and constructive feedback - Ability to coordinate internal and external translators - Excellent interpersonal, written and verbal communication skills - Ability and willingness to train/teach others and pass on knowledge - Ability to work with tight deadlines - Excellent problem solving skills - Ability to effe",
-      "source": "Lever · Welo Data",
-      "externalUrl": "https://jobs.lever.co/weloglobal/5905d439-7c46-47a0-94f2-0c681210d9ab",
-      "isLive": true
-    },
-    {
       "id": 4127200878,
       "externalId": "4b587864-111c-44fc-b7c6-643eaac66abe",
       "title": "Outbound Sales Development Representative (Maritime)",
@@ -2444,7 +2501,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 54 أيام",
+      "age": "منذ 55 أيام",
       "publishedAt": "2026-10-29T15:45:59.006Z",
       "skills": [
         "SAP",
@@ -2559,7 +2616,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 71 أيام",
+      "age": "منذ 72 أيام",
       "publishedAt": "2026-10-12T12:22:58.148Z",
       "skills": [
         "Excel",
@@ -2588,7 +2645,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 75 أيام",
+      "age": "منذ 76 أيام",
       "publishedAt": "2026-10-08T13:58:08.204Z",
       "skills": [
         "SAP",
@@ -2619,7 +2676,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 75 أيام",
+      "age": "منذ 76 أيام",
       "publishedAt": "2026-10-08T13:52:32.927Z",
       "skills": [
         "SAP",
@@ -2650,7 +2707,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 75 أيام",
+      "age": "منذ 76 أيام",
       "publishedAt": "2026-10-08T13:36:09.377Z",
       "skills": [
         "Audit",
@@ -2679,7 +2736,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 75 أيام",
+      "age": "منذ 76 أيام",
       "publishedAt": "2026-10-08T11:51:46.180Z",
       "skills": [
         "SAP",
@@ -2710,7 +2767,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 81 أيام",
+      "age": "منذ 82 أيام",
       "publishedAt": "2026-10-02T11:45:47.851Z",
       "skills": [
         "Excel",
@@ -2786,7 +2843,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 90 أيام",
+      "age": "منذ 91 أيام",
       "publishedAt": "2026-09-23T17:48:28.416Z",
       "skills": [
         "Content"
@@ -2862,7 +2919,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 92 أيام",
+      "age": "منذ 93 أيام",
       "publishedAt": "2026-09-21T12:10:38.082Z",
       "skills": [
         "Excel",
@@ -2945,7 +3002,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 111 أيام",
+      "age": "منذ 112 أيام",
       "publishedAt": "2026-09-02T12:36:44.958Z",
       "skills": [
         "Excel",
@@ -2973,7 +3030,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 112 أيام",
+      "age": "منذ 113 أيام",
       "publishedAt": "2026-09-01T14:12:37.987Z",
       "skills": [
         "Research",
@@ -3001,7 +3058,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 112 أيام",
+      "age": "منذ 113 أيام",
       "publishedAt": "2026-09-01T14:08:50.668Z",
       "skills": [
         "Research",
@@ -3059,7 +3116,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 119 أيام",
+      "age": "منذ 120 أيام",
       "publishedAt": "2026-08-25T11:15:50.932Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -3141,7 +3198,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 131 أيام",
+      "age": "منذ 132 أيام",
       "publishedAt": "2026-08-13T12:01:07.661Z",
       "skills": [
         "Operations"
@@ -3166,7 +3223,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 141 أيام",
+      "age": "منذ 142 أيام",
       "publishedAt": "2026-08-03T11:28:28.426Z",
       "skills": [
         "Operations",
@@ -3192,7 +3249,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 141 أيام",
+      "age": "منذ 142 أيام",
       "publishedAt": "2026-08-03T11:24:13.619Z",
       "skills": [
         "React",
@@ -3246,7 +3303,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 155 أيام",
+      "age": "منذ 156 أيام",
       "publishedAt": "2026-07-20T11:17:12.203Z",
       "skills": [
         "Research",
@@ -3274,7 +3331,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 159 أيام",
+      "age": "منذ 160 أيام",
       "publishedAt": "2026-07-16T12:44:59.788Z",
       "skills": [
         "Content",
@@ -3300,7 +3357,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 161 أيام",
+      "age": "منذ 162 أيام",
       "publishedAt": "2026-07-14T17:21:56.371Z",
       "skills": [
         "Research",
@@ -3326,7 +3383,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "translation",
-      "age": "منذ 167 أيام",
+      "age": "منذ 168 أيام",
       "publishedAt": "2026-07-08T12:41:35.292Z",
       "skills": [
         "Excel",
@@ -3467,7 +3524,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 265 أيام",
+      "age": "منذ 266 أيام",
       "publishedAt": "2026-04-01T13:34:53.536Z",
       "skills": [
         "Research",
@@ -3523,7 +3580,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "education",
-      "age": "منذ 571 أيام",
+      "age": "منذ 572 أيام",
       "publishedAt": "2025-05-30T14:36:01.234Z",
       "skills": [
         "Content"
@@ -3602,7 +3659,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 908 أيام",
+      "age": "منذ 909 أيام",
       "publishedAt": "2024-06-27T12:18:56.852Z",
       "skills": [
         "Finance",
@@ -3632,7 +3689,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 944 أيام",
+      "age": "منذ 945 أيام",
       "publishedAt": "2024-05-22T12:17:49.028Z",
       "skills": [
         "Excel",
