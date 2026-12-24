@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:57:54.368Z",
+  "generatedAt": "2026-12-24T03:17:01.438Z",
   "total": 119,
   "feeds": 13,
   "jobs": [
@@ -1191,7 +1191,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-18T02:12:32.550Z",
       "skills": [
         "JavaScript",
@@ -1222,7 +1222,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-18T02:08:22.049Z",
       "skills": [
         "Excel",
@@ -1252,7 +1252,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "media",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-18T02:04:56.885Z",
       "skills": [
         "Research",
@@ -1280,7 +1280,7 @@
       "minExp": 1,
       "maxExp": 9,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-18T01:32:28.995Z",
       "skills": [
         "Excel",
