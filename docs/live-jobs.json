@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T02:36:37.102Z",
-  "total": 124,
+  "generatedAt": "2026-12-25T09:31:47.956Z",
+  "total": 125,
   "feeds": 13,
   "jobs": [
     {
@@ -45,7 +45,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-24T09:08:37.068Z",
       "skills": [
         "Marketing",
@@ -72,7 +72,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-24T08:08:48.525Z",
       "skills": [
         "Excel",
@@ -100,7 +100,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "projects",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-24T08:06:29.453Z",
       "skills": [
         "Python",
@@ -127,7 +127,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "sales",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-24T08:05:02.203Z",
       "skills": [
         "Excel",
@@ -154,7 +154,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-24T07:52:44.479Z",
       "skills": [
         "Excel"
@@ -179,7 +179,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "technology",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-24T07:41:23.627Z",
       "skills": [
         "Excel",
@@ -206,7 +206,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "technology",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-24T07:40:46.699Z",
       "skills": [
         "Excel",
@@ -233,7 +233,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "creative",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-24T07:38:59.014Z",
       "skills": [
         "SAP",
@@ -262,7 +262,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "administration",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-24T06:15:37.178Z",
       "skills": [
         "Excel",
@@ -291,7 +291,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-24T06:09:35.906Z",
       "skills": [
         "Excel",
@@ -320,7 +320,7 @@
       "minExp": 5,
       "maxExp": 10,
       "category": "technology",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-24T05:36:02.858Z",
       "skills": [
         "SAP",
@@ -347,7 +347,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-24T04:13:41.842Z",
       "skills": [
         "Python",
@@ -375,7 +375,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-24T04:12:12.248Z",
       "skills": [
         "SAP",
@@ -521,7 +521,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "manufacturing",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T08:57:38.124Z",
       "skills": [
         "Excel",
@@ -551,7 +551,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T08:44:18.851Z",
       "skills": [
         "Excel",
@@ -579,7 +579,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "healthcare",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T08:42:05.807Z",
       "skills": [
         "Clinical",
@@ -606,7 +606,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T08:42:03.971Z",
       "skills": [
         "Python",
@@ -637,7 +637,7 @@
       "minExp": 1,
       "maxExp": 9,
       "category": "general",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T08:40:07.860Z",
       "skills": [
         "Python",
@@ -667,7 +667,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "security",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T08:32:16.137Z",
       "skills": [
         "Compliance",
@@ -694,7 +694,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T08:30:33.181Z",
       "skills": [
         "Excel",
@@ -725,7 +725,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T08:28:40.479Z",
       "skills": [
         "Content"
@@ -750,7 +750,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "civil",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T08:24:53.658Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -775,7 +775,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T08:17:44.025Z",
       "skills": [
         "Python",
@@ -805,7 +805,7 @@
       "minExp": 5,
       "maxExp": 10,
       "category": "sales",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T08:14:00.315Z",
       "skills": [
         "Insurance",
@@ -833,7 +833,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T08:11:28.225Z",
       "skills": [
         "Python",
@@ -863,7 +863,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T08:03:32.011Z",
       "skills": [
         "SAP",
@@ -892,7 +892,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T07:56:56.298Z",
       "skills": [
         "Excel",
@@ -920,7 +920,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "general",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T06:12:18.736Z",
       "skills": [
         "React",
@@ -949,7 +949,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T05:56:54.286Z",
       "skills": [
         "React",
@@ -977,7 +977,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T05:54:42.681Z",
       "skills": [
         "SQL",
@@ -1005,7 +1005,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "customer",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T05:06:03.453Z",
       "skills": [
         "Excel",
@@ -1034,7 +1034,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "customer",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-23T05:04:24.917Z",
       "skills": [
         "Excel"
@@ -1169,7 +1169,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-22T09:12:40.145Z",
       "skills": [
         "SQL",
@@ -1197,7 +1197,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "hr",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-22T08:09:20.902Z",
       "skills": [
         "SAP",
@@ -1226,7 +1226,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-22T06:31:17.574Z",
       "skills": [
         "React",
@@ -1255,7 +1255,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-22T06:22:10.350Z",
       "skills": [
         "Excel",
@@ -1399,7 +1399,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "sales",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-21T09:14:08.344Z",
       "skills": [
         "Excel",
@@ -1413,6 +1413,34 @@
       "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for an EMEA Commercial Account Executive based in Romania. In this role, you will drive commercial growth across Europe, the Middle East, and Africa, focusing primarily on acquiring new customers and expanding existing accounts. You will manage the entire sales cycle, from prospecting and initial discovery to negotiation and closing, while building strong relationships with key decision-makers. Working closely with Sales Development, Sales Engineering, Customer Success, and regional channel partners, you will identify opportunities and deliver tailored solutions to business needs. You will engage with organizations across multiple industries, helping them address software security, compliance, and end-of-life technology challenges. This is an opportunity to contribute directly to regional revenue growth in a fast-paced, remote-first environment. Accountabilities: Build, develop, and manage a pipeline of new commercial accounts across EMEA, with a primary focus on new customer acquisition. Identify and engage prospects using relevant buying signals, including software end-of-life deadlines, security vulnerabilities, and upcoming audit or compliance requirements. Execute multi-channel prospecting strategies through email, phone, and LinkedIn, collaborating with regional Sales Development Representatives on inbound and outbound opportunities. Manage the full sales cycle, including discovery calls, technical demonstrations, business case development, proposals, negotiations, and contract closures. Develop existing commercial accounts through renewals, upselling, and cross-selling additional products and services, in collaboration with Customer Success. Navigate European procurement processes, security questionnaires, and data protection requirements. Collaborate with EMEA channel partners to develop partner-sourced opportunities and drive joint sales initiatives. Maintain accurate customer and pipeline records in Salesforce, ensuring reliable weekly forecasting and sales reporting. Share market insights and customer feedback with Sales, Marketing, and Product teams to improve positioning, messaging, and commercial offerings. Requirements: 2–4 years of experience as a quota-carrying Account Executive in B2B software sales, with experience selling across the EMEA region. Demonstrated ability to meet or exceed sales targets, with a proven track record of independently sourcing and closing new business. Experience managing a relatively high volume of mid-market or commercial deals with shorter sales cycles. Confidence selling technical solutions to engineering, IT, and cybersecurity decision-makers. Strong hands-on experience with Salesforce, particularly pipeline management, CRM administration, and sales forecasting. Working knowledge of structured sales qualification methodologies such as MEDDICC, BANT, or similar frameworks. Fluent English, with excellent verbal and written communication, negotiation, and relationship-building skills. Professional fluency in German or French is preferred; Dutch or Spanish is considered an additional advantage. Previous experience in software security, open-source technologies, or developer tools is a plus. Familiarity with European cybersecurity and compliance regulations, including NIS2, DORA, the Cyber Resilience Act, and GDPR, is advantageous. Experience using Gong is strongly preferred, while familiarity with Clay, LinkedIn Sales Navigator, and Claude AI is also beneficial. Experience working in a fast-growing, remote-first organization is an advantage. Benefits: Fully remote working environment within the EMEA region. Opportunity to take ownership of commercial sales activities across a diverse international market. Exposure to innovative software security, open-source technologies, and developer-focused solutions. Close collaboration with cross-functional teams and reg",
       "source": "Lever · Jobgether Partners",
       "externalUrl": "https://jobs.lever.co/jobgether/45f2f00f-29e4-4c7f-bcd9-425c1e4a91f8",
+      "isLive": true
+    },
+    {
+      "id": 4077120854,
+      "externalId": "32023f0f-9fea-4ad8-93cf-5c07f0033ce8",
+      "title": "Multilingual AI Data Annotator & Evaluator - Saudi Arabic",
+      "company": "RWS",
+      "country": "الخليج / الشرق الأوسط",
+      "region": "Beijing / Hong Kong / Shanghai / Shenzhen",
+      "location": "Beijing / Hong Kong / Shanghai / Shenzhen",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "technology",
+      "age": "منذ 4 أيام",
+      "publishedAt": "2026-12-21T07:46:35.939Z",
+      "skills": [
+        "Content",
+        "Recruitment",
+        "Compliance",
+        "Translation"
+      ],
+      "description": "Job Responsibilities You will work on multilingual text and audio AI data tasks, including annotation, proofreading, transcription and evaluation in accordance with project guidelines. Task types will be assigned based on project demands: Text tasks: Multilingual translation and proofreading, intent labeling, entity extraction, dialogue tagging, LLM response rating and evaluation, fact-checking, Q&A pair creation, content compliance review. Audio tasks: Multilingual ASR transcription, transcript error correction and proofreading, speaker diarization tagging, audio quality evaluation, emotion tagging, language verification. Project guidelines and trial tasks will be provided before formal assignment. You need to deliver work in line with quality standards, sign an NDA and protect all project materials. Requirements Bachelor’s degree or above. Proficient in Saudi Arabic, with native-level fluent Chinese reading and writing skills. Strong linguistic intuition, meticulous and rigorous; able to spot lexical, grammatical and expression errors in target languages. Own laptop with stable internet access for remote work; flexible schedule and ability to meet delivery deadlines. Willing to sign an NDA; all project audio and text materials must not be shared externally. Preferred qualifications: Prior experience in transcription, annotation, translation, linguistic review or AI evaluation. Reside in mainland China. Job Notes Work model: Fully remote freelance, no on-site requirement. Payment: Paid by task type (audio duration / text volume / evaluation items). Rates for each project will be shared in advance. Recruitment type: Talent pool recruitment. Shortlisted candidates will be added to our resource pool. We will arrange training, trial tasks and work assignments once matching language projects become available. Suitable for: Foreign language majors, overseas returnees, language practitioners, university foreign language instructors, etc. Application Remarks Please state in your CV: target language(s) you master, listening/speaking/reading/writing proficiency, available weekly hours and relevant experience (if any).",
+      "source": "Lever · RWS",
+      "externalUrl": "https://jobs.lever.co/rws/32023f0f-9fea-4ad8-93cf-5c07f0033ce8",
       "isLive": true
     },
     {
@@ -1430,7 +1458,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-21T06:59:57.500Z",
       "skills": [
         "Excel",
@@ -1459,7 +1487,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-21T06:59:21.105Z",
       "skills": [
         "Excel",
@@ -1519,7 +1547,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-18T07:13:39.673Z",
       "skills": [
         "Finance",
@@ -1548,7 +1576,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-18T06:48:22.071Z",
       "skills": [
         "SAP",
@@ -1723,7 +1751,7 @@
       "minExp": 15,
       "maxExp": 23,
       "category": "operations",
-      "age": "منذ 7 أيام",
+      "age": "منذ 8 أيام",
       "publishedAt": "2026-12-17T06:58:21.733Z",
       "skills": [
         "Excel",
@@ -1751,7 +1779,7 @@
       "minExp": 15,
       "maxExp": 23,
       "category": "general",
-      "age": "منذ 7 أيام",
+      "age": "منذ 8 أيام",
       "publishedAt": "2026-12-17T06:51:20.210Z",
       "skills": [
         "Excel",
@@ -2301,7 +2329,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 48 أيام",
+      "age": "منذ 49 أيام",
       "publishedAt": "2026-11-06T06:08:36.084Z",
       "skills": [
         "Excel",
@@ -2411,7 +2439,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "technology",
-      "age": "منذ 71 أيام",
+      "age": "منذ 72 أيام",
       "publishedAt": "2026-10-14T06:30:36.925Z",
       "skills": [
         "SQL",
@@ -2619,7 +2647,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 91 أيام",
+      "age": "منذ 92 أيام",
       "publishedAt": "2026-09-24T09:23:39.128Z",
       "skills": [
         "Content"
@@ -2644,7 +2672,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 91 أيام",
+      "age": "منذ 92 أيام",
       "publishedAt": "2026-09-24T09:19:29.053Z",
       "skills": [
         "Content"
@@ -2694,7 +2722,7 @@
       "minExp": 10,
       "maxExp": 12,
       "category": "technology",
-      "age": "منذ 92 أيام",
+      "age": "منذ 93 أيام",
       "publishedAt": "2026-09-23T05:08:30.489Z",
       "skills": [
         "Operations",
@@ -2747,7 +2775,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 100 أيام",
+      "age": "منذ 101 أيام",
       "publishedAt": "2026-09-15T08:48:16.824Z",
       "skills": [
         "Finance",
@@ -2887,7 +2915,7 @@
       "minExp": 6,
       "maxExp": 14,
       "category": "finance",
-      "age": "منذ 114 أيام",
+      "age": "منذ 115 أيام",
       "publishedAt": "2026-09-01T07:45:14.868Z",
       "skills": [
         "Excel",
@@ -2942,7 +2970,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 127 أيام",
+      "age": "منذ 128 أيام",
       "publishedAt": "2026-08-19T09:20:20.297Z",
       "skills": [
         "Excel",
@@ -2972,7 +3000,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 128 أيام",
+      "age": "منذ 129 أيام",
       "publishedAt": "2026-08-18T08:10:56.768Z",
       "skills": [
         "SAP",
@@ -3076,7 +3104,7 @@
       "minExp": 4,
       "maxExp": 6,
       "category": "sales",
-      "age": "منذ 146 أيام",
+      "age": "منذ 147 أيام",
       "publishedAt": "2026-07-31T05:49:03.529Z",
       "skills": [
         "Excel",
@@ -3212,7 +3240,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 170 أيام",
+      "age": "منذ 171 أيام",
       "publishedAt": "2026-07-07T09:06:51.302Z",
       "skills": [
         "Content",
@@ -3294,7 +3322,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 262 أيام",
+      "age": "منذ 263 أيام",
       "publishedAt": "2026-04-06T09:05:43.236Z",
       "skills": [
         "Audit",
