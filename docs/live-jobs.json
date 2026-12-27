@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T16:39:33.745Z",
-  "total": 119,
+  "generatedAt": "2026-12-27T21:02:48.958Z",
+  "total": 115,
   "feeds": 13,
   "jobs": [
     {
@@ -1045,87 +1045,6 @@
       "isLive": true
     },
     {
-      "id": 3284747849,
-      "externalId": "2185d289-f378-443d-b955-397093f7d0b5",
-      "title": "Channel Sales Engineer - UAE",
-      "company": "Jobgether Partners",
-      "country": "الخليج / الشرق الأوسط",
-      "region": "Atlanta",
-      "location": "Atlanta",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 2,
-      "maxExp": 10,
-      "category": "sales",
-      "age": "منذ 4 أيام",
-      "publishedAt": "2026-12-22T17:31:00.286Z",
-      "skills": [
-        "Insurance",
-        "Education",
-        "Sales"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Channel Sales Engineer - UAE based in Atlanta, GA. The Channel Sales Engineer will support the growth and success of a regional and national cybersecurity partner ecosystem. In this role, you will work closely with resellers, distributors, and channel partners to drive technical adoption and strengthen sales capabilities. You will serve as a trusted technical advisor, delivering product demonstrations, training sessions, and proof-of-concept engagements. By combining cybersecurity expertise with commercial insight, you will help partners position solutions and address complex customer requirements. You will also collaborate with sales, product, and engineering teams to identify opportunities and improve solution capabilities. This position offers the opportunity to contribute to cybersecurity initiatives while building strong relationships across a dynamic partner network. Accountabilities: Serve as the primary technical resource for channel partners, providing pre-sales consultation and delivering demonstrations of cybersecurity solutions. Conduct technical training sessions, workshops, and enablement activities to strengthen partners’ ability to sell and support solutions. Develop technical sales strategies and support proof-of-concept deployments that demonstrate product capabilities and business value. Collaborate with channel sales managers to identify, assess, and qualify partner opportunities. Work with resellers, distributors, and other partners to understand their technical needs, capabilities, and go-to-market strategies. Provide technical guidance and mentorship to partner sales engineers and technical teams. Support partners in responding to customer requirements, requests for proposals, and security assessments. Equip partners with the documentation, resources, and technical support needed to drive successful sales engagements. Monitor cybersecurity threats, industry developments, and competitive solutions to strengthen technical positioning. Gather feedback from partners and customers and communicate relevant insights to product management and engineering teams to support product improvements. Design and advise on network data visibility architectures, including traffic delivery from TAPs, SPAN sources, and network packet brokers to security and monitoring tools. Support network data feed planning across data center and cloud environments, including capacity considerations, decryption, and cloud traffic mirroring. Requirements At least 2 years of experience in cybersecurity, technical sales, or sales engineering. Strong understanding of networking and security technologies, including firewalls, EDR/XDR, SASE, SIEM, IAM, cloud security, and zero-trust architectures. Hands-on experience with security and networking solutions, including the ability to conduct live product demonstrations and proof-of-concept deployments. Strong communication and presentation skills, with the ability to explain complex technical concepts to both technical and non-technical audiences. Proven ability to build trusted relationships with partners and customers and influence technical and commercial decisions. Experience working with resellers, managed security service providers (MSSPs), or distributors within a channel or partner ecosystem. Strong problem-solving skills and the ability to approach technical challenges strategically. Familiarity with cloud platforms such as AWS, Azure, or Google Cloud and security frameworks such as NIST and MITRE ATT&CK. Knowledge of network data feed architecture, including packet-level networking, network TAPs, SPAN sources, and network packet brokers, is relevant to the role. Hands-on experience with network packet broker and TAP platforms such as Gigamon, Keysight, cPacket, or Arista is an advantage. Ability to plan network visibility capacity, decryption, and cloud mirrori",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/2185d289-f378-443d-b955-397093f7d0b5",
-      "isLive": true
-    },
-    {
-      "id": 1944669883,
-      "externalId": "9c326c1a-2bc9-4266-8649-94d5833a26c9",
-      "title": "Channel Sales Engineer - UAE",
-      "company": "Jobgether Partners",
-      "country": "الخليج / الشرق الأوسط",
-      "region": "San Francisco Bay Area",
-      "location": "San Francisco Bay Area",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 2,
-      "maxExp": 10,
-      "category": "sales",
-      "age": "منذ 4 أيام",
-      "publishedAt": "2026-12-22T17:30:35.430Z",
-      "skills": [
-        "Insurance",
-        "Education",
-        "Sales"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Channel Sales Engineer - UAE based in San Francisco Bay Area, CA. The Channel Sales Engineer will support the growth and success of a regional and national cybersecurity partner ecosystem. In this role, you will work closely with resellers, distributors, and channel partners to drive technical adoption and strengthen sales capabilities. You will serve as a trusted technical advisor, delivering product demonstrations, training sessions, and proof-of-concept engagements. By combining cybersecurity expertise with commercial insight, you will help partners position solutions and address complex customer requirements. You will also collaborate with sales, product, and engineering teams to identify opportunities and improve solution capabilities. This position offers the opportunity to contribute to cybersecurity initiatives while building strong relationships across a dynamic partner network. Accountabilities: Serve as the primary technical resource for channel partners, providing pre-sales consultation and delivering demonstrations of cybersecurity solutions. Conduct technical training sessions, workshops, and enablement activities to strengthen partners’ ability to sell and support solutions. Develop technical sales strategies and support proof-of-concept deployments that demonstrate product capabilities and business value. Collaborate with channel sales managers to identify, assess, and qualify partner opportunities. Work with resellers, distributors, and other partners to understand their technical needs, capabilities, and go-to-market strategies. Provide technical guidance and mentorship to partner sales engineers and technical teams. Support partners in responding to customer requirements, requests for proposals, and security assessments. Equip partners with the documentation, resources, and technical support needed to drive successful sales engagements. Monitor cybersecurity threats, industry developments, and competitive solutions to strengthen technical positioning. Gather feedback from partners and customers and communicate relevant insights to product management and engineering teams to support product improvements. Design and advise on network data visibility architectures, including traffic delivery from TAPs, SPAN sources, and network packet brokers to security and monitoring tools. Support network data feed planning across data center and cloud environments, including capacity considerations, decryption, and cloud traffic mirroring. Requirements At least 2 years of experience in cybersecurity, technical sales, or sales engineering. Strong understanding of networking and security technologies, including firewalls, EDR/XDR, SASE, SIEM, IAM, cloud security, and zero-trust architectures. Hands-on experience with security and networking solutions, including the ability to conduct live product demonstrations and proof-of-concept deployments. Strong communication and presentation skills, with the ability to explain complex technical concepts to both technical and non-technical audiences. Proven ability to build trusted relationships with partners and customers and influence technical and commercial decisions. Experience working with resellers, managed security service providers (MSSPs), or distributors within a channel or partner ecosystem. Strong problem-solving skills and the ability to approach technical challenges strategically. Familiarity with cloud platforms such as AWS, Azure, or Google Cloud and security frameworks such as NIST and MITRE ATT&CK. Knowledge of network data feed architecture, including packet-level networking, network TAPs, SPAN sources, and network packet brokers, is relevant to the role. Hands-on experience with network packet broker and TAP platforms such as Gigamon, Keysight, cPacket, or Arista is an advantage. Ability to plan network visibility capacity, decryption, an",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/9c326c1a-2bc9-4266-8649-94d5833a26c9",
-      "isLive": true
-    },
-    {
-      "id": 4277650849,
-      "externalId": "19119117-1f72-48dd-a87a-5b747d49c7b9",
-      "title": "Channel Sales Engineer - UAE",
-      "company": "Jobgether Partners",
-      "country": "الخليج / الشرق الأوسط",
-      "region": "New York, NY",
-      "location": "New York, NY",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 2,
-      "maxExp": 10,
-      "category": "sales",
-      "age": "منذ 4 أيام",
-      "publishedAt": "2026-12-22T17:30:10.104Z",
-      "skills": [
-        "Insurance",
-        "Education",
-        "Sales"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Channel Sales Engineer - UAE based in New York, NY. The Channel Sales Engineer will support the growth and success of a regional and national cybersecurity partner ecosystem. In this role, you will work closely with resellers, distributors, and channel partners to drive technical adoption and strengthen sales capabilities. You will serve as a trusted technical advisor, delivering product demonstrations, training sessions, and proof-of-concept engagements. By combining cybersecurity expertise with commercial insight, you will help partners position solutions and address complex customer requirements. You will also collaborate with sales, product, and engineering teams to identify opportunities and improve solution capabilities. This position offers the opportunity to contribute to cybersecurity initiatives while building strong relationships across a dynamic partner network. Accountabilities: Serve as the primary technical resource for channel partners, providing pre-sales consultation and delivering demonstrations of cybersecurity solutions. Conduct technical training sessions, workshops, and enablement activities to strengthen partners’ ability to sell and support solutions. Develop technical sales strategies and support proof-of-concept deployments that demonstrate product capabilities and business value. Collaborate with channel sales managers to identify, assess, and qualify partner opportunities. Work with resellers, distributors, and other partners to understand their technical needs, capabilities, and go-to-market strategies. Provide technical guidance and mentorship to partner sales engineers and technical teams. Support partners in responding to customer requirements, requests for proposals, and security assessments. Equip partners with the documentation, resources, and technical support needed to drive successful sales engagements. Monitor cybersecurity threats, industry developments, and competitive solutions to strengthen technical positioning. Gather feedback from partners and customers and communicate relevant insights to product management and engineering teams to support product improvements. Design and advise on network data visibility architectures, including traffic delivery from TAPs, SPAN sources, and network packet brokers to security and monitoring tools. Support network data feed planning across data center and cloud environments, including capacity considerations, decryption, and cloud traffic mirroring. Requirements At least 2 years of experience in cybersecurity, technical sales, or sales engineering. Strong understanding of networking and security technologies, including firewalls, EDR/XDR, SASE, SIEM, IAM, cloud security, and zero-trust architectures. Hands-on experience with security and networking solutions, including the ability to conduct live product demonstrations and proof-of-concept deployments. Strong communication and presentation skills, with the ability to explain complex technical concepts to both technical and non-technical audiences. Proven ability to build trusted relationships with partners and customers and influence technical and commercial decisions. Experience working with resellers, managed security service providers (MSSPs), or distributors within a channel or partner ecosystem. Strong problem-solving skills and the ability to approach technical challenges strategically. Familiarity with cloud platforms such as AWS, Azure, or Google Cloud and security frameworks such as NIST and MITRE ATT&CK. Knowledge of network data feed architecture, including packet-level networking, network TAPs, SPAN sources, and network packet brokers, is relevant to the role. Hands-on experience with network packet broker and TAP platforms such as Gigamon, Keysight, cPacket, or Arista is an advantage. Ability to plan network visibility capacity, decryption, and cloud mirror",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/19119117-1f72-48dd-a87a-5b747d49c7b9",
-      "isLive": true
-    },
-    {
       "id": 1614071034,
       "externalId": "728a9192-7cdf-4538-9172-ed4a5c64d4dc",
       "title": "English to Romanian Automotive Linguist",
@@ -1180,35 +1099,6 @@
       "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior SQL Server Database Consultant based in Romania. As a Senior SQL Server Database Consultant, you will play a key role in delivering reliable, high-performing database solutions for a diverse portfolio of clients. You will work with Microsoft SQL Server technologies to design, implement, administer, and optimize complex database environments. Collaborating with experienced technical teams, you will help organizations strengthen their data infrastructure, improve operational efficiency, and maintain business continuity. The role combines hands-on database administration, troubleshooting, performance optimization, and cloud technology expertise. You will also advise clients on technical best practices while contributing to innovative projects and continuous service improvements. Accountabilities: Coordinate, analyze, design, implement, and administer IT solutions built on Microsoft's Data Platform, ensuring reliability, scalability, and performance. Configure, maintain, and optimize SQL Server database environments while recommending best practices to improve operational processes and service delivery. Manage database backup procedures, recovery strategies, disaster recovery plans, and high-availability solutions to ensure business continuity. Monitor database systems through proactive daily checks, respond to alerts, investigate incidents, and resolve operational and performance-related issues. Support SQL Server database services, including replication, log shipping, mirroring, clustering, and Always On Availability Groups. Communicate technical updates, project progress, and planned activities clearly to clients and internal stakeholders. Deliver technical training sessions and share knowledge with customers and colleagues through presentations and documentation. Participate in an on-call rotation to provide operational support and maintain service reliability. Contribute to technical project roadmaps, cloud initiatives, and continuous improvements across database and application infrastructure. Requirements Demonstrated experience installing, configuring, upgrading, and administering Microsoft SQL Server databases, including migrations from older versions such as SQL Server 2008 through newer releases. Strong expertise in SQL Server administration, including server and database storage management, database configuration, and third-party management tools. Proven experience in database performance tuning, query optimization, and advanced T-SQL scripting. Hands-on knowledge of backup and recovery strategies, replication, log shipping, database mirroring, clustering, and Always On Availability Groups. Experience with SQL Server Reporting Services (SSRS), SQL Server Integration Services (SSIS), Power BI, and business intelligence environments. Familiarity with SQL Server Analysis Services (SSAS), including cube support, ETL processes, and data warehouse environments. Ability to develop and maintain scripts, stored procedures, functions, and monitoring solutions for database systems. Experience with VS Code and GitHub integration; knowledge of PowerShell and automation tools is an advantage. Understanding of cloud platforms such as Microsoft Azure, AWS, and Google Cloud, including cloud administration, solution development, and database migration projects. Awareness of software development methodologies, including Agile and Waterfall, as well as project management fundamentals. Ability to lead and design technical project roadmaps in collaboration with clients and internal teams. Experience working directly with external customers, maintaining service quality, managing expectations, and prioritizing business needs. Strong written and verbal communication skills, with the ability to deliver technical presentations, write white papers, and contribute to professional publications. Excellent analytica",
       "source": "Lever · Jobgether Partners",
       "externalUrl": "https://jobs.lever.co/jobgether/23ac6bb4-90fb-4f94-91d5-ea92c44f2903",
-      "isLive": true
-    },
-    {
-      "id": 1509259608,
-      "externalId": "63843da7-1bf0-48e1-9981-7a7391229ea4",
-      "title": "Senior Expert IT Process Consulting (SuccessFactors, SmartRecruiters & AI Solutions)",
-      "company": "Jobgether Partners",
-      "country": "عُمان",
-      "region": "Romania",
-      "location": "Romania",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 0,
-      "maxExp": 30,
-      "category": "hr",
-      "age": "منذ 5 أيام",
-      "publishedAt": "2026-12-22T08:09:20.902Z",
-      "skills": [
-        "SAP",
-        "Excel",
-        "Recruitment",
-        "Administration",
-        "Operations"
-      ],
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Expert IT Process Consulting (SuccessFactors, SmartRecruiters & AI Solutions) based in Romania. We are looking for a Senior Expert IT Process Consulting professional to drive the digital transformation of global HR processes through innovative technology solutions. In this role, you will work primarily with SAP SuccessFactors and SmartRecruiters while exploring the potential of Generative AI, AI agents, and automation. You will bridge the gap between HR business needs and technical capabilities, designing scalable solutions that enhance employee experiences and optimize the entire employee lifecycle. Working closely with international HR teams, IT specialists, and external partners, you will contribute to global implementations and technology initiatives. This position offers an opportunity to shape the future of digital HR by combining functional consulting expertise with emerging AI technologies. Accountabilities:: You will lead the consulting, design, implementation, and continuous improvement of digital HR solutions, ensuring alignment between business requirements and technology capabilities. You will also identify opportunities to leverage AI and automation to improve HR operations and employee experiences. Consult on, design, implement, and optimize digital HR solutions across the employee lifecycle, primarily using SAP SuccessFactors. Manage and enhance SAP SuccessFactors Talent modules, including Performance & Goals, Succession & Development, Compensation, Learning, and Talent Intelligence Hub. Support the development, configuration, and optimization of SmartRecruiters within the global recruitment technology landscape. Analyze HR business requirements and translate them into scalable, standardized, and user-friendly technical solutions. Configure HR applications and coordinate system implementations, integrations, testing, releases, and global rollouts. Identify and develop AI-driven solutions to improve recruitment, talent management, learning, internal mobility, and HR process automation. Explore and implement opportunities involving Generative AI, AI agents, and automation to enhance existing HR applications and workflows. Develop proofs of concept and pilot projects, helping transition successful AI initiatives into production environments. Collaborate with global HR teams, process owners, IT specialists, and external partners to deliver effective technology solutions. Assess emerging technologies based on business value, usability, scalability, security, data privacy, and responsible AI governance. Requirements: The ideal candidate combines strong HR technology consulting expertise with a solid understanding of talent management processes and emerging AI solutions. You should be comfortable translating complex business requirements into practical technical solutions while working independently and collaborating with international stakeholders. Degree in Business Informatics, Computer Science, Business Administration, HR Management, or a related field. Professional experience in HR IT consulting, SAP SuccessFactors consulting, application management, or a similar position. Solid knowledge of SAP SuccessFactors Talent modules, particularly Performance & Goals, Succession & Development, Compensation, Learning, or Talent Intelligence Hub. Good understanding of HR processes, including talent management, recruitment, performance management, learning, compensation, and employee development. Experience translating business requirements into functional and technical solutions. Knowledge of system integrations, APIs, testing processes, and release management. Strong interest in Generative AI, AI agents, and HR automation, ideally supported by practical experience with Microsoft Copilot, Copilot Studio, Power Platform, SAP Business AI, or similar technologies. Ability to identify valuable",
-      "source": "Lever · Jobgether Partners",
-      "externalUrl": "https://jobs.lever.co/jobgether/63843da7-1bf0-48e1-9981-7a7391229ea4",
       "isLive": true
     },
     {
@@ -1284,7 +1174,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-21T17:24:20.167Z",
       "skills": [
         "Python",
@@ -1313,7 +1203,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-21T17:00:16.854Z",
       "skills": [
         "SQL",
@@ -1487,7 +1377,7 @@
       "minExp": 0,
       "maxExp": 2,
       "category": "hr",
-      "age": "منذ 7 أيام",
+      "age": "منذ 8 أيام",
       "publishedAt": "2026-12-19T18:12:55.978Z",
       "skills": [
         "Excel",
@@ -1774,7 +1664,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "legal",
-      "age": "منذ 13 أيام",
+      "age": "منذ 14 أيام",
       "publishedAt": "2026-12-13T17:10:37.450Z",
       "skills": [
         "Accounting",
@@ -1965,7 +1855,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 37 أيام",
+      "age": "منذ 38 أيام",
       "publishedAt": "2026-11-19T17:22:11.306Z",
       "skills": [
         "Excel",
@@ -2522,7 +2412,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 94 أيام",
+      "age": "منذ 95 أيام",
       "publishedAt": "2026-09-23T17:48:28.416Z",
       "skills": [
         "Content"
@@ -2629,7 +2519,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 103 أيام",
+      "age": "منذ 104 أيام",
       "publishedAt": "2026-09-14T20:16:03.084Z",
       "skills": [
         "Excel",
@@ -3011,7 +2901,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 165 أيام",
+      "age": "منذ 166 أيام",
       "publishedAt": "2026-07-14T17:21:56.371Z",
       "skills": [
         "Research",
@@ -3091,7 +2981,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "منذ 193 أيام",
+      "age": "منذ 194 أيام",
       "publishedAt": "2026-06-16T19:39:01.027Z",
       "skills": [
         "Research",
@@ -3118,7 +3008,7 @@
       "minExp": 0,
       "maxExp": 2,
       "category": "sales",
-      "age": "منذ 201 أيام",
+      "age": "منذ 202 أيام",
       "publishedAt": "2026-06-08T18:45:32.064Z",
       "skills": [
         "Customer Service",
@@ -3287,7 +3177,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 647 أيام",
+      "age": "منذ 648 أيام",
       "publishedAt": "2025-03-19T20:33:36.186Z",
       "skills": [
         "Excel",
