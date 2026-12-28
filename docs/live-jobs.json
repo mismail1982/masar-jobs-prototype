@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T08:08:32.151Z",
-  "total": 118,
+  "generatedAt": "2026-12-28T19:02:55.616Z",
+  "total": 117,
   "feeds": 13,
   "jobs": [
     {
@@ -106,7 +106,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "realestate",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-24T11:52:18.130Z",
       "skills": [
         "Excel",
@@ -133,7 +133,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-24T09:08:37.068Z",
       "skills": [
         "Marketing",
@@ -160,7 +160,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 3 أيام",
+      "age": "منذ 4 أيام",
       "publishedAt": "2026-12-24T08:08:48.525Z",
       "skills": [
         "Excel",
@@ -494,7 +494,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-23T12:47:19.178Z",
       "skills": [
         "Excel",
@@ -525,7 +525,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-23T12:45:36.284Z",
       "skills": [
         "Python",
@@ -551,7 +551,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "sales",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-23T12:22:05.193Z",
       "skills": [
         "Excel",
@@ -580,7 +580,7 @@
       "minExp": 2,
       "maxExp": 5,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-23T09:40:02.469Z",
       "skills": [
         "Excel",
@@ -609,7 +609,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "manufacturing",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-23T08:57:38.124Z",
       "skills": [
         "Excel",
@@ -639,7 +639,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-23T08:44:18.851Z",
       "skills": [
         "Excel",
@@ -667,7 +667,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "healthcare",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-23T08:42:05.807Z",
       "skills": [
         "Clinical",
@@ -694,7 +694,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-23T08:42:03.971Z",
       "skills": [
         "Python",
@@ -725,7 +725,7 @@
       "minExp": 1,
       "maxExp": 9,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-23T08:40:07.860Z",
       "skills": [
         "Python",
@@ -755,7 +755,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "security",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-23T08:32:16.137Z",
       "skills": [
         "Compliance",
@@ -782,7 +782,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-23T08:30:33.181Z",
       "skills": [
         "Excel",
@@ -813,7 +813,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-23T08:28:40.479Z",
       "skills": [
         "Content"
@@ -838,7 +838,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "civil",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-23T08:24:53.658Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -863,7 +863,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-23T08:17:44.025Z",
       "skills": [
         "Python",
@@ -893,7 +893,7 @@
       "minExp": 5,
       "maxExp": 10,
       "category": "sales",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-23T08:14:00.315Z",
       "skills": [
         "Insurance",
@@ -921,7 +921,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-23T08:11:28.225Z",
       "skills": [
         "Python",
@@ -1147,7 +1147,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-22T10:02:09.545Z",
       "skills": [
         "Excel",
@@ -1176,7 +1176,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-22T09:12:40.145Z",
       "skills": [
         "SQL",
@@ -1262,7 +1262,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-21T17:24:20.167Z",
       "skills": [
         "Python",
@@ -1291,7 +1291,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-21T17:00:16.854Z",
       "skills": [
         "SQL",
@@ -1318,7 +1318,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-21T13:51:05.930Z",
       "skills": [
         "SAP",
@@ -1349,7 +1349,7 @@
       "minExp": 7,
       "maxExp": 15,
       "category": "security",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-21T09:38:16.885Z",
       "skills": [
         "Audit",
@@ -1377,7 +1377,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "sales",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-21T09:14:08.344Z",
       "skills": [
         "Excel",
@@ -1465,7 +1465,7 @@
       "minExp": 0,
       "maxExp": 2,
       "category": "hr",
-      "age": "منذ 8 أيام",
+      "age": "منذ 9 أيام",
       "publishedAt": "2026-12-19T18:12:55.978Z",
       "skills": [
         "Excel",
@@ -1525,7 +1525,7 @@
       "minExp": 12,
       "maxExp": 15,
       "category": "legal",
-      "age": "منذ 10 أيام",
+      "age": "منذ 11 أيام",
       "publishedAt": "2026-12-17T09:48:45.464Z",
       "skills": [
         "Audit",
@@ -1612,7 +1612,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 11 أيام",
+      "age": "منذ 12 أيام",
       "publishedAt": "2026-12-16T10:47:32-05:00",
       "skills": [
         "Excel"
@@ -1637,7 +1637,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 11 أيام",
+      "age": "منذ 12 أيام",
       "publishedAt": "2026-12-16T10:47:32-05:00",
       "skills": [
         "Excel"
@@ -1662,7 +1662,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "general",
-      "age": "منذ 12 أيام",
+      "age": "منذ 13 أيام",
       "publishedAt": "2026-12-15T10:17:38.363Z",
       "skills": [
         "Power BI",
@@ -1693,7 +1693,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "general",
-      "age": "منذ 13 أيام",
+      "age": "منذ 14 أيام",
       "publishedAt": "2026-12-14T12:44:15.008Z",
       "skills": [
         "Excel",
@@ -1721,7 +1721,7 @@
       "minExp": 2,
       "maxExp": 3,
       "category": "sales",
-      "age": "منذ 13 أيام",
+      "age": "منذ 14 أيام",
       "publishedAt": "2026-12-14T12:38:30.766Z",
       "skills": [
         "JavaScript",
@@ -1752,7 +1752,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "legal",
-      "age": "منذ 14 أيام",
+      "age": "منذ 15 أيام",
       "publishedAt": "2026-12-13T17:10:37.450Z",
       "skills": [
         "Accounting",
@@ -1781,7 +1781,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 19 أيام",
+      "age": "منذ 20 أيام",
       "publishedAt": "2026-12-08T16:06:24.455Z",
       "skills": [
         "Education",
@@ -1809,7 +1809,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 19 أيام",
+      "age": "منذ 20 أيام",
       "publishedAt": "2026-12-08T15:44:36.807Z",
       "skills": [
         "Education",
@@ -1837,7 +1837,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 26 أيام",
+      "age": "منذ 27 أيام",
       "publishedAt": "2026-12-01T15:26:35.724Z",
       "skills": [
         "Excel",
@@ -1863,7 +1863,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 26 أيام",
+      "age": "منذ 27 أيام",
       "publishedAt": "2026-12-01T15:26:20.558Z",
       "skills": [
         "Sales"
@@ -1888,7 +1888,7 @@
       "minExp": 4,
       "maxExp": 6,
       "category": "marketing",
-      "age": "منذ 28 أيام",
+      "age": "منذ 29 أيام",
       "publishedAt": "2026-11-29T15:26:15.556Z",
       "skills": [
         "Excel",
@@ -1917,7 +1917,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 33 أيام",
+      "age": "منذ 34 أيام",
       "publishedAt": "2026-11-24T16:16:36.784Z",
       "skills": [
         "Excel",
@@ -1943,7 +1943,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 38 أيام",
+      "age": "منذ 39 أيام",
       "publishedAt": "2026-11-19T17:22:11.306Z",
       "skills": [
         "Excel",
@@ -1954,37 +1954,6 @@
       "description": "About Welocalize Welocalize, a Welo Global brand, serves localization teams through AI-enabled multilingual content solutions that enable enterprises to operate and scale globally. Welocalize combines AI, automation, and human expertise to support enterprises in more than 300 languages, enabling accurate, culturally aligned, and compliant multilingual content at scale. Welocalize’s Opal Platform comprises patented technology designed to automate multilingual content and improve workflow performance for enterprises. Opal functions as an agentic system that orchestrates AI, automation, and human expertise to coordinate content workflows across the lifecycle, improving speed, scalability, and operational control for global enterprises. These solutions operate within a secure and compliant environment supported by seven ISO certifications. Welocalize is headquartered in New York with offices worldwide. welocalize.com The Senior German Patent Linguist is a critical position that requires a strong background in translation and interpretation, with a focus on patent/legal documents. This professional is responsible for translating, postediting or reviewing complex patent/legal materials from English into German, ensuring the highest quality and accuracy of the deliverables to client. This role works closely with Quality, Program Squads, Talent, vendors and other stakeholders to provide precise language support for patent-related matters. This professional ensures that the expected level of translation quality is maintained, and the product delivered to the client should always meet its intended purpose, while closely monitoring that translation expenses remain within budget. The Senior German Patent Linguist understands legal requirements and engages the production team in the fulfillment of these requirements, crafting client solutions based on the Welocalize Four Pillars of Customer Service, Quality, Innovation and Global Teamwork. Main Duties: Perform English into German or German into English patent review tasks as required and monitor resources’ performance. Work with Quality and Squads to plan and perform LQAs, and drive the arbitration process. Maintain and update linguistic assets, such as German glossary and translation memories. Monitor translation spend closely and ensure that it stays within budget. Support Quality team in reviewing IRB forms and in conducting RCAs for legal translation and be responsible for client inquiries. Provide support to onboard new German legal suppliers when applicable. Respond to any queries from German suppliers related to legal production. Engage in business review meetings with German resources as well as take the lead on linguistic issues. Assist in creating and updating style guides for English into German or German into English. Support the assessment team regarding new German legal resources across all content specialties. Recommend German legal resources to Squads, based on data concerning quality, OTD, language strategy, capacity needs, content specialty, or client specific requirements. Conduct monthly capacity planning for German legal resources making sure that the adequate resources are in place to support production. Requirements: 5+ years of linguistic experience on English into German and German into English patent translation. Minimum of BA/BS degree or equivalent experience A good understanding of Machine Translation (MT) Native-level fluency in German language and English fluent. Knowledge of European Patent Convention patent law. Familiarity with diverse CAT tools and QA tools,e.g. XTM, SDL Studio, and issue tracking and query management tools, e.g. JIRA. Good user experience of standard software, such as Windows and Office applications. Knowledge of the language services industry and a keen interest in its technology, process, competitive landscape, and emerging trends. A technical background is a plus, such as backgrounds in electricity and chemistry. Patent Agent/Patent A",
       "source": "Lever · Welo Data",
       "externalUrl": "https://jobs.lever.co/weloglobal/a1234349-670c-421f-94f6-4ebec36d8640",
-      "isLive": true
-    },
-    {
-      "id": 2203012856,
-      "externalId": "9c91ec15-acac-42fc-8ba0-c5f610556d0d",
-      "title": "English to Belarusian Review Lead for UI, Marketing & Product Content",
-      "company": "Welo Data",
-      "country": "الإمارات",
-      "region": "Remote - Europe / South Korea / Dubai, UAE / Berlin, Germany / Remote / Remote, Worldwide",
-      "location": "دبي",
-      "mode": "عن بُعد",
-      "minSalary": 0,
-      "maxSalary": 0,
-      "salaryDisclosed": false,
-      "minExp": 3,
-      "maxExp": 5,
-      "category": "media",
-      "age": "منذ 39 أيام",
-      "publishedAt": "2026-11-18T16:10:01.940Z",
-      "skills": [
-        "SAP",
-        "Audit",
-        "Marketing",
-        "Content",
-        "Recruitment",
-        "Compliance",
-        "Translation"
-      ],
-      "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over 500,000 linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by seven ISO certifications. Welo Global’s five brands—Welocalize (multilingual content and localization services for global enterprises), Park IP (intellectual property and patent translation services for law firms and corporate legal teams), Welo Life Sciences (regulated language and compliance-aligned content solutions for pharmaceutical, biotech, and medical device organizations), Adapt (multilingual performance-led digital marketing agency), and Welo Data (multilingual data generation, evaluation, and human data infrastructure for AI systems)—serve distinct customer segments with purpose-built expertise, fit-for-purpose solutions, and supporting technology. weloglobal.com The Role We are seeking an experienced English into Belarusian Review Lead to serve as the language quality owner and primary client-facing linguistic expert for a leading global technology client. You will own the locale’s interpretation of the client’s quality standards and make sure that the Post-Editing Lead, Post Editors, and Reviewers all work to the same shared understanding of “good”. You will be the main point of contact for the client’s Language Manager on quality discussions, arbitration, and escalations, and you will drive consistency, quality governance, and continuous improvement across UI, marketing, product, informational, legal, and support content. Project Details - Location: Remote (based in one of the approved countries below) - Expected volume: Approximately 24 hours per month - Employment type: Freelance / Independent Contract - Task type: Language Lead Support - Content types: UI, Marketing, Informational, Legal, Product, Support - Language pair: English into Belarusian What You Will Do -Analyse requirements: Review every style guide and glossary update, assess which quality categories and content types it affects, and record the changes. Track what the client’s Language Manager actually corrects and says in calibration and quality calls, not only what is written down. -Relay expectations: Run regular alignment roundtables with the language community and publish a structured monthly quality digest covering performance, priority improvement areas, style guide updates, and notable errors and arbitration outcomes. -Manage review quality actively: Coach Reviewers one-to-one using specific examples, run shadowing sessions from real alignment data. -Improve the standard: Turn recurring justification patterns into well-reasoned style guide proposals, and share cross-locale patterns with the Welocalize Quality Manager. -Maintain alignment with the client: Treat Language Manager decisions as the standard, raise concerns with evidence at the right forum, and aim for fewer surprises over time. What You Will Own -The locale’s review service score, including RQE audit and alignment performance -The community’s shared understanding of quality -The integrity of the arbitration record, ensuring that every arbitration sent to the client is valid and well-evidenced -The working relationship with the client’s Language Manager, including clarifications, escalations, and expectation tracking Requirements - Experience: 3 to 5+ years in Localization Quality Assurance (LQA), Senior Language Lead, or Quality Governance roles - Client and stakeholder management: Direct experience as the primary point of contact for client Language Managers, managing formal arbitration or escalation processes, and facilitating conflict resolution - Quality audit frameworks: Deep, practical experience with localization evaluation frameworks, including RQE, LQE, error rubrics, and severity mapping - Style guide and expectation a",
-      "source": "Lever · Welo Data",
-      "externalUrl": "https://jobs.lever.co/weloglobal/9c91ec15-acac-42fc-8ba0-c5f610556d0d",
       "isLive": true
     },
     {
@@ -2002,7 +1971,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "technology",
-      "age": "منذ 41 أيام",
+      "age": "منذ 42 أيام",
       "publishedAt": "2026-11-16T14:55:16.967Z",
       "skills": [
         "Excel"
@@ -2027,7 +1996,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 45 أيام",
+      "age": "منذ 46 أيام",
       "publishedAt": "2026-11-12T11:01:45.581Z",
       "skills": [
         "Sales",
@@ -2055,7 +2024,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 47 أيام",
+      "age": "منذ 48 أيام",
       "publishedAt": "2026-11-10T09:37:49-05:00",
       "skills": [
         "Excel",
@@ -2081,7 +2050,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 47 أيام",
+      "age": "منذ 48 أيام",
       "publishedAt": "2026-11-10T09:37:49-05:00",
       "skills": [
         "Excel",
@@ -2107,7 +2076,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 51 أيام",
+      "age": "منذ 52 أيام",
       "publishedAt": "2026-11-06T11:47:12.630Z",
       "skills": [
         "Sales"
@@ -2158,7 +2127,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 59 أيام",
+      "age": "منذ 60 أيام",
       "publishedAt": "2026-10-29T15:45:59.006Z",
       "skills": [
         "SAP",
@@ -2188,7 +2157,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 59 أيام",
+      "age": "منذ 60 أيام",
       "publishedAt": "2026-10-29T10:50:46.515Z",
       "skills": [
         "Sales",
@@ -2214,7 +2183,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 60 أيام",
+      "age": "منذ 61 أيام",
       "publishedAt": "2026-10-28T10:00:42.776Z",
       "skills": [
         "Finance",
@@ -2273,7 +2242,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 76 أيام",
+      "age": "منذ 77 أيام",
       "publishedAt": "2026-10-12T12:22:58.148Z",
       "skills": [
         "Excel",
@@ -2302,7 +2271,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 80 أيام",
+      "age": "منذ 81 أيام",
       "publishedAt": "2026-10-08T13:58:08.204Z",
       "skills": [
         "SAP",
@@ -2333,7 +2302,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 80 أيام",
+      "age": "منذ 81 أيام",
       "publishedAt": "2026-10-08T13:52:32.927Z",
       "skills": [
         "SAP",
@@ -2364,7 +2333,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 80 أيام",
+      "age": "منذ 81 أيام",
       "publishedAt": "2026-10-08T13:36:09.377Z",
       "skills": [
         "Audit",
@@ -2393,7 +2362,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "media",
-      "age": "منذ 80 أيام",
+      "age": "منذ 81 أيام",
       "publishedAt": "2026-10-08T11:51:46.180Z",
       "skills": [
         "SAP",
@@ -2424,7 +2393,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 86 أيام",
+      "age": "منذ 87 أيام",
       "publishedAt": "2026-10-02T11:45:47.851Z",
       "skills": [
         "Excel",
@@ -2450,7 +2419,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 94 أيام",
+      "age": "منذ 95 أيام",
       "publishedAt": "2026-09-24T09:23:39.128Z",
       "skills": [
         "Content"
@@ -2475,7 +2444,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 94 أيام",
+      "age": "منذ 95 أيام",
       "publishedAt": "2026-09-24T09:19:29.053Z",
       "skills": [
         "Content"
@@ -2500,7 +2469,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 95 أيام",
+      "age": "منذ 96 أيام",
       "publishedAt": "2026-09-23T17:48:28.416Z",
       "skills": [
         "Content"
@@ -2551,7 +2520,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 97 أيام",
+      "age": "منذ 98 أيام",
       "publishedAt": "2026-09-21T12:10:38.082Z",
       "skills": [
         "Excel",
@@ -2578,7 +2547,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 103 أيام",
+      "age": "منذ 104 أيام",
       "publishedAt": "2026-09-15T08:48:16.824Z",
       "skills": [
         "Finance",
@@ -2634,7 +2603,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 116 أيام",
+      "age": "منذ 117 أيام",
       "publishedAt": "2026-09-02T12:36:44.958Z",
       "skills": [
         "Excel",
@@ -2662,7 +2631,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 117 أيام",
+      "age": "منذ 118 أيام",
       "publishedAt": "2026-09-01T14:12:37.987Z",
       "skills": [
         "Research",
@@ -2690,7 +2659,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 117 أيام",
+      "age": "منذ 118 أيام",
       "publishedAt": "2026-09-01T14:08:50.668Z",
       "skills": [
         "Research",
@@ -2748,7 +2717,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 124 أيام",
+      "age": "منذ 125 أيام",
       "publishedAt": "2026-08-25T11:15:50.932Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -2773,7 +2742,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 130 أيام",
+      "age": "منذ 131 أيام",
       "publishedAt": "2026-08-19T09:20:20.297Z",
       "skills": [
         "Excel",
@@ -2803,7 +2772,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 131 أيام",
+      "age": "منذ 132 أيام",
       "publishedAt": "2026-08-18T08:10:56.768Z",
       "skills": [
         "SAP",
@@ -2830,7 +2799,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 136 أيام",
+      "age": "منذ 137 أيام",
       "publishedAt": "2026-08-13T12:01:07.661Z",
       "skills": [
         "Operations"
@@ -2855,7 +2824,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 146 أيام",
+      "age": "منذ 147 أيام",
       "publishedAt": "2026-08-03T11:28:28.426Z",
       "skills": [
         "Operations",
@@ -2881,7 +2850,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 146 أيام",
+      "age": "منذ 147 أيام",
       "publishedAt": "2026-08-03T11:24:13.619Z",
       "skills": [
         "React",
@@ -2935,7 +2904,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 160 أيام",
+      "age": "منذ 161 أيام",
       "publishedAt": "2026-07-20T11:17:12.203Z",
       "skills": [
         "Research",
@@ -2963,7 +2932,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 164 أيام",
+      "age": "منذ 165 أيام",
       "publishedAt": "2026-07-16T12:44:59.788Z",
       "skills": [
         "Content",
@@ -2989,7 +2958,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 166 أيام",
+      "age": "منذ 167 أيام",
       "publishedAt": "2026-07-14T17:21:56.371Z",
       "skills": [
         "Research",
@@ -3015,7 +2984,7 @@
       "minExp": 4,
       "maxExp": 12,
       "category": "translation",
-      "age": "منذ 172 أيام",
+      "age": "منذ 173 أيام",
       "publishedAt": "2026-07-08T12:41:35.292Z",
       "skills": [
         "Excel",
@@ -3043,7 +3012,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 173 أيام",
+      "age": "منذ 174 أيام",
       "publishedAt": "2026-07-07T09:06:51.302Z",
       "skills": [
         "Content",
@@ -3096,7 +3065,7 @@
       "minExp": 0,
       "maxExp": 2,
       "category": "sales",
-      "age": "منذ 202 أيام",
+      "age": "منذ 203 أيام",
       "publishedAt": "2026-06-08T18:45:32.064Z",
       "skills": [
         "Customer Service",
@@ -3125,7 +3094,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 265 أيام",
+      "age": "منذ 266 أيام",
       "publishedAt": "2026-04-06T09:05:43.236Z",
       "skills": [
         "Audit",
@@ -3156,7 +3125,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 270 أيام",
+      "age": "منذ 271 أيام",
       "publishedAt": "2026-04-01T13:34:53.536Z",
       "skills": [
         "Research",
@@ -3212,7 +3181,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "education",
-      "age": "منذ 576 أيام",
+      "age": "منذ 577 أيام",
       "publishedAt": "2025-05-30T14:36:01.234Z",
       "skills": [
         "Content"
@@ -3237,7 +3206,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 593 أيام",
+      "age": "منذ 594 أيام",
       "publishedAt": "2025-05-13T10:50:29.522Z",
       "skills": [
         "Customer Service",
@@ -3291,7 +3260,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 913 أيام",
+      "age": "منذ 914 أيام",
       "publishedAt": "2024-06-27T12:18:56.852Z",
       "skills": [
         "Finance",
