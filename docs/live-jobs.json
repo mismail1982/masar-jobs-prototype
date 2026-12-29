@@ -1,8 +1,64 @@
 {
-  "generatedAt": "2026-12-29T02:24:55.481Z",
-  "total": 107,
+  "generatedAt": "2026-12-29T10:03:21.029Z",
+  "total": 109,
   "feeds": 13,
   "jobs": [
+    {
+      "id": 1646282973,
+      "externalId": "cf4739b3-9cb6-485c-9134-10206e9e8b20",
+      "title": "Senior AI Engineer",
+      "company": "Jobgether Partners",
+      "country": "الإمارات",
+      "region": "United Arab Emirates",
+      "location": "United Arab Emirates",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "general",
+      "age": "اليوم",
+      "publishedAt": "2026-12-29T07:44:06.840Z",
+      "skills": [
+        "Python",
+        "SQL",
+        "Excel"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior AI Engineer based in the United Arab Emirates. We are seeking an experienced Senior AI Engineer to take ownership of critical AI capabilities within a modern technology and data platform. In this role, you will design and develop advanced AI solutions, focusing on retrieval architectures, intelligent agents, and natural language interfaces for enterprise data. You will transform complex technical requirements into scalable, reliable, and production-ready applications. Working closely with engineering, product, data, design, and business teams, you will contribute to architectural decisions and continuous platform improvement. Your work will help ensure AI-powered capabilities deliver accurate, measurable, and trustworthy results. This is an opportunity to shape the development of sophisticated AI systems in a collaborative, remote-first environment. Accountabilities: Lead the development and delivery of AI engineering solutions, from requirements gathering and technical design through implementation, deployment, and continuous improvement. Design, build, and maintain LLM-powered applications, including retrieval-augmented generation (RAG) architectures, agent systems, and natural language interfaces. Develop robust retrieval solutions using chunking strategies, embeddings, vector search, and hybrid search techniques. Build intelligent agent and tool-calling systems with appropriate permissions, access controls, scoping, and operational guardrails. Establish evaluation frameworks, test datasets, regression suites, and grounding checks to measure AI performance and minimize hallucinations. Collaborate with engineering, product, data, design, and business stakeholders to translate requirements into practical and scalable technical solutions. Contribute to platform architecture, engineering standards, technical documentation, and quality practices. Identify and proactively address performance, scalability, data quality, usability, reliability, and operational challenges. Ensure seamless integration between AI capabilities and existing data platform components. Requirements At least 5 years of relevant professional experience in software engineering, data engineering, AI engineering, or a related technical discipline. Strong hands-on experience in LLM application engineering, retrieval-augmented generation (RAG), retrieval architecture, embeddings, vector search, agent systems, and LLM evaluation. Advanced proficiency in Python and experience developing production-ready AI applications. At least 2 years of practical experience building and deploying LLM-based systems in production environments. Strong understanding of retrieval architecture, including chunking strategies, embeddings, vector and hybrid search, and the limitations of traditional RAG approaches when working with structured data. Experience developing agent and tool-calling systems, including access permissions, scope management, and safety guardrails. Familiarity with AI evaluation methodologies, including test datasets, regression testing, hallucination detection, and grounding validation. Ability to work directly within a data platform environment rather than relying exclusively on hosted AI APIs. Strong software engineering fundamentals, problem-solving abilities, and a focus on building maintainable, reliable solutions. Excellent communication and collaboration skills, with the ability to work effectively across multidisciplinary and distributed teams. Preferred Qualifications: Experience with self-hosted open-weight model serving technologies such as vLLM or equivalent platforms. Knowledge of inference optimization, GPU resource management, and model-serving infrastructure. Experience fine-tuning or adapting open-weight language models. Familiarity with text-to-SQL systems and semantic layer development over real-world data mode",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/cf4739b3-9cb6-485c-9134-10206e9e8b20",
+      "isLive": true
+    },
+    {
+      "id": 2318398572,
+      "externalId": "bd6cd1da-c779-468c-9c9c-c3548cd6986f",
+      "title": "Head of Treaty Underwriting",
+      "company": "Jobgether Partners",
+      "country": "الإمارات",
+      "region": "United Arab Emirates",
+      "location": "United Arab Emirates",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 10,
+      "maxExp": 18,
+      "category": "insurance",
+      "age": "اليوم",
+      "publishedAt": "2026-12-29T05:55:50.778Z",
+      "skills": [
+        "Excel",
+        "Insurance",
+        "Compliance",
+        "Operations",
+        "Leadership"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Head of Treaty Underwriting based in United Arab Emirates. As Head of Treaty Underwriting, you will lead the development and strategic expansion of a new Treaty Reinsurance business line across the Middle East. You will play a key role in establishing underwriting strategies, defining risk appetite, and driving sustainable, profitable portfolio growth. Working in a dynamic commercial insurance environment, you will oversee complex reinsurance transactions and strengthen relationships with brokers, cedants, and reinsurers. You will combine deep technical expertise with strong commercial judgement to identify opportunities, manage risk exposure, and enhance portfolio performance. This leadership position also offers the opportunity to build and develop a high-performing underwriting team while contributing to a major regional business expansion. You will help shape the long-term direction, governance, and success of the treaty reinsurance operations. Accountabilities:: Lead and oversee the underwriting, negotiation, documentation, signing, and completion of complex treaty reinsurance transactions within the assigned scope. Establish and implement underwriting strategies, define risk appetite, and drive profitable portfolio development aligned with business objectives. Build, manage, and strengthen senior-level relationships with reinsurance brokers, cedants, and reinsurers to support business growth and successful negotiations. Oversee the quality and accuracy of underwriting data, internal and external treaty pricing, and exposure assessments. Design appropriate coverage structures, determine contract terms and conditions, and ensure accurate and effective treaty wording. Negotiate and agree on commercial terms with approved reinsurers, ensuring contracts are finalized in line with underwriting guidelines and business requirements. Lead the use and development of internal pricing models, benchmark calculations, and risk transfer validation processes. Monitor portfolio performance, exposure accumulation, volatility, and profitability, using analytical insights to support informed underwriting decisions. Provide strategic guidance and support for reinsurance planning, governance, and treaty compliance activities. Develop underwriting capabilities, provide clear direction to the team, and foster a culture of accountability, collaboration, innovation, and responsible risk-taking. Requirements: Bachelor's degree or equivalent professional experience, with at least 10 years of experience in treaty reinsurance underwriting. Minimum of 10 years of treaty underwriting experience in Middle Eastern markets, with a strong understanding of regional market dynamics, client requirements, and applicable regulatory frameworks. Extensive expertise in proportional and non-proportional treaty structures, underwriting methodologies, pricing, contract wording, and renewal negotiations. Strong portfolio and risk management capabilities, including experience defining underwriting strategies and monitoring exposure, accumulation, volatility, and profitability. Knowledge of catastrophe modelling, actuarial analysis, and portfolio analytics, with the ability to incorporate data-driven insights into underwriting decisions while recognizing model limitations. Strong understanding of underwriting governance, delegated authorities, referral procedures, documentation standards, risk appetite frameworks, and regulatory compliance. Proven leadership experience, including the ability to develop underwriting talent, build effective teams, and establish a collaborative, performance-oriented culture. Strategic thinking and business planning skills, with the ability to translate organizational objectives into actionable underwriting strategies and measurable results. Excellent communication, negotiation, stakeholder management, and presen",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/bd6cd1da-c779-468c-9c9c-c3548cd6986f",
+      "isLive": true
+    },
     {
       "id": 3312206533,
       "externalId": "6e04c0d9-0552-4bba-ad4e-00dbc91602eb",
@@ -18,7 +74,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-28T05:39:56.375Z",
       "skills": [
         "SAP",
@@ -47,7 +103,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-28T05:22:19.371Z",
       "skills": [
         "Excel",
@@ -78,7 +134,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "customer",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-28T02:42:04.718Z",
       "skills": [
         "Education",
@@ -133,7 +189,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-24T09:08:37.068Z",
       "skills": [
         "Marketing",
@@ -160,7 +216,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-24T08:08:48.525Z",
       "skills": [
         "Excel",
@@ -188,7 +244,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "projects",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-24T08:06:29.453Z",
       "skills": [
         "Python",
@@ -215,7 +271,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "sales",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-24T08:05:02.203Z",
       "skills": [
         "Excel",
@@ -242,7 +298,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-24T07:52:44.479Z",
       "skills": [
         "Excel"
@@ -267,7 +323,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-24T07:41:23.627Z",
       "skills": [
         "Excel",
@@ -294,7 +350,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-24T07:40:46.699Z",
       "skills": [
         "Excel",
@@ -321,7 +377,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "creative",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-24T07:38:59.014Z",
       "skills": [
         "SAP",
@@ -350,7 +406,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "administration",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-24T06:15:37.178Z",
       "skills": [
         "Excel",
@@ -379,7 +435,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-24T06:09:35.906Z",
       "skills": [
         "Excel",
@@ -408,7 +464,7 @@
       "minExp": 5,
       "maxExp": 10,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-24T05:36:02.858Z",
       "skills": [
         "SAP",
@@ -435,7 +491,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-24T04:13:41.842Z",
       "skills": [
         "Python",
@@ -463,7 +519,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "general",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-24T04:12:12.248Z",
       "skills": [
         "SAP",
@@ -580,7 +636,7 @@
       "minExp": 2,
       "maxExp": 5,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-23T09:40:02.469Z",
       "skills": [
         "Excel",
@@ -609,7 +665,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "manufacturing",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-23T08:57:38.124Z",
       "skills": [
         "Excel",
@@ -639,7 +695,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-23T08:44:18.851Z",
       "skills": [
         "Excel",
@@ -667,7 +723,7 @@
       "minExp": 1,
       "maxExp": 9,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-23T08:40:07.860Z",
       "skills": [
         "Python",
@@ -697,7 +753,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "security",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-23T08:32:16.137Z",
       "skills": [
         "Compliance",
@@ -724,7 +780,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-23T08:30:33.181Z",
       "skills": [
         "Excel",
@@ -755,7 +811,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-23T08:28:40.479Z",
       "skills": [
         "Content"
@@ -780,7 +836,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "civil",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-23T08:24:53.658Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -805,7 +861,7 @@
       "minExp": 5,
       "maxExp": 10,
       "category": "sales",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-23T08:14:00.315Z",
       "skills": [
         "Insurance",
@@ -833,7 +889,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-23T07:56:56.298Z",
       "skills": [
         "Excel",
@@ -861,7 +917,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-23T06:12:18.736Z",
       "skills": [
         "React",
@@ -890,7 +946,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-23T05:56:54.286Z",
       "skills": [
         "React",
@@ -918,7 +974,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-23T05:54:42.681Z",
       "skills": [
         "SQL",
@@ -946,7 +1002,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "customer",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-23T05:06:03.453Z",
       "skills": [
         "Excel",
@@ -975,7 +1031,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "customer",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-23T05:04:24.917Z",
       "skills": [
         "Excel"
@@ -1000,7 +1056,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-22T10:02:09.545Z",
       "skills": [
         "Excel",
@@ -1029,7 +1085,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-22T09:12:40.145Z",
       "skills": [
         "SQL",
@@ -1057,7 +1113,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-22T06:31:17.574Z",
       "skills": [
         "React",
@@ -1086,7 +1142,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-22T06:22:10.350Z",
       "skills": [
         "Excel",
@@ -1146,7 +1202,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 7 أيام",
+      "age": "منذ 8 أيام",
       "publishedAt": "2026-12-21T07:46:35.939Z",
       "skills": [
         "Content",
@@ -1205,7 +1261,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 10 أيام",
+      "age": "منذ 11 أيام",
       "publishedAt": "2026-12-18T07:13:39.673Z",
       "skills": [
         "Finance",
@@ -1234,7 +1290,7 @@
       "minExp": 12,
       "maxExp": 15,
       "category": "legal",
-      "age": "منذ 11 أيام",
+      "age": "منذ 12 أيام",
       "publishedAt": "2026-12-17T09:48:45.464Z",
       "skills": [
         "Audit",
@@ -1263,7 +1319,7 @@
       "minExp": 15,
       "maxExp": 23,
       "category": "operations",
-      "age": "منذ 11 أيام",
+      "age": "منذ 12 أيام",
       "publishedAt": "2026-12-17T06:58:21.733Z",
       "skills": [
         "Excel",
@@ -1291,7 +1347,7 @@
       "minExp": 15,
       "maxExp": 23,
       "category": "general",
-      "age": "منذ 11 أيام",
+      "age": "منذ 12 أيام",
       "publishedAt": "2026-12-17T06:51:20.210Z",
       "skills": [
         "Excel",
@@ -1810,7 +1866,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 52 أيام",
+      "age": "منذ 53 أيام",
       "publishedAt": "2026-11-06T06:08:36.084Z",
       "skills": [
         "Excel",
@@ -1892,7 +1948,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 61 أيام",
+      "age": "منذ 62 أيام",
       "publishedAt": "2026-10-28T10:00:42.776Z",
       "skills": [
         "Finance",
@@ -1920,7 +1976,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "technology",
-      "age": "منذ 75 أيام",
+      "age": "منذ 76 أيام",
       "publishedAt": "2026-10-14T06:30:36.925Z",
       "skills": [
         "SQL",
@@ -2128,7 +2184,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 95 أيام",
+      "age": "منذ 96 أيام",
       "publishedAt": "2026-09-24T09:23:39.128Z",
       "skills": [
         "Content"
@@ -2153,7 +2209,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 95 أيام",
+      "age": "منذ 96 أيام",
       "publishedAt": "2026-09-24T09:19:29.053Z",
       "skills": [
         "Content"
@@ -2203,7 +2259,7 @@
       "minExp": 10,
       "maxExp": 12,
       "category": "technology",
-      "age": "منذ 96 أيام",
+      "age": "منذ 97 أيام",
       "publishedAt": "2026-09-23T05:08:30.489Z",
       "skills": [
         "Operations",
@@ -2256,7 +2312,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 104 أيام",
+      "age": "منذ 105 أيام",
       "publishedAt": "2026-09-15T08:48:16.824Z",
       "skills": [
         "Finance",
@@ -2396,7 +2452,7 @@
       "minExp": 6,
       "maxExp": 14,
       "category": "finance",
-      "age": "منذ 118 أيام",
+      "age": "منذ 119 أيام",
       "publishedAt": "2026-09-01T07:45:14.868Z",
       "skills": [
         "Excel",
@@ -2451,7 +2507,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 131 أيام",
+      "age": "منذ 132 أيام",
       "publishedAt": "2026-08-19T09:20:20.297Z",
       "skills": [
         "Excel",
@@ -2481,7 +2537,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 132 أيام",
+      "age": "منذ 133 أيام",
       "publishedAt": "2026-08-18T08:10:56.768Z",
       "skills": [
         "SAP",
@@ -2585,7 +2641,7 @@
       "minExp": 4,
       "maxExp": 6,
       "category": "sales",
-      "age": "منذ 150 أيام",
+      "age": "منذ 151 أيام",
       "publishedAt": "2026-07-31T05:49:03.529Z",
       "skills": [
         "Excel",
@@ -2721,7 +2777,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 174 أيام",
+      "age": "منذ 175 أيام",
       "publishedAt": "2026-07-07T09:06:51.302Z",
       "skills": [
         "Content",
@@ -2803,7 +2859,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 266 أيام",
+      "age": "منذ 267 أيام",
       "publishedAt": "2026-04-06T09:05:43.236Z",
       "skills": [
         "Audit",
