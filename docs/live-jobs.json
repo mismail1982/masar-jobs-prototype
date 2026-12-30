@@ -1,8 +1,173 @@
 {
-  "generatedAt": "2026-12-30T03:45:10.037Z",
-  "total": 104,
+  "generatedAt": "2026-12-30T11:20:18.419Z",
+  "total": 110,
   "feeds": 13,
   "jobs": [
+    {
+      "id": 1985027432,
+      "externalId": "79c6cce0-d251-458d-afed-665c59b283f1",
+      "title": "(Senior/Principal) Solution Architect",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "architecture",
+      "age": "اليوم",
+      "publishedAt": "2026-12-30T07:32:00.904Z",
+      "skills": [
+        "React",
+        "SQL",
+        "Excel",
+        "Compliance",
+        "Operations",
+        "Leadership"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a (Senior/Principal) Solution Architect based in Romania. We are looking for an experienced Solution Architect to lead the architectural evolution of a large-scale, cloud-based payment orchestration platform. This role offers the opportunity to transform a monolithic system into a modular, domain-driven and event-driven architecture while maintaining the reliability of critical payment operations. You will combine strategic architectural leadership with hands-on engineering, influencing technical decisions across multiple domains. Working closely with senior engineering leaders and product teams, you will help establish architectural standards and guide the development of scalable, secure and resilient solutions. You will also champion AI-native software engineering, introducing agentic development practices and modern AI-powered tools into the engineering lifecycle. This is an opportunity to shape long-term technology strategy while remaining closely involved in implementation and technical innovation. Accountabilities: Lead the progressive transformation of a monolithic platform into a modular, domain-driven and event-driven architecture without disrupting live payment operations. Design scalable, secure, highly available and reliable solutions across multiple business domains, aligned with AWS cloud architecture principles. Stay hands-on with software development, infrastructure, technical design and architectural implementation. Guide and mentor team leads and senior engineers through architecture discussions, design reviews and code reviews. Ensure architectural consistency across services, APIs, integrations, databases and cloud infrastructure. Design payment-grade reliability mechanisms, including distributed transactions, idempotency, reconciliation and failover strategies. Drive the adoption of AI-assisted and agentic software development practices, leveraging tools such as Claude Code for development, testing, code reviews and legacy modernization. Establish security guardrails for AI-powered development processes and product features. Integrate security and compliance requirements, including PCI DSS, GDPR and ISO 27001, into architectural and engineering practices. Establish and develop the architecture practice through clear principles, architecture decision records and technology roadmaps. Collaborate with executive technology leadership, engineering directors and product teams to define and implement strategic technical decisions. Requirements At least 8 years of software engineering experience, including 4+ years in a Solution Architect or similar architectural role within an enterprise, SaaS or fintech environment. Proven hands-on experience modernizing monolithic applications into modular or microservices architectures in production environments. At least 2 years of practical experience with AI-driven software development and agentic AI, including Claude Code or comparable tools used in team environments. Strong expertise in AWS cloud architecture, Kubernetes and Infrastructure as Code. In-depth knowledge of Java, Spring Boot, object-oriented programming and software design patterns. Solid experience with Domain-Driven Design (DDD), CQRS, event sourcing and distributed system integration patterns. Understanding of highly available, transaction-critical platforms and the challenges of distributed payment systems. Hands-on experience with GitHub, CI/CD pipelines and modern software delivery practices. Strong mentoring and leadership skills, with the ability to influence technical decisions through collaboration rather than a purely top-down approach. Excellent communication skills, including the ability to explain complex technical concepts to engineering teams and business stakeholders. Experience working in agile, international and geographically distributed engineering teams. Bachelo",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/79c6cce0-d251-458d-afed-665c59b283f1",
+      "isLive": true
+    },
+    {
+      "id": 1592044546,
+      "externalId": "c457756d-dd92-41aa-946d-dc7e7b11d818",
+      "title": "Senior Data Scientist",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "technology",
+      "age": "اليوم",
+      "publishedAt": "2026-12-30T07:30:32.583Z",
+      "skills": [
+        "Python",
+        "SQL",
+        "Compliance"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Data Scientist based in Romania. We are looking for an experienced Senior Data Scientist to contribute to an innovative machine learning and data science initiative focused on personalized oral healthcare. In this role, you will investigate how connected wearable devices can use sensor data and computer viion to build individualized models of users' brushing habits and oral health. You will work with raw motion sensor signals, develop predictive models, and explore advanced signal-processing and sensor-fusion techniques. Collaborating with a cross-functional engineering team, you will design controlled experiments, validate hypotheses, and translate complex findings into practical recommendations. Your work will directly influence technical feasibility decisions and shape the next stage of a large-scale personalization program. This is an opportunity to apply advanced data science expertise to a real-world IoT application with meaningful consumer impact. Accountabilities: Develop, train, and evaluate computer vision models to identify plaque, teeth presence, gums, and braces. Build personalized 7-day and 28-day brushing baselines using pseudonymised session data. Design and implement change-detection and anomaly-detection methods to identify meaningful variations in individual brushing patterns. Evaluate machine learning models against predefined performance thresholds, including precision, recall, accuracy, and false-alarm rates. Investigate signal-processing and sensor-fusion techniques to improve brushing-position tracking using accelerometer, gyroscope, motor-load, and pressure data. Conduct technical feasibility studies to determine whether existing device capabilities can support personalized mouth mapping. Design controlled experiments using known ground truth and assess model performance through confusion analysis and calibration. Develop reproducible experiments, prototypes, and visualizations to communicate findings and demonstrate potential applications. Document technical results, model limitations, and uncertainties to support evidence-based go/no-go decisions. Collaborate with engineering teams and client stakeholders to define technical requirements and recommend the scope of future development. Requirements At least 8 years of professional experience in data science, machine learning, or a closely related field. Strong Python programming skills and practical experience with data preparation, exploration, and analysis using Python and SQL. Proven experience processing raw IMU data, including accelerometer and gyroscope signals, filtering, orientation estimation, feature engineering, and position or activity recognition. Solid understanding of signal processing, machine learning, and sensor-based analytics. Experience developing personalized baselines, anomaly detection, change detection, and methods for controlling false-positive rates. Ability to design controlled experiments with reliable ground truth and evaluate models using accuracy, confusion matrices, precision, recall, and calibration. Experience conducting reproducible machine learning experiments with versioned datasets and experiment-tracking tools such as MLflow. Ability to build lightweight prototypes and visualizations from model outputs and communicate technical findings, limitations, and uncertainty to non-technical audiences. Fluent English, with the ability to work directly with international client stakeholders. Good understanding of data privacy, security, and compliance requirements, particularly when handling pseudonymised and health-related information. Ability to work independently with raw datasets, including data preparation and exploratory analysis, before dedicated engineering support is available. Must be based within the European Union. Nice to have: Experience with Azure Machine Learning, wearable",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/c457756d-dd92-41aa-946d-dc7e7b11d818",
+      "isLive": true
+    },
+    {
+      "id": 3510272287,
+      "externalId": "bd2710cc-21a0-4319-b4a6-f8d6d1a7c7ad",
+      "title": "C++ Developer",
+      "company": "Jobgether Partners",
+      "country": "عُمان",
+      "region": "Romania",
+      "location": "Romania",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "technology",
+      "age": "اليوم",
+      "publishedAt": "2026-12-30T07:29:07.951Z",
+      "skills": [
+        "Excel",
+        "Research"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a C++ Developer based in Romania. We are looking for an experienced C++ Developer to contribute to the development of advanced software security and data protection solutions. In this role, you will design, implement, and optimize high-quality software while helping evolve existing products and architectures. You will work across the full software development lifecycle, from researching technical solutions and implementing features to testing, troubleshooting, and delivery. The position offers the opportunity to tackle complex engineering challenges, improve legacy systems, and contribute innovative ideas. You will collaborate with engineers, technical leads, and support teams in an international, remote-first environment. This is an excellent opportunity for a proactive developer who values technical excellence, autonomy, and continuous learning. Accountabilities: Design, develop, and maintain high-quality C++ software solutions focused on security and data protection. Analyze business requirements and research effective technical approaches to deliver reliable and scalable implementations. Identify architectural improvements and modernize legacy code to enhance product performance, maintainability, and functionality. Contribute to software quality and delivery throughout the entire development lifecycle. Investigate technical issues, identify root causes, and coordinate effective resolutions. Collaborate with support engineers to analyze and troubleshoot software problems reported by users. Work closely with other developers and technical leads to deliver features efficiently and independently. Conduct code improvements and ensure software components are thoroughly tested before integration. Requirements At least 5 years of professional experience developing software with C++11 or newer. Experience building and maintaining client-server applications. Strong proficiency with Git and version control workflows. Solid understanding of fundamental software design principles and scalable application architectures. Experience writing and executing unit tests to ensure software reliability and integration readiness. Ability to independently manage features throughout the complete development lifecycle while collaborating with cross-functional teams. Good knowledge of software design patterns and development best practices. Strong organizational skills, attention to detail, and a structured approach to problem-solving. Proactive mindset, intellectual curiosity, and willingness to learn and contribute new ideas. Good written and spoken English communication skills. Nice to have: Knowledge of cybersecurity principles and best practices. Experience with macOS development and Objective-C. Familiarity with Windows system development, particularly WinAPI. Experience with low-level software engineering or driver development. Knowledge of Boost libraries or ClickHouse databases. Exposure to Go or Rust programming languages. Familiarity with AWS services and cloud infrastructure. Benefits Fully remote working arrangement. Full-time contractor opportunity. Opportunity to work on innovative software security and data protection technologies. Exposure to challenging technical projects involving scalable applications and system-level development. Collaborative international engineering environment. Opportunities to contribute to architectural improvements and influence product evolution. Continuous learning and professional development through exposure to modern technologies and complex engineering challenges. Flexible geographic hiring, with applications welcomed from candidates in multiple countries.",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/bd2710cc-21a0-4319-b4a6-f8d6d1a7c7ad",
+      "isLive": true
+    },
+    {
+      "id": 2340424398,
+      "externalId": "57fe3fab-4123-4f07-88fb-4645ed2821fb",
+      "title": "Senior Temenos Payment Hub (TPH) Consultant – T24 / Transact",
+      "company": "Jobgether Partners",
+      "country": "الإمارات",
+      "region": "United Arab Emirates",
+      "location": "United Arab Emirates",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "general",
+      "age": "اليوم",
+      "publishedAt": "2026-12-30T07:25:35.912Z",
+      "skills": [
+        "Operations"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Temenos Payment Hub (TPH) Consultant – T24 / Transact based in the United Arab Emirates. We are seeking an experienced Senior Temenos Payment Hub Consultant to support a strategic banking transformation project for an international financial institution. In this role, you will leverage your expertise in Temenos Payment Hub and T24/Transact to design and implement robust payment solutions. You will contribute to the modernization and optimization of domestic, international, and cross-border payment processes. Working closely with business and technical stakeholders, you will translate complex requirements into effective functional solutions. The position offers the opportunity to contribute to a large-scale banking transformation within a fully remote, international project environment. Accountabilities: Gather, analyze, and document business and functional requirements related to payment systems and banking operations. Design, configure, and implement solutions using Temenos Payment Hub (TPH). Prepare detailed functional specifications and solution design documentation. Manage and support domestic, international, and cross-border payment flows. Ensure seamless integration between Temenos Payment Hub, Temenos Transact (T24), and external payment platforms. Support functional testing, implementation activities, deployment, and post-implementation validation. Provide functional expertise and production support throughout the project lifecycle. Identify opportunities to optimize payment processing workflows, system performance, and operational reliability. Requirements More than 5 years of relevant professional experience in banking technology, payment systems, or Temenos consulting. Strong hands-on experience with Temenos Payment Hub (TPH). Solid knowledge of Temenos T24 / Transact and its integration within banking environments. Proven expertise in domestic, international, and cross-border payment processes. Good understanding of SWIFT, ISO 20022, CBPR+, and RTGS standards. Demonstrated experience contributing to end-to-end Temenos Payment Hub implementation projects. Ability to analyze business requirements and translate them into functional specifications and technical solutions. Strong analytical, problem-solving, communication, and stakeholder management skills. Professional proficiency in English, both written and spoken. Nice to Have: Knowledge of SEPA, STEP2, TARGET2, and TIPS payment schemes. Temenos Payment Hub certification. Experience integrating Temenos Payment Hub with external payment platforms and banking systems. Benefits Freelance contract offering flexibility and project-based engagement. Fully remote working arrangement. Opportunity to contribute to a strategic banking transformation project for an international financial institution. Exposure to complex payment ecosystems and enterprise-level banking technology. Daily consulting rate confidential and open for discussion. International project environment with collaboration across banking and technology stakeholders. Project associated with Dubai, United Arab Emirates, with remote delivery. Opportunity to apply and expand specialized expertise in Temenos Payment Hub and payment modernization.",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/57fe3fab-4123-4f07-88fb-4645ed2821fb",
+      "isLive": true
+    },
+    {
+      "id": 2770501170,
+      "externalId": "da6ddf94-c5e6-4948-a394-bef8e8381d04",
+      "title": "Paid Ads Manager",
+      "company": "Jobgether Partners",
+      "country": "الإمارات",
+      "region": "United Arab Emirates",
+      "location": "United Arab Emirates",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 5,
+      "maxExp": 13,
+      "category": "general",
+      "age": "اليوم",
+      "publishedAt": "2026-12-30T07:21:09.299Z",
+      "skills": [
+        "Excel",
+        "Marketing",
+        "Content",
+        "Leadership"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Paid Ads Manager based in United Arab Emirates. We are looking for an experienced Paid Ads Manager to take ownership of performance marketing campaigns targeting the Qatar market. In this role, you will develop and execute localized advertising strategies across multiple digital platforms, including Meta, TikTok, and Google. You will manage budgets, optimize campaigns, test creative formats, and use performance insights to drive sustainable customer acquisition. Working closely with local marketing, content, and growth teams, you will adapt messaging to different audiences and seasonal demand patterns. You will also leverage analytics and AI-powered tools to improve campaign effectiveness and make data-driven decisions. This is an opportunity to shape paid acquisition strategies in a dynamic, multilingual market while contributing to the growth of a consumer-focused digital business. Accountabilities: Own the end-to-end management of paid advertising campaigns targeting Qatar across Meta, TikTok, Google, and other relevant platforms. Develop and optimize channel strategies, balancing advertising investments across platforms and evaluating opportunities to introduce new channels such as Snapchat. Manage campaign testing across English and Arabic audiences to identify the most effective messaging, creatives, and offers. Coordinate image and video advertising formats, ensuring a balanced creative strategy that supports different campaign objectives. Collaborate with content teams and creators to identify high-performing organic content and transform it into effective paid advertisements. Plan campaign budgets, creative production, and advertising schedules around key commercial periods, including Ramadan, Eid, National Sport Day, salary cycles, and National Day. Monitor campaign performance daily, adjusting budgets, targeting, and creative assets to improve acquisition efficiency. Provide weekly feedback to content teams on creative performance, audience engagement, and opportunities for improvement. Review all advertising materials before launch, ensuring accuracy in formats, language, offers, links, and campaign details. Manage paid acquisition campaigns for multiple product categories, including meal plans and packaged food and beverage offerings. Validate campaign performance using internal customer and revenue data rather than relying exclusively on advertising platform reporting. Track key business indicators, including new customer acquisition, cost per acquisition, retention, customer lifetime value, and app downloads. Ensure accurate tracking and attribution through analytics platforms and collaborate with cross-functional stakeholders to maintain campaign effectiveness. Requirements At least 5 years of experience in performance marketing or paid digital advertising. Strong hands-on expertise managing campaigns across Meta Ads, TikTok Ads, and Google Ads. Proven experience scaling a mobile application, subscription-based business, or direct-to-consumer brand. Experience developing advertising strategies for multilingual audiences and adapting campaigns to different cultural contexts. Strong analytical skills, with the ability to interpret campaign performance, validate attribution, and distinguish platform-reported conversions from actual business results. Experience managing advertising budgets, conducting structured experiments, and optimizing campaigns based on measurable outcomes. Ability to work effectively in smaller or emerging markets where performance data may require longer evaluation periods before making optimization decisions. Excellent written and verbal English communication skills. Strong creative judgment and the ability to assess advertising content, messaging, and visual formats. Ability to collaborate effectively with marketing, content, CRM, and business leadership teams. ",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/da6ddf94-c5e6-4948-a394-bef8e8381d04",
+      "isLive": true
+    },
+    {
+      "id": 618129800,
+      "externalId": "10df3cab-4bde-494f-a8cf-904741a58f15",
+      "title": "Sales Engineering Director - Emerging Markets",
+      "company": "Jobgether Partners",
+      "country": "الإمارات",
+      "region": "United Arab Emirates",
+      "location": "United Arab Emirates",
+      "mode": "عن بُعد",
+      "minSalary": 0,
+      "maxSalary": 0,
+      "salaryDisclosed": false,
+      "minExp": 0,
+      "maxExp": 30,
+      "category": "sales",
+      "age": "اليوم",
+      "publishedAt": "2026-12-30T06:46:27.863Z",
+      "skills": [
+        "Excel",
+        "Insurance",
+        "Education",
+        "Sales",
+        "Leadership"
+      ],
+      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Sales Engineering Director - Emerging Markets based in the United Arab Emirates. We are seeking an experienced and strategic Sales Engineering Director to lead and expand a high-performing Solutions Consulting organization across emerging markets. In this leadership role, you will drive technical sales excellence, strengthen customer relationships, and support the execution of strategic business opportunities across the region. You will work closely with regional sales leadership, product management, and engineering teams to develop innovative solutions that address complex enterprise challenges. You will be responsible for building and mentoring technical talent while scaling sales engineering processes and capabilities. The role combines strategic leadership with hands-on customer engagement, helping organizations navigate evolving cybersecurity requirements. You will also contribute to the adoption of AI-powered technologies and modern security solutions in a dynamic, globally connected environment. Accountabilities: Lead, recruit, mentor, and develop a high-performing sales engineering and solutions consulting team across emerging markets. Establish clear development strategies, provide coaching, and support the professional growth of technical team members. Collaborate closely with regional sales executives and business leaders to develop and execute sales strategies that drive revenue growth. Refine and scale core sales engineering processes, including technical discovery, qualification, solution design, and proof-of-concept activities. Partner with enterprise customers to understand their business and technical challenges and develop tailored solutions that address their needs. Prepare and deliver compelling technical presentations, product demonstrations, customer proposals, and solution architectures. Work cross-functionally with product management, engineering, and other internal teams to ensure proposed solutions meet customer expectations and are successfully implemented. Influence strategic customer engagements and support the successful closure of complex enterprise opportunities. Promote the adoption of AI-enabled tools and innovative technologies to improve team productivity, troubleshooting, and customer problem-solving. Requirements Extensive leadership experience in sales engineering, solutions consulting, systems engineering, or a related technical sales discipline. Proven track record of managing, mentoring, and developing high-performing technical teams. Strong technical knowledge of network security technologies, including HTTP, proxies, firewalls, SSL/IPsec, VPNs, Data Loss Prevention (DLP), and SaaS solutions. Demonstrated experience supporting and developing relationships with large enterprise customers across international markets. Strong understanding of enterprise cybersecurity challenges and the ability to translate complex technical concepts into business value. Excellent communication, interpersonal, presentation, and stakeholder management skills. Ability to influence senior technical decision-makers and executive-level stakeholders. Demonstrated curiosity and practical experience exploring and integrating AI tools into everyday workflows. Strong AI fluency, including the use of coding assistants, Large Language Models (LLMs), and Generative AI tools to accelerate troubleshooting, solution design, automation, and customer engagement. Sound technical judgment to assess and validate AI-generated outputs and ensure reliable solutions. Excellent project management, strategic planning, and organizational skills. Ability to balance long-term strategic priorities with hands-on execution in a fast-paced, collaborative environment. Strong sense of ownership, integrity, accountability, and customer focus. Benefits Comprehensive health insurance plans. Paid vacation and sick le",
+      "source": "Lever · Jobgether Partners",
+      "externalUrl": "https://jobs.lever.co/jobgether/10df3cab-4bde-494f-a8cf-904741a58f15",
+      "isLive": true
+    },
     {
       "id": 2823636986,
       "externalId": "cd2e65ff-ec3f-4032-bdc0-9a3bb2ba3be1",
@@ -49,7 +214,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-29T07:44:06.840Z",
       "skills": [
         "Python",
@@ -76,7 +241,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "insurance",
-      "age": "اليوم",
+      "age": "أمس",
       "publishedAt": "2026-12-29T05:55:50.778Z",
       "skills": [
         "Excel",
@@ -105,7 +270,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-28T05:39:56.375Z",
       "skills": [
         "SAP",
@@ -134,7 +299,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-28T05:22:19.371Z",
       "skills": [
         "Excel",
@@ -220,7 +385,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-24T09:08:37.068Z",
       "skills": [
         "Marketing",
@@ -247,7 +412,7 @@
       "minExp": 3,
       "maxExp": 11,
       "category": "sales",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-24T08:05:02.203Z",
       "skills": [
         "Excel",
@@ -274,7 +439,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-24T07:52:44.479Z",
       "skills": [
         "Excel"
@@ -299,7 +464,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "technology",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-24T07:41:23.627Z",
       "skills": [
         "Excel",
@@ -326,7 +491,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "technology",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-24T07:40:46.699Z",
       "skills": [
         "Excel",
@@ -353,7 +518,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "creative",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-24T07:38:59.014Z",
       "skills": [
         "SAP",
@@ -382,7 +547,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "administration",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-24T06:15:37.178Z",
       "skills": [
         "Excel",
@@ -411,7 +576,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-24T06:09:35.906Z",
       "skills": [
         "Excel",
@@ -440,7 +605,7 @@
       "minExp": 5,
       "maxExp": 10,
       "category": "technology",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-24T05:36:02.858Z",
       "skills": [
         "SAP",
@@ -467,7 +632,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-24T04:13:41.842Z",
       "skills": [
         "Python",
@@ -495,7 +660,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "general",
-      "age": "منذ 5 أيام",
+      "age": "منذ 6 أيام",
       "publishedAt": "2026-12-24T04:12:12.248Z",
       "skills": [
         "SAP",
@@ -612,7 +777,7 @@
       "minExp": 2,
       "maxExp": 5,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-23T09:40:02.469Z",
       "skills": [
         "Excel",
@@ -641,7 +806,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "manufacturing",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-23T08:57:38.124Z",
       "skills": [
         "Excel",
@@ -671,7 +836,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-23T08:44:18.851Z",
       "skills": [
         "Excel",
@@ -699,7 +864,7 @@
       "minExp": 1,
       "maxExp": 9,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-23T08:40:07.860Z",
       "skills": [
         "Python",
@@ -729,7 +894,7 @@
       "minExp": 3,
       "maxExp": 5,
       "category": "security",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-23T08:32:16.137Z",
       "skills": [
         "Compliance",
@@ -756,7 +921,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-23T08:30:33.181Z",
       "skills": [
         "Excel",
@@ -787,7 +952,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-23T08:28:40.479Z",
       "skills": [
         "Content"
@@ -812,7 +977,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "civil",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-23T08:24:53.658Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -837,7 +1002,7 @@
       "minExp": 5,
       "maxExp": 10,
       "category": "sales",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-23T08:14:00.315Z",
       "skills": [
         "Insurance",
@@ -865,7 +1030,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "finance",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-23T07:56:56.298Z",
       "skills": [
         "Excel",
@@ -893,7 +1058,7 @@
       "minExp": 8,
       "maxExp": 16,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-23T06:12:18.736Z",
       "skills": [
         "React",
@@ -922,7 +1087,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-23T05:56:54.286Z",
       "skills": [
         "React",
@@ -950,7 +1115,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-23T05:54:42.681Z",
       "skills": [
         "SQL",
@@ -978,7 +1143,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "customer",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-23T05:06:03.453Z",
       "skills": [
         "Excel",
@@ -1007,7 +1172,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "customer",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-23T05:04:24.917Z",
       "skills": [
         "Excel"
@@ -1063,7 +1228,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 8 أيام",
+      "age": "منذ 9 أيام",
       "publishedAt": "2026-12-21T07:46:35.939Z",
       "skills": [
         "Content",
@@ -1122,7 +1287,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 11 أيام",
+      "age": "منذ 12 أيام",
       "publishedAt": "2026-12-18T07:13:39.673Z",
       "skills": [
         "Finance",
@@ -1151,7 +1316,7 @@
       "minExp": 12,
       "maxExp": 15,
       "category": "legal",
-      "age": "منذ 12 أيام",
+      "age": "منذ 13 أيام",
       "publishedAt": "2026-12-17T09:48:45.464Z",
       "skills": [
         "Audit",
@@ -1180,7 +1345,7 @@
       "minExp": 15,
       "maxExp": 23,
       "category": "operations",
-      "age": "منذ 12 أيام",
+      "age": "منذ 13 أيام",
       "publishedAt": "2026-12-17T06:58:21.733Z",
       "skills": [
         "Excel",
@@ -1208,7 +1373,7 @@
       "minExp": 15,
       "maxExp": 23,
       "category": "general",
-      "age": "منذ 12 أيام",
+      "age": "منذ 13 أيام",
       "publishedAt": "2026-12-17T06:51:20.210Z",
       "skills": [
         "Excel",
@@ -1288,7 +1453,7 @@
       "minExp": 2,
       "maxExp": 10,
       "category": "general",
-      "age": "منذ 14 أيام",
+      "age": "منذ 15 أيام",
       "publishedAt": "2026-12-15T10:17:38.363Z",
       "skills": [
         "Power BI",
@@ -1622,7 +1787,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "marketing",
-      "age": "منذ 47 أيام",
+      "age": "منذ 48 أيام",
       "publishedAt": "2026-11-12T11:01:45.581Z",
       "skills": [
         "Sales",
@@ -1727,7 +1892,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 53 أيام",
+      "age": "منذ 54 أيام",
       "publishedAt": "2026-11-06T06:08:36.084Z",
       "skills": [
         "Excel",
@@ -1783,7 +1948,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 61 أيام",
+      "age": "منذ 62 أيام",
       "publishedAt": "2026-10-29T10:50:46.515Z",
       "skills": [
         "Sales",
@@ -1809,7 +1974,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 62 أيام",
+      "age": "منذ 63 أيام",
       "publishedAt": "2026-10-28T10:00:42.776Z",
       "skills": [
         "Finance",
@@ -1837,7 +2002,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "technology",
-      "age": "منذ 76 أيام",
+      "age": "منذ 77 أيام",
       "publishedAt": "2026-10-14T06:30:36.925Z",
       "skills": [
         "SQL",
@@ -2045,7 +2210,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 96 أيام",
+      "age": "منذ 97 أيام",
       "publishedAt": "2026-09-24T09:23:39.128Z",
       "skills": [
         "Content"
@@ -2070,7 +2235,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 96 أيام",
+      "age": "منذ 97 أيام",
       "publishedAt": "2026-09-24T09:19:29.053Z",
       "skills": [
         "Content"
@@ -2120,7 +2285,7 @@
       "minExp": 10,
       "maxExp": 12,
       "category": "technology",
-      "age": "منذ 97 أيام",
+      "age": "منذ 98 أيام",
       "publishedAt": "2026-09-23T05:08:30.489Z",
       "skills": [
         "Operations",
@@ -2173,7 +2338,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 105 أيام",
+      "age": "منذ 106 أيام",
       "publishedAt": "2026-09-15T08:48:16.824Z",
       "skills": [
         "Finance",
@@ -2313,7 +2478,7 @@
       "minExp": 6,
       "maxExp": 14,
       "category": "finance",
-      "age": "منذ 119 أيام",
+      "age": "منذ 120 أيام",
       "publishedAt": "2026-09-01T07:45:14.868Z",
       "skills": [
         "Excel",
@@ -2343,7 +2508,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 126 أيام",
+      "age": "منذ 127 أيام",
       "publishedAt": "2026-08-25T11:15:50.932Z",
       "skills": [
         "راجع الوصف الوظيفي"
@@ -2368,7 +2533,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 132 أيام",
+      "age": "منذ 133 أيام",
       "publishedAt": "2026-08-19T09:20:20.297Z",
       "skills": [
         "Excel",
@@ -2398,7 +2563,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 133 أيام",
+      "age": "منذ 134 أيام",
       "publishedAt": "2026-08-18T08:10:56.768Z",
       "skills": [
         "SAP",
@@ -2502,7 +2667,7 @@
       "minExp": 4,
       "maxExp": 6,
       "category": "sales",
-      "age": "منذ 151 أيام",
+      "age": "منذ 152 أيام",
       "publishedAt": "2026-07-31T05:49:03.529Z",
       "skills": [
         "Excel",
@@ -2530,7 +2695,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "translation",
-      "age": "منذ 162 أيام",
+      "age": "منذ 163 أيام",
       "publishedAt": "2026-07-20T11:17:12.203Z",
       "skills": [
         "Research",
@@ -2638,7 +2803,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 175 أيام",
+      "age": "منذ 176 أيام",
       "publishedAt": "2026-07-07T09:06:51.302Z",
       "skills": [
         "Content",
@@ -2720,7 +2885,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "research",
-      "age": "منذ 267 أيام",
+      "age": "منذ 268 أيام",
       "publishedAt": "2026-04-06T09:05:43.236Z",
       "skills": [
         "Audit",
@@ -2832,7 +2997,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 595 أيام",
+      "age": "منذ 596 أيام",
       "publishedAt": "2025-05-13T10:50:29.522Z",
       "skills": [
         "Customer Service",
