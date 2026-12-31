@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:07:01.119Z",
+  "generatedAt": "2026-12-31T06:25:04.752Z",
   "total": 93,
   "feeds": 13,
   "jobs": [
@@ -316,7 +316,7 @@
       "minExp": 10,
       "maxExp": 18,
       "category": "insurance",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-29T05:55:50.778Z",
       "skills": [
         "Excel",
@@ -345,7 +345,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-28T05:39:56.375Z",
       "skills": [
         "SAP",
@@ -374,7 +374,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "operations",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-28T05:22:19.371Z",
       "skills": [
         "Excel",
@@ -405,7 +405,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "customer",
-      "age": "منذ 2 أيام",
+      "age": "منذ 3 أيام",
       "publishedAt": "2026-12-28T02:42:04.718Z",
       "skills": [
         "Education",
@@ -622,7 +622,7 @@
       "minExp": 5,
       "maxExp": 13,
       "category": "administration",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-24T06:15:37.178Z",
       "skills": [
         "Excel",
@@ -651,7 +651,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-24T06:09:35.906Z",
       "skills": [
         "Excel",
@@ -680,7 +680,7 @@
       "minExp": 5,
       "maxExp": 10,
       "category": "technology",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-24T05:36:02.858Z",
       "skills": [
         "SAP",
@@ -707,7 +707,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-24T04:13:41.842Z",
       "skills": [
         "Python",
@@ -735,7 +735,7 @@
       "minExp": 2,
       "maxExp": 4,
       "category": "general",
-      "age": "منذ 6 أيام",
+      "age": "منذ 7 أيام",
       "publishedAt": "2026-12-24T04:12:12.248Z",
       "skills": [
         "SAP",
@@ -1449,7 +1449,7 @@
     {
       "id": 3869623645,
       "externalId": "a8d8ee01-c5ca-4c95-b5b6-cba8a09bf718",
-      "title": "Artemis AI Data Rater - Swedish",
+      "title": "Artemis AI Data Rater - Swedish V2",
       "company": "Welo Data",
       "country": "عُمان",
       "region": "Bulgaria / Poland / Estonia / Romania / Riga, Latvia / Finland / Hungary / Chile / Greece / Portugal",
@@ -1461,7 +1461,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 54 أيام",
+      "age": "منذ 55 أيام",
       "publishedAt": "2026-11-06T06:08:36.084Z",
       "skills": [
         "Excel",
@@ -1854,7 +1854,7 @@
       "minExp": 10,
       "maxExp": 12,
       "category": "technology",
-      "age": "منذ 98 أيام",
+      "age": "منذ 99 أيام",
       "publishedAt": "2026-09-23T05:08:30.489Z",
       "skills": [
         "Operations",
@@ -2182,7 +2182,7 @@
       "minExp": 4,
       "maxExp": 6,
       "category": "sales",
-      "age": "منذ 152 أيام",
+      "age": "منذ 153 أيام",
       "publishedAt": "2026-07-31T05:49:03.529Z",
       "skills": [
         "Excel",
