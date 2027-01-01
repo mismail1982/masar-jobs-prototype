@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:14:07.106Z",
+  "generatedAt": "2027-01-01T23:44:44.737Z",
   "total": 86,
   "feeds": 13,
   "jobs": [
@@ -131,7 +131,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "أمس",
+      "age": "منذ 2 أيام",
       "publishedAt": "2026-12-30T18:20:29.637Z",
       "skills": [
         "Content"
@@ -2151,7 +2151,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "media",
-      "age": "منذ 198 أيام",
+      "age": "منذ 199 أيام",
       "publishedAt": "2026-06-16T19:39:01.027Z",
       "skills": [
         "Research",
@@ -2178,7 +2178,7 @@
       "minExp": 0,
       "maxExp": 2,
       "category": "sales",
-      "age": "منذ 206 أيام",
+      "age": "منذ 207 أيام",
       "publishedAt": "2026-06-08T18:45:32.064Z",
       "skills": [
         "Customer Service",
@@ -2266,7 +2266,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "sales",
-      "age": "منذ 310 أيام",
+      "age": "منذ 311 أيام",
       "publishedAt": "2026-02-24T21:59:01.795Z",
       "skills": [
         "Excel",
@@ -2347,7 +2347,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "technology",
-      "age": "منذ 652 أيام",
+      "age": "منذ 653 أيام",
       "publishedAt": "2025-03-19T20:33:36.186Z",
       "skills": [
         "Excel",
