@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:44:44.737Z",
+  "generatedAt": "2027-01-02T03:43:14.842Z",
   "total": 86,
   "feeds": 13,
   "jobs": [
@@ -518,7 +518,7 @@
       "minExp": 0,
       "maxExp": 30,
       "category": "customer",
-      "age": "منذ 4 أيام",
+      "age": "منذ 5 أيام",
       "publishedAt": "2026-12-28T02:42:04.718Z",
       "skills": [
         "Education",
